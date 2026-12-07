@@ -1,0 +1,20 @@
+# Ucretsiz gorsel (Pollinations). Cikti: gorsel/<ad> dalina yazilir.
+name: gorsel-ucretsiz
+on:
+  workflow_dispatch:
+    inputs:
+      istek: { description: 'gorsel/istek/<ad>.json', required: true }
+permissions:
+  contents: write
+jobs:
+  uret:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 gorsel/ucretsiz.py "${{ inputs.istek }}"
+      - name: teslim
+        run: |
+          S=$(basename "${{ inputs.istek }}" .json); mkdir -p /tmp/r && cd /tmp/r && git init -q
+          python3 -c "import json,shutil,os;[shutil.copy(os.path.join(os.environ['GITHUB_WORKSPACE'],j['out']),os.path.basename(j['out'])) for j in json.load(open(os.path.join(os.environ['GITHUB_WORKSPACE'],'${{ inputs.istek }}'))) if os.path.exists(os.path.join(os.environ['GITHUB_WORKSPACE'],j['out']))]"
+          git add -A && git -c user.name=gorsel -c user.email=actions@users.noreply.github.com commit -qm "gorsel $S" && git push -q -f "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" HEAD:refs/heads/gorsel/$S

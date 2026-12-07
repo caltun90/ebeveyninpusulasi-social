@@ -1,0 +1,30 @@
+[
+ {
+  "prompt": "flat 2D cartoon illustration, thick dark brown outlines, flat colors with one soft shadow, subtle paper texture, big round expressive eyes, pink cheeks, warm cozy children's book style, teal and cream palette, no text. A young mother with brown hair in a teal sweater sits on a cream rug, smiling at her 8 month old baby who holds a striped ball, cozy living room with teal walls and a window, full scene",
+  "out": "gorsel/test/sahne-1.jpg",
+  "w": 576,
+  "h": 1024,
+  "seed": 11
+ },
+ {
+  "prompt": "flat 2D cartoon illustration, thick dark brown outlines, flat colors with one soft shadow, subtle paper texture, big round expressive eyes, pink cheeks, warm cozy children's book style, teal and cream palette, no text. Character sheet of a friendly young mother, brown hair bun, teal sweater, standing, full body, plain cream background",
+  "out": "gorsel/test/anne.jpg",
+  "w": 768,
+  "h": 768,
+  "seed": 12
+ },
+ {
+  "prompt": "flat 2D cartoon illustration, thick dark brown outlines, flat colors with one soft shadow, subtle paper texture, big round expressive eyes, pink cheeks, warm cozy children's book style, teal and cream palette, no text. Empty cozy living room background, teal walls, cream rug, orange sofa, toys on floor, window with garden, no people, vertical",
+  "out": "gorsel/test/salon.jpg",
+  "w": 576,
+  "h": 1024,
+  "seed": 13
+ },
+ {
+  "prompt": "flat 2D cartoon illustration, thick dark brown outlines, flat colors with one soft shadow, subtle paper texture, big round expressive eyes, pink cheeks, warm cozy children's book style, teal and cream palette, no text. A father kneeling and reading a picture book to a 3 year old girl in a bright kids room, vertical",
+  "out": "gorsel/test/sahne-2.jpg",
+  "w": 576,
+  "h": 1024,
+  "seed": 14
+ }
+]
