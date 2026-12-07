@@ -48,7 +48,7 @@ def kur(s):
     # 7) Kucak güven dersi: anne ve anneanne.
     P.append(Plan(c[7], c[8], SALON, [(c[7], CX, 1250, 1.08), (c[8], CX, 1260, 1.15)],
                   karakterler=[k('anneanne', 'dur', CX - 330), k('anne', 'kucak', CX + 280)]))
-    # 8) Anneanne, sen de onu kucağında büyüttün: anneanne yakın.
+    # 8) Hepimiz birinin kucağında büyüdük: anneanne yakın.
     P.append(Plan(c[8], c[9], SALON, [(c[8], CX - 300, 1150, 1.3), (c[9], CX - 280, 1160, 1.38)],
                   karakterler=[k('anneanne', 'dur', CX - 330), k('anne', 'kucak', CX + 280)]))
     # 9) Gönder: kancadaki kadraja dön.
@@ -64,8 +64,8 @@ def kur(s):
                     (W('az') - .3, c[4] - .05, 'Daha az ağlıyor', 'hemen karşılık verilen bebek', .42),
                     (W('güvenebileceğim') - .1, c[6] - .05, 'Güvendiğim biri var', 'bebeğin her kucakta öğrendiği', .42),
                     (W('kucak') - .1, c[8] - .05, 'Kucak bir güven dersi', 'kötü alışkanlık değil', .42),
-                    (W('hem') - .05, c[9] - .05, 'Kaynak', 'AAP, Raising Children Network', .42),
-                    (W('bunu') - .05, son, 'Anneanneye gönder', 'babaanneye de, "alışır" diyenlere', .42)],
+                    (W('zaten') - .05, c[9] - .05, 'Kaynak', 'AAP, Raising Children Network', .42),
+                    (W('bunu') - .05, son, 'Bir tanıdığına gönder', 'o da öğrensin', .42)],
         'altyazi_y': .8,
         'cues': cues,
     }
