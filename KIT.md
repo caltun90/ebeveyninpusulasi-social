@@ -55,3 +55,11 @@ Cem'e yazılan her şey Türkçe, kısa ve sade; uzun tire (em dash) asla kullan
 - log.json kaydı: {date, slug, yas_grubu, konu, baslik, kaynaklar, sure_sn, instagram_post, tiktok_post}.
 
 ## Öğrenilenler
+- Ses: Gemini sesi **Sulafat**. Build: `ses.py build --tempo 1.1 --kanca 1.45` (kanca 2 sn altında bitsin diye).
+- Hikâye klasörü örneği: `yumurta/stories/2026-12-07-agu` (salon seti, anne + bebek, kartlar). Yeni videoda buradan başla.
+- Güneş arkadan (duvarın arkasından) gelirse arka duvar kararır, zemin turuncu olur: güneş yönü kameranın tarafında olsun (`sunDir` z negatif), renk `#fff0d6`, güç 2.4 civarı.
+- Anne için `smile` (yarı kapalı göz) kendini beğenmiş gibi duruyor. Konuşurken `grin`, dinlerken `laugh` kullan.
+- `W('kelime', n)`: aynı kelime metinde birden çok geçiyorsa doğru sırayı ver (ör. ipucu 1 için `bir` 4. geçiş).
+- Kart alt yazıları kart genişliğini aşmasın: uzun kurum adlarında font `h*.1`.
+- İlk still render'ı yavaş olabilir: `timeout 500` kullan.
+- mix.wav .gitignore'da: render için `git add -f audio/mix.wav` gerekir.
