@@ -1,0 +1,11 @@
+WhisperX hizalama (tr, ses: voice.ogg): 77 kelime, 10/10 satır ölçüldü, tahminle ortalama fark 0.15 sn, en büyük 0.60 sn
+00 tamam  skor 0.81  ort. fark 0.04 sn  en büyük 0.06 sn | "Kucağa alma, alışır" diyenler var ya?
+01 tamam  skor 0.95  ort. fark 0.16 sn  en büyük 0.26 sn | Bilim tam tersini söylüyor.
+02 tamam  skor 0.89  ort. fark 0.12 sn  en büyük 0.24 sn | Amerikan Pediatri Akademisi açıkça yazıyor: küçük bir bebek ilgiyle şımartılamaz.
+03 tamam  skor 0.93  ort. fark 0.11 sn  en büyük 0.28 sn | Ağladığında hemen karşılık verilen bebek, zamanla daha az ağlıyor.
+04 tamam  skor 0.83  ort. fark 0.11 sn  en büyük 0.22 sn | Çünkü ağlamak, onun bildiği tek dil.
+05 tamam  skor 0.92  ort. fark 0.17 sn  en büyük 0.29 sn | Her kucağa aldığında bebek şunu öğreniyor: güvenebileceğim biri var.
+06 tamam  skor 0.94  ort. fark 0.32 sn  en büyük 0.60 sn | Bu güven, ileride daha rahat ve kendine güvenen bir çocuğun temeli.
+07 tamam  skor 0.95  ort. fark 0.21 sn  en büyük 0.40 sn | Yani kucak kötü alışkanlık değil, güven dersi.
+08 tamam  skor 0.86  ort. fark 0.16 sn  en büyük 0.32 sn | Zaten hepimiz birinin kucağında büyüdük, değil mi?
+09 tamam  skor 0.88  ort. fark 0.07 sn  en büyük 0.21 sn | Bunu, ilgilenecek bir tanıdığına gönder, o da öğrensin.
