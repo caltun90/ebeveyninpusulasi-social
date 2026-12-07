@@ -1,13 +1,18 @@
 # Ebeveynin Pusulası video kiti
 
 Instagram (@ebeveyninpusulasi) ve TikTok için günde 1 dikey, yaklaşık 1 dakikalık çocuk gelişimi videosu.
-Üretim yöntemi `yumurta/README.md` dosyasındadır (kodla çizilen 2B karakterler, 3B dünya, Gemini ses, WhisperX hizalama,
-CC0 müzik, GitHub Actions render). Bu dosya kanala özel kuralları yazar; çelişirse bu dosya geçerlidir.
+Üretim yöntemi: **çizgi stili** (`cizgi/README.md`, Demek O Yüzden'den alındı). Karakterler `karakter/`, mekânlar `arkaplan/`
+kütüphanesinden gelir, `cizgi/motor.py` bunları kamera, kart, altyazı ve efektle canlandırır. Ses, WhisperX hizalama ve müzik
+`yumurta/README.md`'deki gibidir (ses.py, hizala.yml, muzik.yml, mix.py). Bu dosya kanala özel kuralları yazar; çelişirse
+bu dosya geçerlidir.
 Cem'e yazılan her şey Türkçe, kısa ve sade; uzun tire (em dash) asla kullanılmaz.
 
 ## Ücretsiz kuralı (Cem, 7 Aralık 2026: "paralı birşey yapma")
-- Görseller YALNIZCA kodla çizilir (yumurta motoru). OpenAI, gpt-image, ChatGPT, Supabase gorsel-uret, vidIQ görsel/video
-  üretimi ve para ya da kredi harcatan hiçbir araç kullanılmaz.
+- Günlük görev YENİ GÖRSEL ÜRETMEZ. Yalnızca `karakter/` ve `arkaplan/` kütüphanesini kullanır. Kütüphane 7 Aralık 2026'da
+  bir kez çizildi (karakterler ChatGPT Plus aboneliğiyle, mekânlar Gemini uygulamasıyla; ek ücret yok). Yeni karakter ya da
+  mekân gerekirse en yakın mevcut olanı kullan ve raporda "kütüphaneye eklenmesi iyi olur: ..." diye yaz.
+- OpenAI API, gpt-image API, Supabase gorsel-uret, Gemini görsel API (ücretli), vidIQ ve para ya da kredi harcatan hiçbir
+  araç kullanılmaz.
 - Ses: Gemini API ücretsiz katmanı (bu kanala ayrılmış anahtar). Render ve WhisperX: herkese açık depoda GitHub Actions.
   Müzik: yalnızca CC0. Yayın: Buffer ücretsiz plan.
 
@@ -35,10 +40,24 @@ Cem'e yazılan her şey Türkçe, kısa ve sade; uzun tire (em dash) asla kullan
   (her biri tek satır, somut, evde hemen yapılabilir) → gerekirse "ne zaman doktora" satırı → sıcak tek satırlık kapanış.
 - Anlatılan kişi ebeveyndir ("sen"). Karakterler: anne, baba, çocuk (yaşa uygun: bebek, yürümeye başlayan, okul çocuğu, ergen).
   Komiklik varsa yumuşak ve sevecen; çocukla alay yok.
-- Ekranda: kapak yazısı (yumurta/lib/kapak.js, küçük harf), ipucu kartları ("1", "2", "3" numaralı), kaynak kartı, gerekiyorsa
-  doktor kartı. Altyazı yüzde 70'te.
+- Ekranda: kapak yazısı (cizgi.py `kapak`, küçük harf), ipucu kartları ("1. ...", "2. ...", "3. ..." başlıklı), kaynak kartı,
+  gerekiyorsa doktor kartı (cizgi.py `kartlar`, y .42). Altyazı `altyazi_y` .8.
 - Görsel kimlik: teal-yeşil ve sıcak krem tonları, pusula motifi (kart köşesinde ya da kapanışta küçük pusula), ev içi sıcak
   mekânlar (salon, çocuk odası, mutfak, park). Aynı mekân art arda iki videoda ana set olmaz.
+
+## Kütüphane (karakter/<ad>/<poz>.png, şeffaf, tam boy; arkaplan/<ad>.jpg, 2752x1536 yatay)
+- anne (30'lu yaş, topuz saç, teal kazak): dur, konus (el açık anlatıyor), cokme (diz çökmüş, sağa bakar), kucak (bebek kucakta),
+  dusunceli. Boy (h): ayakta 1120, cokme 760.
+- baba (sakallı, hardal kazak): dur, cokme (tek diz, kollar açık, sağa bakar).
+- bebek (8 ay, çizgili tulum): otur (top elinde), gul, agla, emekle (yatay, sağa). h: otur 430, emekle 300.
+- yurumeye (2 yaş, kıvırcık oğlan, yıldızlı teal tişört): dur, ofke.
+- okuloncesi (5 yaş, iki kuyruk, hardal elbise): dur, uzgun (tavşan sarılı).
+- okul (9 yaş, gözlüklü, turuncu kapüşonlu, sırt çantası): dur, uzgun (eller başında).
+- ergen (14 yaş kız, lila kapüşonlu): dur (telefonla), kizgin (kollar bağlı).
+- Mekânlar: salon, mutfak, cocuk-odasi, gece-odasi, bebek-odasi, yemek-odasi (akşam), banyo, park, okul-onu.
+  Dünya: yükseklik 1920 (genişlik 3440). Ev içi sahnelerde zemin/halı ortası y yaklaşık 1700-1760, sahne ortası x yaklaşık 1720.
+- Pozlarda karakter.json yok (konuşan ağız yok, anlatıcı sesi var). Göz kırpma için isteğe bağlı `gozler` eklenebilir.
+- Örnek hikâye: `yumurta/stories/2026-12-07-agu/cizgi.py`. Yeni videoyu bundan kopyalayarak başla.
 
 ## İlk 2 saniye ve kapak
 - 0:00 karesi dolu, ses en geç 0,5 sn'de başlar, kanca 2,0 sn'den önce biter. Logo, selam, boş kare yok.
@@ -63,3 +82,6 @@ Cem'e yazılan her şey Türkçe, kısa ve sade; uzun tire (em dash) asla kullan
 - Kart alt yazıları kart genişliğini aşmasın: uzun kurum adlarında font `h*.1`.
 - İlk still render'ı yavaş olabilir: `timeout 500` kullan.
 - mix.wav .gitignore'da: render için `git add -f audio/mix.wav` gerekir.
+- Çizgi stili (7 Aralık 2026): render bu oturumda `python3 cizgi/motor.py yumurta/stories/<ad> --out videos/<ad>-dikey.mp4` (40 sn yaklaşık 2 dk). Önce `bash cizgi/kur.sh` ve `python3 -m pip install --break-system-packages opencv-python-headless`. Fontlar `cizgi/fonts/` içinde. yumurta-render.yml ve story.js artık kullanılmaz.
+- Kare kontrolü: `python3 cizgi/motor.py <hikaye> --stills 0,0.5,1.0,1.9,... --scale 0.35`, kareler `out/kare/`. Karakter kadraj dışında kalmasın: iki karakterli planlarda zoom 1.1-1.25, tek karakterde 1.3-1.6.
+- Akış sırası: ses ve hizalama, cizgi.py, `motor.py --cues`, muzik.yml, `cd yumurta && python3 engine/audio/mix.py stories/<ad>`, render.
