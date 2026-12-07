@@ -62,24 +62,13 @@ Yaş çeşitliliği korunur: aynı yaş grubu haftada en fazla 2 kez.
 
 Not: Teşhis, ilaç, kriz konuları yine seçilmez. Konuşma gecikmesi, uyku, beslenme konularında doktor kartı kalır.
 
-## 5. "Tanıdığına gönder" kapanışı
-Son cümle her videoda konuya özel bir gönderme cümlesidir. Hedef kişi konuya göre değişir: eş, anneanne, babaanne,
-bir tanıdık, aynı dertteki bir anne baba. Büyükler de videoyu çocuklarına (yani torunun anne babasına) gönderebilmeli.
-Kalıplar:
-- **"Bunu, [durum] bir tanıdığına gönder."** (genel)
-- **"Bunu eşine gönder."** / **"Bunu eşinle birlikte izle."** (iletişim, bağırma, tartışma, övgü)
-- **"Bunu anneanneye, babaanneye gönder."** (büyüklerin dediği vs. bilim)
-- **"Torunu olan birine gönder."** ya da **"Torununu seven birine gönder."** (büyüklerin de paylaşabileceği)
-Örnekler:
-- "Bunu, çocuğu her akşam yatmamak için direnen bir tanıdığına gönder."
-- "Bunu, 'kucağa alma, alışır' diyen anneanneye, babaanneye gönder."
-- "Bunu, sabrı bugün taşan bir tanıdığına gönder. Yalnız değil."
-- "Bunu, akşam yemeğinde 'okul nasıldı' diye soran eşine gönder."
-Kurallar:
-- Seslendirmede son satır ve ekranda son kart (küçük gönder oku simgesi + pusula). Doktor satırı varsa ondan önce gelir.
-- Genel "paylaş, beğen, takip et" yok. Her zaman belirli bir kişi ya da durum söylenir (Instagram genel yemleri
-  cezalandırıyor, belirli ve doğal çağrı işe yarıyor).
-- Açıklamada da aynı cümle + yorum sorusu.
+## 5. "Tanıdığına gönder" kapanışı (Cem, 7 Aralık 2026, güncel)
+Son cümle yumuşak bir gönderme çağrısıdır; belirli birini (eş, anneanne, "şunu diyen" kişi) hedef göstermez, kimseyi suçlamaz.
+- Kalıp: **"Bunu, ilgilenecek bir tanıdığına gönder, o da öğrensin."**
+- Küçük farklar olabilir: "Bunu, işine yarayacak bir tanıdığına gönder.", "Bunu, merak eden bir tanıdığına gönder, o da bilsin."
+- Seslendirmede son satır, ekranda son kart ("Bir tanıdığına gönder" / "o da öğrensin"). Doktor satırı varsa ondan önce gelir.
+- Genel "paylaş, beğen, takip et" yok. Açıklamada da aynı cümle + yorum sorusu.
+- Tablodaki "Kime gönderilir" sütunu yalnızca kitleyi anlatır; kapanışta kişi adı geçmez.
 
 ## Kaynaklar
 - Search Engine Journal, Mosseri "sends per reach": https://www.searchenginejournal.com/instagram-algorithm-shift-why-sends-matter-more-than-ever/521389/

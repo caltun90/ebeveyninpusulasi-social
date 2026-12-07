@@ -46,16 +46,13 @@ Cem'e yazılan her şey Türkçe, kısa ve sade; uzun tire (em dash) asla kullan
 - 45-60 sn, 110-150 kelime, her satır tek cümle. Yapı: kanca (en fazla 8 kelime, 2 sn dolmadan biter; ebeveynin yaşadığı an
   ya da sorusu: "İki yaşında hâlâ konuşmuyor mu?") → neden oluyor (1-2 satır, gelişimsel açıklama) → 2-3 pratik ipucu
   (her biri tek satır, somut, evde hemen yapılabilir) → gerekirse "ne zaman doktora" satırı → GÖNDER kapanışı (son satır, aşağıda).
-- GÖNDER kapanışı (Cem, 7 Aralık 2026): son seslendirme satırı ve son kart, videoyu konuya uyan belirli birine göndermeye
-  çağırır. "Arkadaşına" ile sınırlı değil; hedef konuya göre değişir: eş, anneanne, babaanne, bir tanıdık, aynı dertteki
-  anne baba. Büyükler de çocuklarına gönderebilsin. Kalıplar:
-  - "Bunu, [durum] bir tanıdığına gönder." (ör. "Bunu, çocuğu her akşam yatmamak için direnen bir tanıdığına gönder.")
-  - "Bunu eşine gönder." (iletişim, bağırma, övgü, tartışma konuları)
-  - "Bunu, '[inanç]' diyen anneanneye, babaanneye gönder." (büyüklerin dediği ve bilim)
-  - "Bunu torunu olan birine gönder." (büyüklerin paylaşabileceği konular)
-  - "Bunu, sabrı bugün taşan bir tanıdığına gönder. Yalnız değil." (ebeveynin kendisi)
-  Genel "beğen, paylaş, takip et" asla yok. Doktor satırı varsa gönder cümlesinden önce gelir; gönder cümlesi her zaman en sondadır. Son kart: gönderme cümlesi +
-  küçük gönder oku ve pusula. Kapanış 12 kelimeyi geçmez.
+- GÖNDER kapanışı (Cem, 7 Aralık 2026, güncel): son seslendirme satırı ve son kart YUMUŞAK bir gönderme çağrısıdır.
+  Belirli birini hedef gösterme: "anneanneye gönder", "eşine gönder", "şu diyen kişiye gönder" gibi suçlayan ya da işaret eden
+  kapanış YOK. Kalıp: "Bunu, ilgilenecek bir tanıdığına gönder, o da öğrensin." Konuya göre küçük farklar olabilir
+  ("Bunu, işine yarayacak bir tanıdığına gönder.", "Bunu, merak eden bir tanıdığına gönder, o da bilsin.") ama ton hep
+  yumuşak, paylaşmaya davet eden ve kimseyi suçlamayan. Son kart: "Bir tanıdığına gönder" + alt satır "o da öğrensin".
+  Genel "beğen, paylaş, takip et" asla yok. Doktor satırı varsa gönder cümlesinden önce gelir; gönder cümlesi her zaman en
+  sondadır. Kapanış 12 kelimeyi geçmez.
 - Anlatılan kişi ebeveyndir ("sen"). Karakterler: anne, baba, çocuk (yaşa uygun: bebek, yürümeye başlayan, okul çocuğu, ergen).
   Komiklik varsa yumuşak ve sevecen; çocukla alay yok.
 - Ekranda: kapak yazısı (cizgi.py `kapak`, küçük harf), ipucu kartları ("1. ...", "2. ...", "3. ..." başlıklı), kaynak kartı,
@@ -90,7 +87,7 @@ Cem'e yazılan her şey Türkçe, kısa ve sade; uzun tire (em dash) asla kullan
   `https://raw.githubusercontent.com/caltun90/ebeveyninpusulasi-social/main/videos/<dosya>` (olmazsa jsDelivr).
 - Yayın saati 20:30 (Europe/Istanbul), Buffer API ile customScheduled. Buffer'ın kendi saat dilimleri (queue) kullanılmaz.
 - Instagram: Reel, akışta da görünsün, isAiGenerated true. TikTok: video.
-- Açıklama: kanca cümlesi + 2-3 cümlelik özet + videodaki gönder cümlesi (ör. "Bunu eşine gönder.") + "Senin çocuğunda nasıldı? Yorumlara yaz." tarzı tek soru + "Kaynak: <kurum>"
+- Açıklama: kanca cümlesi + 2-3 cümlelik özet + videodaki gönder cümlesi (ör. "Bunu, ilgilenecek bir tanıdığına gönder, o da öğrensin.") + "Senin çocuğunda nasıldı? Yorumlara yaz." tarzı tek soru + "Kaynak: <kurum>"
   + en fazla 6 etiket (#ebeveyninpusulasi #çocukgelişimi dahil).
 - log.json kaydı: {date, slug, format, yas_grubu, konu, baslik, kaynaklar, sure_sn, instagram_post, tiktok_post}.
 
