@@ -72,7 +72,10 @@ Cem'e yazılan her şey Türkçe, kısa ve sade; uzun tire (em dash) asla kullan
 - okuloncesi (5 yaş, iki kuyruk, hardal elbise): dur, uzgun (tavşan sarılı).
 - okul (9 yaş, gözlüklü, turuncu kapüşonlu, sırt çantası): dur, uzgun (eller başında).
 - ergen (14 yaş kız, lila kapüşonlu): dur (telefonla), kizgin (kollar bağlı).
-- Mekânlar: salon, mutfak, cocuk-odasi, gece-odasi, bebek-odasi, yemek-odasi (akşam), banyo, park, okul-onu.
+- anneanne (60'lı yaş, gri kıvırcık saç, gözlük, bordo hırka, hardal etek): dur (eller önde, gülümser),
+  konus (işaret parmağı yukarıda, el belde; "büyüklerin dediği" sahneleri). Anneanne ya da babaanne olarak kullanılır. h yaklaşık 1080.
+- dede (kel, beyaz bıyık, gözlük, kahve süveter yelek): dur (eller arkada), konus (el açık anlatıyor). h yaklaşık 1120.
+- Mekânlar: salon, mutfak, cocuk-odasi, gece-odasi, bebek-odasi, yemek-odasi (akşam), banyo, park, okul-onu, sinif (ilkokul sınıfı, boş yeşil tahta, sıralar).
   Dünya: yükseklik 1920 (genişlik 3440). Ev içi sahnelerde zemin/halı ortası y yaklaşık 1700-1760, sahne ortası x yaklaşık 1720.
 - Pozlarda karakter.json yok (konuşan ağız yok, anlatıcı sesi var). Göz kırpma için isteğe bağlı `gozler` eklenebilir.
 - Örnek hikâye: `yumurta/stories/2026-12-07-agu/cizgi.py`. Yeni videoyu bundan kopyalayarak başla.
