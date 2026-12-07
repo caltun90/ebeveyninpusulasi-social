@@ -1,5 +1,7 @@
 # Çizgi stili (Cem, 4 Aralık 2026)
 
+> **Ebeveynin Pusulası notu:** Bu kanalda aşağıdaki "Görsel üretimi (ChatGPT)" bölümü ve Supabase/OpenAI adımları KULLANILMAZ. Günlük görev yalnızca `karakter/` ve `arkaplan/` kütüphanesini kullanır (KIT.md). Render bu oturumda yapılır.
+
 Viral çizgi sayfalarındaki gibi 2B, kalın konturlu, düz renkli karakterler ve resimli mekânlar. Karakterleri ve
 arka planları **ChatGPT (gpt-image)** çizer; ağız, göz kırpma, nefes, kahkaha, yürüme/uçma, kamera, efekt ve altyazıyı
 bu motor kodla canlandırır. Ses, kelime saatleri ve müzik yumurta akışındakiyle aynıdır (`yumurta/tools/ses.py`,
