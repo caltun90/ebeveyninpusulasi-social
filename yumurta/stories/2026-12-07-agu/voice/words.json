@@ -2,483 +2,483 @@
 "words": [
 {
 "word": "Bebeğin",
-"start": 0.045,
-"end": 0.425
+"start": 0.08,
+"end": 0.382
 },
 {
 "word": "\"agu\"",
-"start": 0.425,
-"end": 0.693
+"start": 0.402,
+"end": 0.783
 },
 {
 "word": "dediğinde",
-"start": 0.693,
-"end": 1.185
+"start": 0.803,
+"end": 1.205
 },
 {
 "word": "sen",
-"start": 1.185,
-"end": 1.341
+"start": 1.366,
+"end": 1.507
 },
 {
 "word": "ne",
-"start": 1.341,
-"end": 1.497
+"start": 1.527,
+"end": 1.587
 },
 {
 "word": "yapıyorsun?",
-"start": 1.497,
-"end": 1.989
+"start": 1.627,
+"end": 1.969
 },
 {
 "word": "O",
-"start": 2.225,
+"start": 2.365,
 "end": 2.426
 },
 {
 "word": "minik",
-"start": 2.426,
-"end": 2.77
+"start": 2.466,
+"end": 2.726
 },
 {
 "word": "ses",
-"start": 2.77,
-"end": 2.97
+"start": 2.766,
+"end": 3.027
 },
 {
 "word": "aslında",
-"start": 2.97,
-"end": 3.458
+"start": 3.147,
+"end": 3.528
 },
 {
 "word": "sana",
-"start": 3.458,
-"end": 3.802
+"start": 3.548,
+"end": 3.788
 },
 {
 "word": "atılmış",
-"start": 3.802,
-"end": 4.289
+"start": 3.888,
+"end": 4.269
 },
 {
 "word": "bir",
 "start": 4.289,
-"end": 4.49
+"end": 4.369
 },
 {
 "word": "top.",
-"start": 4.49,
-"end": 4.69
+"start": 4.409,
+"end": 4.77
 },
 {
 "word": "Harvard",
-"start": 4.927,
-"end": 5.28
+"start": 5.189,
+"end": 5.551
 },
 {
 "word": "Üniversitesi'ndeki",
-"start": 5.28,
-"end": 6.518
+"start": 5.591,
+"end": 6.315
 },
 {
 "word": "uzmanlar",
-"start": 6.518,
-"end": 7.019
+"start": 6.415,
+"end": 6.898
 },
 {
 "word": "buna",
-"start": 7.019,
-"end": 7.373
+"start": 6.938,
+"end": 7.159
 },
 {
 "word": "\"ver",
-"start": 7.373,
-"end": 7.579
+"start": 7.179,
+"end": 7.622
 },
 {
 "word": "ve",
-"start": 7.579,
-"end": 7.786
+"start": 7.662,
+"end": 7.762
 },
 {
 "word": "al\"",
-"start": 7.786,
-"end": 7.992
+"start": 7.923,
+"end": 8.064
 },
 {
 "word": "diyor.",
-"start": 7.992,
-"end": 8.346
+"start": 8.104,
+"end": 8.305
 },
 {
 "word": "Bebek",
-"start": 8.582,
-"end": 9.405
+"start": 8.803,
+"end": 9.104
 },
 {
 "word": "bir",
-"start": 9.405,
-"end": 9.886
+"start": 9.184,
+"end": 9.284
 },
 {
 "word": "sesle,",
-"start": 9.886,
-"end": 10.709
+"start": 9.364,
+"end": 9.825
 },
 {
 "word": "bir",
-"start": 10.946,
-"end": 11.073
+"start": 10.006,
+"end": 10.106
 },
 {
 "word": "bakışla",
-"start": 11.073,
-"end": 11.382
+"start": 10.146,
+"end": 10.708
 },
 {
 "word": "ya",
-"start": 11.382,
-"end": 11.51
+"start": 10.948,
+"end": 11.029
 },
 {
 "word": "da",
-"start": 11.51,
-"end": 11.637
+"start": 11.049,
+"end": 11.129
 },
 {
 "word": "ağlayarak",
-"start": 11.637,
-"end": 12.038
+"start": 11.289,
+"end": 11.831
 },
 {
 "word": "topu",
-"start": 12.038,
-"end": 12.256
+"start": 11.891,
+"end": 12.091
 },
 {
 "word": "sana",
-"start": 12.256,
-"end": 12.475
+"start": 12.111,
+"end": 12.332
 },
 {
 "word": "atar.",
-"start": 12.475,
-"end": 12.693
+"start": 12.372,
+"end": 12.593
 },
 {
 "word": "Sen",
-"start": 12.93,
-"end": 13.127
+"start": 13.192,
+"end": 13.433
 },
 {
 "word": "göz",
-"start": 13.127,
-"end": 13.324
+"start": 13.494,
+"end": 13.715
 },
 {
 "word": "göze",
-"start": 13.324,
-"end": 13.662
+"start": 13.735,
+"end": 13.936
 },
 {
 "word": "gelip",
-"start": 13.662,
-"end": 14.0
+"start": 13.977,
+"end": 14.178
 },
 {
 "word": "cevap",
-"start": 14.0,
-"end": 14.339
+"start": 14.218,
+"end": 14.459
 },
 {
 "word": "verdiğinde",
-"start": 14.339,
-"end": 14.959
+"start": 14.5,
+"end": 15.043
 },
 {
 "word": "top",
-"start": 14.959,
-"end": 15.156
+"start": 15.204,
+"end": 15.385
 },
 {
 "word": "ona",
-"start": 15.156,
-"end": 15.494
+"start": 15.445,
+"end": 15.586
 },
 {
 "word": "geri",
-"start": 15.494,
-"end": 15.832
+"start": 15.606,
+"end": 15.787
 },
 {
 "word": "döner.",
-"start": 15.832,
-"end": 16.17
+"start": 15.807,
+"end": 16.069
 },
 {
 "word": "Bu",
-"start": 16.407,
-"end": 16.625
+"start": 16.587,
+"end": 16.648
 },
 {
 "word": "karşılıklı",
-"start": 16.625,
-"end": 17.313
+"start": 16.728,
+"end": 17.309
 },
 {
 "word": "oyun,",
-"start": 17.313,
-"end": 17.688
+"start": 17.409,
+"end": 17.689
 },
 {
 "word": "beynindeki",
-"start": 17.843,
-"end": 18.476
+"start": 17.85,
+"end": 18.35
 },
 {
 "word": "bağlantıları",
-"start": 18.476,
-"end": 19.254
+"start": 18.41,
+"end": 19.011
 },
 {
 "word": "kurar",
-"start": 19.254,
-"end": 19.599
+"start": 19.092,
+"end": 19.432
 },
 {
 "word": "ve",
-"start": 19.599,
-"end": 19.8
+"start": 19.472,
+"end": 19.552
 },
 {
 "word": "güçlendirir.",
-"start": 19.8,
-"end": 20.434
+"start": 19.592,
+"end": 20.234
 },
 {
 "word": "Üstelik",
-"start": 20.67,
-"end": 21.14
+"start": 20.871,
+"end": 21.192
 },
 {
 "word": "bebek",
-"start": 21.14,
-"end": 21.471
+"start": 21.253,
+"end": 21.493
 },
 {
 "word": "daha",
-"start": 21.471,
-"end": 21.803
+"start": 21.513,
+"end": 21.674
 },
 {
 "word": "konuşmadan",
-"start": 21.803,
-"end": 22.411
+"start": 21.714,
+"end": 22.337
 },
 {
 "word": "dil",
-"start": 22.411,
-"end": 22.604
+"start": 22.477,
+"end": 22.618
 },
 {
 "word": "merkezlerini",
-"start": 22.604,
-"end": 23.35
+"start": 22.658,
+"end": 23.22
 },
 {
 "word": "besler.",
-"start": 23.35,
-"end": 23.682
+"start": 23.26,
+"end": 23.581
 },
 {
 "word": "Peki",
-"start": 23.918,
-"end": 24.271
+"start": 24.159,
+"end": 24.38
 },
 {
 "word": "evde",
-"start": 24.271,
-"end": 24.624
+"start": 24.621,
+"end": 24.841
 },
 {
 "word": "ne",
-"start": 24.624,
-"end": 24.83
+"start": 24.861,
+"end": 24.921
 },
 {
 "word": "yapabilirsin?",
-"start": 24.83,
-"end": 25.624
+"start": 24.962,
+"end": 25.584
 },
 {
 "word": "Bir:",
-"start": 25.86,
-"end": 26.114
+"start": 25.901,
+"end": 26.121
 },
 {
 "word": "onun",
-"start": 26.524,
-"end": 26.819
+"start": 26.543,
+"end": 26.724
 },
 {
 "word": "baktığı",
-"start": 26.819,
-"end": 27.237
+"start": 26.784,
+"end": 27.146
 },
 {
 "word": "şeye",
-"start": 27.237,
-"end": 27.533
+"start": 27.166,
+"end": 27.427
 },
 {
 "word": "sen",
-"start": 27.533,
-"end": 27.705
+"start": 27.467,
+"end": 27.668
 },
 {
 "word": "de",
-"start": 27.705,
-"end": 27.877
+"start": 27.708,
+"end": 27.768
 },
 {
 "word": "bak.",
-"start": 27.877,
-"end": 28.05
+"start": 27.809,
+"end": 27.929
 },
 {
 "word": "İki:",
 "start": 28.286,
-"end": 28.613
+"end": 28.608
 },
 {
 "word": "gördüğünün",
-"start": 28.977,
-"end": 29.495
+"start": 28.628,
+"end": 29.471
 },
 {
 "word": "adını",
-"start": 29.495,
-"end": 29.895
+"start": 29.512,
+"end": 29.813
 },
 {
 "word": "söyle,",
-"start": 29.895,
-"end": 30.177
+"start": 29.853,
+"end": 30.154
 },
 {
 "word": "\"Bu",
-"start": 30.622,
-"end": 30.787
+"start": 30.195,
+"end": 30.677
 },
 {
 "word": "bir",
-"start": 30.787,
-"end": 30.952
+"start": 30.717,
+"end": 30.837
 },
 {
 "word": "top!\"",
-"start": 30.952,
-"end": 31.117
+"start": 30.877,
+"end": 31.118
 },
 {
 "word": "gibi.",
-"start": 31.117,
-"end": 31.4
+"start": 31.139,
+"end": 31.319
 },
 {
 "word": "Üç:",
-"start": 31.636,
-"end": 31.945
+"start": 31.677,
+"end": 31.939
 },
 {
 "word": "sonra",
-"start": 32.309,
-"end": 32.643
+"start": 32.342,
+"end": 32.624
 },
 {
 "word": "sus",
-"start": 32.643,
-"end": 32.838
+"start": 32.684,
+"end": 33.006
 },
 {
 "word": "ve",
-"start": 32.838,
-"end": 33.033
+"start": 33.167,
+"end": 33.248
 },
 {
 "word": "sırayı",
-"start": 33.033,
-"end": 33.506
+"start": 33.288,
+"end": 33.61
 },
 {
 "word": "ona",
-"start": 33.506,
-"end": 33.84
+"start": 33.711,
+"end": 33.852
 },
 {
 "word": "bırak.",
-"start": 33.84,
-"end": 34.175
+"start": 33.872,
+"end": 34.154
 },
 {
 "word": "Mükemmel",
-"start": 34.411,
-"end": 34.796
+"start": 34.431,
+"end": 34.873
 },
 {
 "word": "olmak",
-"start": 34.796,
-"end": 35.068
+"start": 34.913,
+"end": 35.134
 },
 {
 "word": "zorunda",
-"start": 35.068,
-"end": 35.453
+"start": 35.154,
+"end": 35.475
 },
 {
 "word": "değilsin,",
-"start": 35.453,
-"end": 35.838
+"start": 35.495,
+"end": 35.897
 },
 {
 "word": "karşılık",
-"start": 36.184,
-"end": 36.647
+"start": 36.198,
+"end": 36.579
 },
 {
 "word": "vermen",
-"start": 36.647,
-"end": 36.975
+"start": 36.619,
+"end": 36.92
 },
 {
 "word": "yeter.",
-"start": 36.975,
-"end": 37.302
+"start": 36.96,
+"end": 37.241
 },
 {
 "word": "Bir",
-"start": 37.539,
-"end": 37.814
+"start": 37.863,
+"end": 37.943
 },
 {
 "word": "dahaki",
-"start": 37.814,
-"end": 38.484
+"start": 37.984,
+"end": 38.287
 },
 {
 "word": "\"agu\"da",
-"start": 38.484,
-"end": 39.154
+"start": 38.327,
+"end": 38.993
 },
 {
 "word": "top",
-"start": 39.154,
-"end": 39.43
+"start": 39.336,
+"end": 39.558
 },
 {
 "word": "sende.",
-"start": 39.43,
-"end": 39.902
+"start": 39.599,
+"end": 39.942
 }
 ],
 "lines": [
@@ -548,5 +548,6 @@
 "end": 39.902
 }
 ],
-"duration": 40.139
+"duration": 40.139,
+"hizalama": "whisperx-tr"
 }
