@@ -18,14 +18,22 @@ Cem'e yazılan her şey Türkçe, kısa ve sade; uzun tire (em dash) asla kullan
 
 ## Konu
 - Hedef kitle: Türkiye'deki anne babalar. Ton sıcak, suçlamayan, "sen de yalnız değilsin" hissi veren; korkutmayan.
-- Yaşa göre haftalık sıra (Europe/Istanbul günü):
-  - Pazartesi: 0-1 yaş (uyku, emzirme/beslenme, ağlama, ilk sesler, motor gelişim)
-  - Salı: 1-3 yaş (konuşma gecikmesi, öfke nöbeti, tuvalet eğitimi, "hayır" dönemi)
-  - Çarşamba: 3-6 yaş (oyun, ekran süresi, kardeş kıskançlığı, korkular, okul öncesi)
-  - Perşembe: 6-12 yaş (okul, ödev, arkadaşlık, sorumluluk, özgüven)
-  - Cuma: ergenlik (telefon, iletişim, duygu dalgaları, mahremiyet)
-  - Cumartesi: ebeveynin kendisi (sakin kalmak, sınır koymak, ebeveyn tükenmişliği)
-  - Pazar: "doğru bilinen yanlış" (yaygın bir ebeveynlik inancını kaynakla düzelt)
+- Niş (Cem, 7 Aralık 2026): "Anne babanın yanlış bildiği ya da bilmediği küçük gelişim gerçekleri, evde hemen kullanılacak
+  bir cümleyle." Herkesi ilgilendiren davranış ve iletişim konuları önce gelir. Ayrıntılı niş çalışması ve öncelikli 30 konu
+  `KONULAR.md` içinde: konu seçerken önce bu listeden, log.json'da olmayan en üstteki uygun konuyu al. Liste bitince aynı
+  formata ve aynı paylaşılma mantığına uyan yeni konu bul ve KONULAR.md'ye ekle.
+- Her konu izleyicinin birine GÖNDERECEĞİ bir video olmalı (Instagram'da en güçlü sinyal "sends per reach"). Şu dört duygudan
+  birini taşısın: "bu tam bizim ev", "bunu bilmiyordum", "bunu söyle, bunu söyleme", "suçlu değilsin".
+- Formata göre haftalık sıra (Europe/Istanbul günü):
+  - Pazartesi: Bunu söyleme, bunu söyle (hazır cümle değişimi)
+  - Salı: Bu normal mi? (yaşa göre davranış, endişeyi azaltır)
+  - Çarşamba: Büyüklerin dediği ve bilim (kucağa alma, yürüteç, "üşütürsün" gibi yaygın inançları kaynakla düzelt)
+  - Perşembe: Çocuğun aslında şunu demek istiyor (davranışın arkasındaki neden)
+  - Cuma: Ekran, telefon, okul (en geniş kitle)
+  - Cumartesi: Ebeveynin kendisi (suçluluk, yorgunluk, sabır, eşler arası)
+  - Pazar: Bunu bilmiyordum (şaşırtıcı ama kaynaklı bilgi)
+- Yaş çeşitliliği: aynı yaş grubu (0-1, 1-3, 3-6, 6-12, ergen) haftada en fazla 2 kez. Bebeğe özel teknik konular
+  (emzirme pozisyonu, mama miktarı) haftada en fazla 1 kez.
 - log.json'daki konuları tekrar etme. Her konu tek soruya cevap verir ve izleyicinin kendini tanıdığı bir an ile açılır.
 - Her bilgi en az iki güvenilir kaynakla doğrulanır: WHO, UNICEF, AAP (healthychildren.org), CDC (Learn the Signs, Act Early),
   NHS, Harvard Center on the Developing Child, Zero to Three, T.C. Sağlık Bakanlığı, hakemli yayınlar. Yaş dönüm noktalarında
@@ -37,7 +45,17 @@ Cem'e yazılan her şey Türkçe, kısa ve sade; uzun tire (em dash) asla kullan
 ## Senaryo
 - 45-60 sn, 110-150 kelime, her satır tek cümle. Yapı: kanca (en fazla 8 kelime, 2 sn dolmadan biter; ebeveynin yaşadığı an
   ya da sorusu: "İki yaşında hâlâ konuşmuyor mu?") → neden oluyor (1-2 satır, gelişimsel açıklama) → 2-3 pratik ipucu
-  (her biri tek satır, somut, evde hemen yapılabilir) → gerekirse "ne zaman doktora" satırı → sıcak tek satırlık kapanış.
+  (her biri tek satır, somut, evde hemen yapılabilir) → gerekirse "ne zaman doktora" satırı → GÖNDER kapanışı (son satır, aşağıda).
+- GÖNDER kapanışı (Cem, 7 Aralık 2026): son seslendirme satırı ve son kart, videoyu konuya uyan belirli birine göndermeye
+  çağırır. "Arkadaşına" ile sınırlı değil; hedef konuya göre değişir: eş, anneanne, babaanne, bir tanıdık, aynı dertteki
+  anne baba. Büyükler de çocuklarına gönderebilsin. Kalıplar:
+  - "Bunu, [durum] bir tanıdığına gönder." (ör. "Bunu, çocuğu her akşam yatmamak için direnen bir tanıdığına gönder.")
+  - "Bunu eşine gönder." (iletişim, bağırma, övgü, tartışma konuları)
+  - "Bunu, '[inanç]' diyen anneanneye, babaanneye gönder." (büyüklerin dediği ve bilim)
+  - "Bunu torunu olan birine gönder." (büyüklerin paylaşabileceği konular)
+  - "Bunu, sabrı bugün taşan bir tanıdığına gönder. Yalnız değil." (ebeveynin kendisi)
+  Genel "beğen, paylaş, takip et" asla yok. Doktor satırı varsa gönder cümlesinden önce gelir; gönder cümlesi her zaman en sondadır. Son kart: gönderme cümlesi +
+  küçük gönder oku ve pusula. Kapanış 12 kelimeyi geçmez.
 - Anlatılan kişi ebeveyndir ("sen"). Karakterler: anne, baba, çocuk (yaşa uygun: bebek, yürümeye başlayan, okul çocuğu, ergen).
   Komiklik varsa yumuşak ve sevecen; çocukla alay yok.
 - Ekranda: kapak yazısı (cizgi.py `kapak`, küçük harf), ipucu kartları ("1. ...", "2. ...", "3. ..." başlıklı), kaynak kartı,
@@ -69,9 +87,9 @@ Cem'e yazılan her şey Türkçe, kısa ve sade; uzun tire (em dash) asla kullan
   `https://raw.githubusercontent.com/caltun90/ebeveyninpusulasi-social/main/videos/<dosya>` (olmazsa jsDelivr).
 - Yayın saati 20:30 (Europe/Istanbul), Buffer API ile customScheduled. Buffer'ın kendi saat dilimleri (queue) kullanılmaz.
 - Instagram: Reel, akışta da görünsün, isAiGenerated true. TikTok: video.
-- Açıklama: kanca cümlesi + 2-3 cümlelik özet + "Senin çocuğunda nasıldı? Yorumlara yaz." tarzı tek soru + "Kaynak: <kurum>"
+- Açıklama: kanca cümlesi + 2-3 cümlelik özet + videodaki gönder cümlesi (ör. "Bunu eşine gönder.") + "Senin çocuğunda nasıldı? Yorumlara yaz." tarzı tek soru + "Kaynak: <kurum>"
   + en fazla 6 etiket (#ebeveyninpusulasi #çocukgelişimi dahil).
-- log.json kaydı: {date, slug, yas_grubu, konu, baslik, kaynaklar, sure_sn, instagram_post, tiktok_post}.
+- log.json kaydı: {date, slug, format, yas_grubu, konu, baslik, kaynaklar, sure_sn, instagram_post, tiktok_post}.
 
 ## Öğrenilenler
 - Ses: Gemini sesi **Sulafat**. Build: `ses.py build --tempo 1.1 --kanca 1.45` (kanca 2 sn altında bitsin diye).
