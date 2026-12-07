@@ -1,0 +1,553 @@
+{
+"words": [
+{
+"word": "Bebeğin",
+"start": 0.08,
+"end": 0.382
+},
+{
+"word": "\"agu\"",
+"start": 0.402,
+"end": 0.783
+},
+{
+"word": "dediğinde",
+"start": 0.803,
+"end": 1.205
+},
+{
+"word": "sen",
+"start": 1.366,
+"end": 1.507
+},
+{
+"word": "ne",
+"start": 1.527,
+"end": 1.587
+},
+{
+"word": "yapıyorsun?",
+"start": 1.627,
+"end": 1.969
+},
+{
+"word": "O",
+"start": 2.365,
+"end": 2.426
+},
+{
+"word": "minik",
+"start": 2.466,
+"end": 2.726
+},
+{
+"word": "ses",
+"start": 2.766,
+"end": 3.027
+},
+{
+"word": "aslında",
+"start": 3.147,
+"end": 3.528
+},
+{
+"word": "sana",
+"start": 3.548,
+"end": 3.788
+},
+{
+"word": "atılmış",
+"start": 3.888,
+"end": 4.269
+},
+{
+"word": "bir",
+"start": 4.289,
+"end": 4.369
+},
+{
+"word": "top.",
+"start": 4.409,
+"end": 4.77
+},
+{
+"word": "Harvard",
+"start": 5.189,
+"end": 5.551
+},
+{
+"word": "Üniversitesi'ndeki",
+"start": 5.591,
+"end": 6.315
+},
+{
+"word": "uzmanlar",
+"start": 6.415,
+"end": 6.898
+},
+{
+"word": "buna",
+"start": 6.938,
+"end": 7.159
+},
+{
+"word": "\"ver",
+"start": 7.179,
+"end": 7.622
+},
+{
+"word": "ve",
+"start": 7.662,
+"end": 7.762
+},
+{
+"word": "al\"",
+"start": 7.923,
+"end": 8.064
+},
+{
+"word": "diyor.",
+"start": 8.104,
+"end": 8.305
+},
+{
+"word": "Bebek",
+"start": 8.803,
+"end": 9.104
+},
+{
+"word": "bir",
+"start": 9.184,
+"end": 9.284
+},
+{
+"word": "sesle,",
+"start": 9.364,
+"end": 9.825
+},
+{
+"word": "bir",
+"start": 10.006,
+"end": 10.106
+},
+{
+"word": "bakışla",
+"start": 10.146,
+"end": 10.708
+},
+{
+"word": "ya",
+"start": 10.948,
+"end": 11.029
+},
+{
+"word": "da",
+"start": 11.049,
+"end": 11.129
+},
+{
+"word": "ağlayarak",
+"start": 11.289,
+"end": 11.831
+},
+{
+"word": "topu",
+"start": 11.891,
+"end": 12.091
+},
+{
+"word": "sana",
+"start": 12.111,
+"end": 12.332
+},
+{
+"word": "atar.",
+"start": 12.372,
+"end": 12.593
+},
+{
+"word": "Sen",
+"start": 13.192,
+"end": 13.433
+},
+{
+"word": "göz",
+"start": 13.494,
+"end": 13.715
+},
+{
+"word": "göze",
+"start": 13.735,
+"end": 13.936
+},
+{
+"word": "gelip",
+"start": 13.977,
+"end": 14.178
+},
+{
+"word": "cevap",
+"start": 14.218,
+"end": 14.459
+},
+{
+"word": "verdiğinde",
+"start": 14.5,
+"end": 15.043
+},
+{
+"word": "top",
+"start": 15.204,
+"end": 15.385
+},
+{
+"word": "ona",
+"start": 15.445,
+"end": 15.586
+},
+{
+"word": "geri",
+"start": 15.606,
+"end": 15.787
+},
+{
+"word": "döner.",
+"start": 15.807,
+"end": 16.069
+},
+{
+"word": "Bu",
+"start": 16.587,
+"end": 16.648
+},
+{
+"word": "karşılıklı",
+"start": 16.728,
+"end": 17.309
+},
+{
+"word": "oyun,",
+"start": 17.409,
+"end": 17.689
+},
+{
+"word": "beynindeki",
+"start": 17.85,
+"end": 18.35
+},
+{
+"word": "bağlantıları",
+"start": 18.41,
+"end": 19.011
+},
+{
+"word": "kurar",
+"start": 19.092,
+"end": 19.432
+},
+{
+"word": "ve",
+"start": 19.472,
+"end": 19.552
+},
+{
+"word": "güçlendirir.",
+"start": 19.592,
+"end": 20.234
+},
+{
+"word": "Üstelik",
+"start": 20.871,
+"end": 21.192
+},
+{
+"word": "bebek",
+"start": 21.253,
+"end": 21.493
+},
+{
+"word": "daha",
+"start": 21.513,
+"end": 21.674
+},
+{
+"word": "konuşmadan",
+"start": 21.714,
+"end": 22.337
+},
+{
+"word": "dil",
+"start": 22.477,
+"end": 22.618
+},
+{
+"word": "merkezlerini",
+"start": 22.658,
+"end": 23.22
+},
+{
+"word": "besler.",
+"start": 23.26,
+"end": 23.581
+},
+{
+"word": "Peki",
+"start": 24.159,
+"end": 24.38
+},
+{
+"word": "evde",
+"start": 24.621,
+"end": 24.841
+},
+{
+"word": "ne",
+"start": 24.861,
+"end": 24.921
+},
+{
+"word": "yapabilirsin?",
+"start": 24.962,
+"end": 25.584
+},
+{
+"word": "Bir:",
+"start": 25.901,
+"end": 26.121
+},
+{
+"word": "onun",
+"start": 26.543,
+"end": 26.724
+},
+{
+"word": "baktığı",
+"start": 26.784,
+"end": 27.146
+},
+{
+"word": "şeye",
+"start": 27.166,
+"end": 27.427
+},
+{
+"word": "sen",
+"start": 27.467,
+"end": 27.668
+},
+{
+"word": "de",
+"start": 27.708,
+"end": 27.768
+},
+{
+"word": "bak.",
+"start": 27.809,
+"end": 27.929
+},
+{
+"word": "İki:",
+"start": 28.286,
+"end": 28.608
+},
+{
+"word": "gördüğünün",
+"start": 28.628,
+"end": 29.471
+},
+{
+"word": "adını",
+"start": 29.512,
+"end": 29.813
+},
+{
+"word": "söyle,",
+"start": 29.853,
+"end": 30.154
+},
+{
+"word": "\"Bu",
+"start": 30.195,
+"end": 30.677
+},
+{
+"word": "bir",
+"start": 30.717,
+"end": 30.837
+},
+{
+"word": "top!\"",
+"start": 30.877,
+"end": 31.118
+},
+{
+"word": "gibi.",
+"start": 31.139,
+"end": 31.319
+},
+{
+"word": "Üç:",
+"start": 31.677,
+"end": 31.939
+},
+{
+"word": "sonra",
+"start": 32.342,
+"end": 32.624
+},
+{
+"word": "sus",
+"start": 32.684,
+"end": 33.006
+},
+{
+"word": "ve",
+"start": 33.167,
+"end": 33.248
+},
+{
+"word": "sırayı",
+"start": 33.288,
+"end": 33.61
+},
+{
+"word": "ona",
+"start": 33.711,
+"end": 33.852
+},
+{
+"word": "bırak.",
+"start": 33.872,
+"end": 34.154
+},
+{
+"word": "Mükemmel",
+"start": 34.431,
+"end": 34.873
+},
+{
+"word": "olmak",
+"start": 34.913,
+"end": 35.134
+},
+{
+"word": "zorunda",
+"start": 35.154,
+"end": 35.475
+},
+{
+"word": "değilsin,",
+"start": 35.495,
+"end": 35.897
+},
+{
+"word": "karşılık",
+"start": 36.198,
+"end": 36.579
+},
+{
+"word": "vermen",
+"start": 36.619,
+"end": 36.92
+},
+{
+"word": "yeter.",
+"start": 36.96,
+"end": 37.241
+},
+{
+"word": "Bir",
+"start": 37.863,
+"end": 37.943
+},
+{
+"word": "dahaki",
+"start": 37.984,
+"end": 38.287
+},
+{
+"word": "\"agu\"da",
+"start": 38.327,
+"end": 38.993
+},
+{
+"word": "top",
+"start": 39.336,
+"end": 39.558
+},
+{
+"word": "sende.",
+"start": 39.599,
+"end": 39.942
+}
+],
+"lines": [
+{
+"text": "Bebeğin \"agu\" dediğinde sen ne yapıyorsun?",
+"start": 0.045,
+"end": 1.989
+},
+{
+"text": "O minik ses aslında sana atılmış bir top.",
+"start": 2.225,
+"end": 4.69
+},
+{
+"text": "Harvard Üniversitesi'ndeki uzmanlar buna \"ver ve al\" diyor.",
+"start": 4.927,
+"end": 8.346
+},
+{
+"text": "Bebek bir sesle, bir bakışla ya da ağlayarak topu sana atar.",
+"start": 8.582,
+"end": 12.693
+},
+{
+"text": "Sen göz göze gelip cevap verdiğinde top ona geri döner.",
+"start": 12.93,
+"end": 16.17
+},
+{
+"text": "Bu karşılıklı oyun, beynindeki bağlantıları kurar ve güçlendirir.",
+"start": 16.407,
+"end": 20.434
+},
+{
+"text": "Üstelik bebek daha konuşmadan dil merkezlerini besler.",
+"start": 20.67,
+"end": 23.682
+},
+{
+"text": "Peki evde ne yapabilirsin?",
+"start": 23.918,
+"end": 25.624
+},
+{
+"text": "Bir: onun baktığı şeye sen de bak.",
+"start": 25.86,
+"end": 28.05
+},
+{
+"text": "İki: gördüğünün adını söyle, \"Bu bir top!\" gibi.",
+"start": 28.286,
+"end": 31.4
+},
+{
+"text": "Üç: sonra sus ve sırayı ona bırak.",
+"start": 31.636,
+"end": 34.175
+},
+{
+"text": "Mükemmel olmak zorunda değilsin, karşılık vermen yeter.",
+"start": 34.411,
+"end": 37.302
+},
+{
+"text": "Bir dahaki \"agu\"da top sende.",
+"start": 37.539,
+"end": 39.902
+}
+],
+"duration": 40.139,
+"hizalama": "whisperx-tr"
+}

@@ -1,0 +1,14 @@
+WhisperX hizalama (tr, ses: voice.ogg): 96 kelime, 13/13 satır ölçüldü, tahminle ortalama fark 0.16 sn, en büyük 0.94 sn
+00 tamam  skor 0.86  ort. fark 0.11 sn  en büyük 0.19 sn | Bebeğin "agu" dediğinde sen ne yapıyorsun?
+01 tamam  skor 0.88  ort. fark 0.08 sn  en büyük 0.18 sn | O minik ses aslında sana atılmış bir top.
+02 tamam  skor 0.87  ort. fark 0.16 sn  en büyük 0.31 sn | Harvard Üniversitesi'ndeki uzmanlar buna "ver ve al" diyor.
+03 tamam  skor 0.89  ort. fark 0.41 sn  en büyük 0.94 sn | Bebek bir sesle, bir bakışla ya da ağlayarak topu sana atar.
+04 tamam  skor 0.93  ort. fark 0.24 sn  en büyük 0.41 sn | Sen göz göze gelip cevap verdiğinde top ona geri döner.
+05 tamam  skor 0.94  ort. fark 0.12 sn  en büyük 0.21 sn | Bu karşılıklı oyun, beynindeki bağlantıları kurar ve güçlendirir.
+06 tamam  skor 0.90  ort. fark 0.09 sn  en büyük 0.20 sn | Üstelik bebek daha konuşmadan dil merkezlerini besler.
+07 tamam  skor 0.92  ort. fark 0.24 sn  en büyük 0.35 sn | Peki evde ne yapabilirsin?
+08 tamam  skor 0.92  ort. fark 0.04 sn  en büyük 0.07 sn | Bir: onun baktığı şeye sen de bak.
+09 tamam  skor 0.90  ort. fark 0.13 sn  en büyük 0.43 sn | İki: gördüğünün adını söyle, "Bu bir top!" gibi.
+10 tamam  skor 0.96  ort. fark 0.13 sn  en büyük 0.33 sn | Üç: sonra sus ve sırayı ona bırak.
+11 tamam  skor 0.90  ort. fark 0.05 sn  en büyük 0.12 sn | Mükemmel olmak zorunda değilsin, karşılık vermen yeter.
+12 tamam  skor 0.90  ort. fark 0.20 sn  en büyük 0.32 sn | Bir dahaki "agu"da top sende.
