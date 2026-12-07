@@ -16,6 +16,12 @@ Cem'e yazılan her şey Türkçe, kısa ve sade; uzun tire (em dash) asla kullan
 - Ses: Gemini API ücretsiz katmanı (bu kanala ayrılmış anahtar). Render ve WhisperX: herkese açık depoda GitHub Actions.
   Müzik: yalnızca CC0. Yayın: Buffer ücretsiz plan.
 
+## Hazır video (önce buna bak)
+- Akışın 2. adımından (konu) ÖNCE `hazir/<bugünün tarihi>.json` var mı bak (Europe/Istanbul günü). Varsa Cem o videoyu
+  önceden onaylamıştır: YENİ VİDEO ÜRETME, konu seçme, ses üretme. Dosyadaki `video` yolunun raw.githubusercontent adresinin
+  200 döndüğünü doğrula, Buffer adımına geç: `aciklama` metniyle iki kanala bugün 20:30 (customScheduled) planla, log.json'a
+  dosyadaki alanlarla (+ instagram_post, tiktok_post) kayıt ekle, raporda "hazır video planlandı" de. Diğer kurallar aynı.
+
 ## Konu
 - Hedef kitle: Türkiye'deki anne babalar. Ton sıcak, suçlamayan, "sen de yalnız değilsin" hissi veren; korkutmayan.
 - Niş (Cem, 7 Aralık 2026): "Anne babanın yanlış bildiği ya da bilmediği küçük gelişim gerçekleri, evde hemen kullanılacak
