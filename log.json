@@ -1,1 +1,21 @@
-[]
+[
+  {
+    "date": "2026-12-08",
+    "slug": "kucak",
+    "format": "Büyüklerin dediği ve bilim",
+    "yas_grubu": "0-1",
+    "konu": "\"Kucağa alma, alışır\" doğru mu?",
+    "baslik": "\"Kucağa alma, alışır\" doğru mu?",
+    "kaynaklar": [
+      "AAP HealthyChildren.org: Responding to Your Baby's Cries",
+      "Raising Children Network: Can you spoil a baby?",
+      "Bell ve Ainsworth (1972), Child Development"
+    ],
+    "sure_sn": 34.6,
+    "video": "videos/2026-12-08-kucak-dikey.mp4",
+    "hazir": true,
+    "yayin": "2026-12-08T20:30:00+03:00",
+    "instagram_post": "6b17eed009a259e90c363340",
+    "tiktok_post": "6b17eed04c812eeceb347083"
+  }
+]
