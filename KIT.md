@@ -109,3 +109,4 @@ Cem'e yazılan her şey Türkçe, kısa ve sade; uzun tire (em dash) asla kullan
 - Çizgi stili (7 Aralık 2026): render bu oturumda `python3 cizgi/motor.py yumurta/stories/<ad> --out videos/<ad>-dikey.mp4` (40 sn yaklaşık 2 dk). Önce `bash cizgi/kur.sh` ve `python3 -m pip install --break-system-packages opencv-python-headless`. Fontlar `cizgi/fonts/` içinde. yumurta-render.yml ve story.js artık kullanılmaz.
 - Kare kontrolü: `python3 cizgi/motor.py <hikaye> --stills 0,0.5,1.0,1.9,... --scale 0.35`, kareler `out/kare/`. Karakter kadraj dışında kalmasın: iki karakterli planlarda zoom 1.1-1.25, tek karakterde 1.3-1.6.
 - Akış sırası: ses ve hizalama, cizgi.py, `motor.py --cues`, muzik.yml, `cd yumurta && python3 engine/audio/mix.py stories/<ad>`, render.
+- Üç ayakta karakter dar kadraja sığmaz (9:16'da zoom 1.05 yaklaşık 1030 px genişlik): en fazla iki karakter; anne dur yaklaşık 690 px geniş. Kart başa denk gelirse o kartı y .2'ye al.

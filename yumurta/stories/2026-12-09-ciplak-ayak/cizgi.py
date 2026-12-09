@@ -82,7 +82,7 @@ def kur(s):
                     (W('bir') - .05, c[10] - .05, '1. Çıplak ayak serbest', 'temiz, güvenli zeminde', .42),
                     (W('iki') - .05, c[11] - .05, '2. Üşürse kaymaz çorap', 'buz gibi ayaklara', .42),
                     (W('üç') - .05, c[12] - .05, '3. Elleri sabunla yıka', 'mikrobu asıl bu durdurur', .42),
-                    (W('dışarıda') - .05, c[13] - .05, 'Kaynak', 'NHS, AAP, MedlinePlus', .42),
+                    (W('dışarıda') - .05, c[13] - .05, 'Kaynak', 'NHS, AAP, MedlinePlus', .2),
                     (W('endişen') - .05, c[14] - .05, 'Endişen varsa', 'çocuk doktoruna danış', .42),
                     (W('bunu', 2) - .05, son, 'Bir tanıdığına gönder', 'o da bilsin', .42)],
         'altyazi_y': .8,
