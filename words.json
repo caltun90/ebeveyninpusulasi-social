@@ -1,0 +1,593 @@
+{
+"words": [
+{
+"word": "\"Yere",
+"start": 0.02,
+"end": 0.243
+},
+{
+"word": "basma,",
+"start": 0.263,
+"end": 0.608
+},
+{
+"word": "üşütürsün\"",
+"start": 0.668,
+"end": 1.094
+},
+{
+"word": "doğru",
+"start": 1.317,
+"end": 1.519
+},
+{
+"word": "mu?",
+"start": 1.56,
+"end": 1.62
+},
+{
+"word": "Büyüklerimiz",
+"start": 2.18,
+"end": 2.682
+},
+{
+"word": "bunu",
+"start": 2.723,
+"end": 2.883
+},
+{
+"word": "sevgiden",
+"start": 2.903,
+"end": 3.406
+},
+{
+"word": "söylüyor,",
+"start": 3.426,
+"end": 3.868
+},
+{
+"word": "ama",
+"start": 4.23,
+"end": 4.371
+},
+{
+"word": "bilim",
+"start": 4.431,
+"end": 4.692
+},
+{
+"word": "başka",
+"start": 4.733,
+"end": 5.034
+},
+{
+"word": "diyor.",
+"start": 5.074,
+"end": 5.295
+},
+{
+"word": "Nezleyi",
+"start": 5.834,
+"end": 6.236
+},
+{
+"word": "soğuk",
+"start": 6.256,
+"end": 6.557
+},
+{
+"word": "zemin",
+"start": 6.597,
+"end": 6.878
+},
+{
+"word": "değil,",
+"start": 6.938,
+"end": 7.199
+},
+{
+"word": "virüsler",
+"start": 7.38,
+"end": 7.881
+},
+{
+"word": "yapar.",
+"start": 7.901,
+"end": 8.182
+},
+{
+"word": "Virüs",
+"start": 8.56,
+"end": 8.921
+},
+{
+"word": "öksürükten,",
+"start": 9.102,
+"end": 9.744
+},
+{
+"word": "hapşırıktan",
+"start": 9.904,
+"end": 10.526
+},
+{
+"word": "ve",
+"start": 10.566,
+"end": 10.667
+},
+{
+"word": "ellerden",
+"start": 10.767,
+"end": 11.248
+},
+{
+"word": "bulaşır.",
+"start": 11.289,
+"end": 11.63
+},
+{
+"word": "Yani",
+"start": 12.189,
+"end": 12.412
+},
+{
+"word": "asıl",
+"start": 12.513,
+"end": 12.775
+},
+{
+"word": "mesele",
+"start": 12.816,
+"end": 13.2
+},
+{
+"word": "ayaklar",
+"start": 13.442,
+"end": 13.866
+},
+{
+"word": "değil,",
+"start": 13.887,
+"end": 14.048
+},
+{
+"word": "eller.",
+"start": 14.068,
+"end": 14.23
+},
+{
+"word": "Üstelik",
+"start": 15.389,
+"end": 15.729
+},
+{
+"word": "çıplak",
+"start": 15.79,
+"end": 16.13
+},
+{
+"word": "ayak,",
+"start": 16.17,
+"end": 16.411
+},
+{
+"word": "yürümeyi",
+"start": 16.592,
+"end": 16.972
+},
+{
+"word": "öğrenen",
+"start": 17.053,
+"end": 17.393
+},
+{
+"word": "çocuğa",
+"start": 17.413,
+"end": 17.774
+},
+{
+"word": "iyi",
+"start": 17.875,
+"end": 18.015
+},
+{
+"word": "gelir.",
+"start": 18.035,
+"end": 18.276
+},
+{
+"word": "Ayak",
+"start": 18.634,
+"end": 18.855
+},
+{
+"word": "ve",
+"start": 18.895,
+"end": 18.976
+},
+{
+"word": "parmaklar,",
+"start": 19.016,
+"end": 19.559
+},
+{
+"word": "ayakkabıya",
+"start": 19.76,
+"end": 20.223
+},
+{
+"word": "sıkışmadan",
+"start": 20.263,
+"end": 20.867
+},
+{
+"word": "daha",
+"start": 20.967,
+"end": 21.148
+},
+{
+"word": "sağlıklı",
+"start": 21.169,
+"end": 21.571
+},
+{
+"word": "gelişir.",
+"start": 21.611,
+"end": 21.933
+},
+{
+"word": "Zaten",
+"start": 22.271,
+"end": 22.613
+},
+{
+"word": "küçük",
+"start": 22.633,
+"end": 22.854
+},
+{
+"word": "çocuklara",
+"start": 22.894,
+"end": 23.317
+},
+{
+"word": "evde",
+"start": 23.437,
+"end": 23.659
+},
+{
+"word": "ayakkabı",
+"start": 23.719,
+"end": 24.121
+},
+{
+"word": "gerekmez.",
+"start": 24.141,
+"end": 24.705
+},
+{
+"word": "Peki",
+"start": 25.243,
+"end": 25.443
+},
+{
+"word": "evde",
+"start": 25.644,
+"end": 25.885
+},
+{
+"word": "ne",
+"start": 25.926,
+"end": 26.006
+},
+{
+"word": "yapabilirsin?",
+"start": 26.026,
+"end": 26.628
+},
+{
+"word": "Bir,",
+"start": 26.945,
+"end": 27.146
+},
+{
+"word": "temiz",
+"start": 27.547,
+"end": 27.908
+},
+{
+"word": "ve",
+"start": 27.948,
+"end": 28.028
+},
+{
+"word": "güvenli",
+"start": 28.068,
+"end": 28.429
+},
+{
+"word": "zeminde",
+"start": 28.449,
+"end": 28.85
+},
+{
+"word": "çıplak",
+"start": 28.911,
+"end": 29.252
+},
+{
+"word": "ayağa",
+"start": 29.292,
+"end": 29.532
+},
+{
+"word": "izin",
+"start": 29.592,
+"end": 29.793
+},
+{
+"word": "ver.",
+"start": 29.833,
+"end": 29.953
+},
+{
+"word": "İki,",
+"start": 30.31,
+"end": 30.591
+},
+{
+"word": "ayakları",
+"start": 30.611,
+"end": 31.314
+},
+{
+"word": "buz",
+"start": 31.334,
+"end": 31.555
+},
+{
+"word": "gibiyse",
+"start": 31.615,
+"end": 32.036
+},
+{
+"word": "kaymaz",
+"start": 32.097,
+"end": 32.619
+},
+{
+"word": "tabanlı",
+"start": 32.639,
+"end": 33.02
+},
+{
+"word": "çorap",
+"start": 33.06,
+"end": 33.321
+},
+{
+"word": "giydir.",
+"start": 33.361,
+"end": 33.642
+},
+{
+"word": "Üç,",
+"start": 34.019,
+"end": 34.26
+},
+{
+"word": "mikropları",
+"start": 34.581,
+"end": 35.062
+},
+{
+"word": "durdurmak",
+"start": 35.082,
+"end": 35.523
+},
+{
+"word": "için",
+"start": 35.563,
+"end": 35.784
+},
+{
+"word": "elleri",
+"start": 35.985,
+"end": 36.285
+},
+{
+"word": "sık",
+"start": 36.346,
+"end": 36.546
+},
+{
+"word": "sık",
+"start": 36.586,
+"end": 36.747
+},
+{
+"word": "sabunla",
+"start": 36.787,
+"end": 37.168
+},
+{
+"word": "yıkayın.",
+"start": 37.188,
+"end": 37.509
+},
+{
+"word": "Dışarıda",
+"start": 37.806,
+"end": 38.227
+},
+{
+"word": "ise",
+"start": 38.247,
+"end": 38.508
+},
+{
+"word": "ayakkabı",
+"start": 38.689,
+"end": 39.09
+},
+{
+"word": "ayağı",
+"start": 39.17,
+"end": 39.411
+},
+{
+"word": "korur.",
+"start": 39.451,
+"end": 39.712
+},
+{
+"word": "Endişen",
+"start": 40.09,
+"end": 40.454
+},
+{
+"word": "varsa",
+"start": 40.495,
+"end": 40.838
+},
+{
+"word": "çocuk",
+"start": 40.939,
+"end": 41.162
+},
+{
+"word": "doktoruna",
+"start": 41.182,
+"end": 41.586
+},
+{
+"word": "danış.",
+"start": 41.627,
+"end": 41.829
+},
+{
+"word": "Bunu,",
+"start": 42.489,
+"end": 42.69
+},
+{
+"word": "merak",
+"start": 42.871,
+"end": 43.172
+},
+{
+"word": "eden",
+"start": 43.212,
+"end": 43.392
+},
+{
+"word": "bir",
+"start": 43.412,
+"end": 43.473
+},
+{
+"word": "tanıdığına",
+"start": 43.513,
+"end": 43.954
+},
+{
+"word": "gönder,",
+"start": 43.974,
+"end": 44.355
+},
+{
+"word": "o",
+"start": 44.556,
+"end": 44.596
+},
+{
+"word": "da",
+"start": 44.616,
+"end": 44.697
+},
+{
+"word": "bilsin.",
+"start": 44.717,
+"end": 45.058
+}
+],
+"lines": [
+{
+"text": "\"Yere basma, üşütürsün\" doğru mu?",
+"start": 0.045,
+"end": 1.662
+},
+{
+"text": "Büyüklerimiz bunu sevgiden söylüyor, ama bilim başka diyor.",
+"start": 1.898,
+"end": 5.316
+},
+{
+"text": "Nezleyi soğuk zemin değil, virüsler yapar.",
+"start": 5.553,
+"end": 8.283
+},
+{
+"text": "Virüs öksürükten, hapşırıktan ve ellerden bulaşır.",
+"start": 8.52,
+"end": 11.71
+},
+{
+"text": "Yani asıl mesele ayaklar değil, eller.",
+"start": 11.946,
+"end": 14.15
+},
+{
+"text": "Üstelik çıplak ayak, yürümeyi öğrenen çocuğa iyi gelir.",
+"start": 14.386,
+"end": 18.376
+},
+{
+"text": "Ayak ve parmaklar, ayakkabıya sıkışmadan daha sağlıklı gelişir.",
+"start": 18.613,
+"end": 22.014
+},
+{
+"text": "Zaten küçük çocuklara evde ayakkabı gerekmez.",
+"start": 22.25,
+"end": 24.705
+},
+{
+"text": "Peki evde ne yapabilirsin?",
+"start": 24.941,
+"end": 26.669
+},
+{
+"text": "Bir, temiz ve güvenli zeminde çıplak ayağa izin ver.",
+"start": 26.905,
+"end": 30.074
+},
+{
+"text": "İki, ayakları buz gibiyse kaymaz tabanlı çorap giydir.",
+"start": 30.31,
+"end": 33.763
+},
+{
+"text": "Üç, mikropları durdurmak için elleri sık sık sabunla yıkayın.",
+"start": 33.999,
+"end": 37.549
+},
+{
+"text": "Dışarıda ise ayakkabı ayağı korur.",
+"start": 37.786,
+"end": 39.812
+},
+{
+"text": "Endişen varsa çocuk doktoruna danış.",
+"start": 40.049,
+"end": 41.931
+},
+{
+"text": "Bunu, merak eden bir tanıdığına gönder, o da bilsin.",
+"start": 42.168,
+"end": 45.038
+}
+],
+"duration": 45.274,
+"hizalama": "whisperx-tr"
+}
