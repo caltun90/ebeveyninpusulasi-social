@@ -1,0 +1,15 @@
+WhisperX hizalama (tr, ses: voice.ogg): 111 kelime, 14/14 satır ölçüldü, tahminle ortalama fark 0.08 sn, en büyük 0.55 sn
+00 tamam  skor 0.77  ort. fark 0.06 sn  en büyük 0.15 sn | "Senden nefret ediyorum" mu dedi?
+01 tamam  skor 0.91  ort. fark 0.07 sn  en büyük 0.15 sn | Bu cümle kalbini kırar, ama çoğu zaman anlamı başka.
+02 tamam  skor 0.90  ort. fark 0.15 sn  en büyük 0.33 sn | Çocuk aslında "Şu an çok kızgınım" demek istiyor.
+03 tamam  skor 0.93  ort. fark 0.03 sn  en büyük 0.14 sn | Küçük bir çocuk, büyük öfkesini anlatacak kelimeleri henüz bilmiyor.
+04 tamam  skor 0.90  ort. fark 0.06 sn  en büyük 0.15 sn | Bazen üzüntü, hayal kırıklığı ya da dışlanmışlık da bu cümleye saklanır.
+05 tamam  skor 0.82  ort. fark 0.03 sn  en büyük 0.07 sn | "Ayıp, öyle denir mi?" diye azarlamak yerine şunu dene.
+06 tamam  skor 0.92  ort. fark 0.06 sn  en büyük 0.19 sn | Bir, cevap vermeden önce derin bir nefes al ve sakin kal.
+07 tamam  skor 0.92  ort. fark 0.21 sn  en büyük 0.55 sn | İki, duygusunu adlandır: "Bana çok kızdın, değil mi?"
+08 tamam  skor 0.94  ort. fark 0.04 sn  en büyük 0.15 sn | Üç, duyguya izin ver ama davranışa sınır koy.
+09 tamam  skor 0.86  ort. fark 0.09 sn  en büyük 0.20 sn | "Kızgın olabilirsin, ama bana vurmak yok."
+10 tamam  skor 0.92  ort. fark 0.11 sn  en büyük 0.22 sn | Sakinleşince ona sarıl ve onu neyin kızdırdığını birlikte konuş.
+11 tamam  skor 0.92  ort. fark 0.04 sn  en büyük 0.08 sn | Böylece zamanla öfkesini kelimelerle anlatmayı senden öğrenir.
+12 tamam  skor 0.92  ort. fark 0.09 sn  en büyük 0.19 sn | Endişen varsa çocuk doktoruna danış.
+13 tamam  skor 0.88  ort. fark 0.05 sn  en büyük 0.13 sn | Bunu, işine yarayacak bir tanıdığına gönder.

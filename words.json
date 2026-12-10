@@ -1,0 +1,633 @@
+{
+"words": [
+{
+"word": "\"Senden",
+"start": 0.041,
+"end": 0.365
+},
+{
+"word": "nefret",
+"start": 0.385,
+"end": 0.609
+},
+{
+"word": "ediyorum\"",
+"start": 0.649,
+"end": 0.933
+},
+{
+"word": "mu",
+"start": 0.954,
+"end": 1.014
+},
+{
+"word": "dedi?",
+"start": 1.035,
+"end": 1.197
+},
+{
+"word": "Bu",
+"start": 1.511,
+"end": 1.571
+},
+{
+"word": "cümle",
+"start": 1.611,
+"end": 1.892
+},
+{
+"word": "kalbini",
+"start": 1.912,
+"end": 2.353
+},
+{
+"word": "kırar,",
+"start": 2.373,
+"end": 2.733
+},
+{
+"word": "ama",
+"start": 3.154,
+"end": 3.294
+},
+{
+"word": "çoğu",
+"start": 3.334,
+"end": 3.595
+},
+{
+"word": "zaman",
+"start": 3.615,
+"end": 3.895
+},
+{
+"word": "anlamı",
+"start": 3.935,
+"end": 4.216
+},
+{
+"word": "başka.",
+"start": 4.256,
+"end": 4.597
+},
+{
+"word": "Çocuk",
+"start": 4.951,
+"end": 5.212
+},
+{
+"word": "aslında",
+"start": 5.313,
+"end": 5.756
+},
+{
+"word": "\"Şu",
+"start": 5.776,
+"end": 6.34
+},
+{
+"word": "an",
+"start": 6.4,
+"end": 6.481
+},
+{
+"word": "çok",
+"start": 6.521,
+"end": 6.722
+},
+{
+"word": "kızgınım\"",
+"start": 6.763,
+"end": 7.206
+},
+{
+"word": "demek",
+"start": 7.226,
+"end": 7.487
+},
+{
+"word": "istiyor.",
+"start": 7.528,
+"end": 7.89
+},
+{
+"word": "Küçük",
+"start": 8.184,
+"end": 8.425
+},
+{
+"word": "bir",
+"start": 8.465,
+"end": 8.545
+},
+{
+"word": "çocuk,",
+"start": 8.565,
+"end": 8.866
+},
+{
+"word": "büyük",
+"start": 9.166,
+"end": 9.387
+},
+{
+"word": "öfkesini",
+"start": 9.467,
+"end": 9.908
+},
+{
+"word": "anlatacak",
+"start": 9.988,
+"end": 10.449
+},
+{
+"word": "kelimeleri",
+"start": 10.489,
+"end": 10.97
+},
+{
+"word": "henüz",
+"start": 11.01,
+"end": 11.311
+},
+{
+"word": "bilmiyor.",
+"start": 11.351,
+"end": 11.812
+},
+{
+"word": "Bazen",
+"start": 12.085,
+"end": 12.447
+},
+{
+"word": "üzüntü,",
+"start": 12.587,
+"end": 13.19
+},
+{
+"word": "hayal",
+"start": 13.39,
+"end": 13.712
+},
+{
+"word": "kırıklığı",
+"start": 13.752,
+"end": 14.314
+},
+{
+"word": "ya",
+"start": 14.455,
+"end": 14.535
+},
+{
+"word": "da",
+"start": 14.555,
+"end": 14.635
+},
+{
+"word": "dışlanmışlık",
+"start": 14.695,
+"end": 15.378
+},
+{
+"word": "da",
+"start": 15.418,
+"end": 15.478
+},
+{
+"word": "bu",
+"start": 15.519,
+"end": 15.599
+},
+{
+"word": "cümleye",
+"start": 15.619,
+"end": 15.98
+},
+{
+"word": "saklanır.",
+"start": 16.021,
+"end": 16.482
+},
+{
+"word": "\"Ayıp,",
+"start": 16.836,
+"end": 17.157
+},
+{
+"word": "öyle",
+"start": 17.278,
+"end": 17.478
+},
+{
+"word": "denir",
+"start": 17.518,
+"end": 17.779
+},
+{
+"word": "mi?\"",
+"start": 17.839,
+"end": 17.919
+},
+{
+"word": "diye",
+"start": 17.96,
+"end": 18.14
+},
+{
+"word": "azarlamak",
+"start": 18.2,
+"end": 18.762
+},
+{
+"word": "yerine",
+"start": 18.802,
+"end": 19.103
+},
+{
+"word": "şunu",
+"start": 19.243,
+"end": 19.464
+},
+{
+"word": "dene.",
+"start": 19.504,
+"end": 19.705
+},
+{
+"word": "Bir,",
+"start": 20.017,
+"end": 20.238
+},
+{
+"word": "cevap",
+"start": 20.619,
+"end": 20.9
+},
+{
+"word": "vermeden",
+"start": 20.94,
+"end": 21.401
+},
+{
+"word": "önce",
+"start": 21.461,
+"end": 21.682
+},
+{
+"word": "derin",
+"start": 21.802,
+"end": 22.083
+},
+{
+"word": "bir",
+"start": 22.123,
+"end": 22.224
+},
+{
+"word": "nefes",
+"start": 22.264,
+"end": 22.605
+},
+{
+"word": "al",
+"start": 22.665,
+"end": 22.785
+},
+{
+"word": "ve",
+"start": 22.825,
+"end": 22.926
+},
+{
+"word": "sakin",
+"start": 22.946,
+"end": 23.367
+},
+{
+"word": "kal.",
+"start": 23.407,
+"end": 23.668
+},
+{
+"word": "İki,",
+"start": 23.961,
+"end": 24.202
+},
+{
+"word": "duygusunu",
+"start": 24.222,
+"end": 24.987
+},
+{
+"word": "adlandır:",
+"start": 25.027,
+"end": 25.53
+},
+{
+"word": "\"Bana",
+"start": 25.55,
+"end": 26.234
+},
+{
+"word": "çok",
+"start": 26.275,
+"end": 26.436
+},
+{
+"word": "kızdın,",
+"start": 26.476,
+"end": 26.858
+},
+{
+"word": "değil",
+"start": 26.878,
+"end": 27.039
+},
+{
+"word": "mi?\"",
+"start": 27.08,
+"end": 27.18
+},
+{
+"word": "Üç,",
+"start": 27.534,
+"end": 27.735
+},
+{
+"word": "duyguya",
+"start": 28.097,
+"end": 28.519
+},
+{
+"word": "izin",
+"start": 28.62,
+"end": 28.881
+},
+{
+"word": "ver",
+"start": 28.922,
+"end": 29.163
+},
+{
+"word": "ama",
+"start": 29.304,
+"end": 29.444
+},
+{
+"word": "davranışa",
+"start": 29.505,
+"end": 30.048
+},
+{
+"word": "sınır",
+"start": 30.088,
+"end": 30.39
+},
+{
+"word": "koy.",
+"start": 30.45,
+"end": 30.651
+},
+{
+"word": "\"Kızgın",
+"start": 30.924,
+"end": 31.266
+},
+{
+"word": "olabilirsin,",
+"start": 31.306,
+"end": 31.928
+},
+{
+"word": "ama",
+"start": 32.149,
+"end": 32.29
+},
+{
+"word": "bana",
+"start": 32.33,
+"end": 32.571
+},
+{
+"word": "vurmak",
+"start": 32.611,
+"end": 32.992
+},
+{
+"word": "yok.\"",
+"start": 33.053,
+"end": 33.193
+},
+{
+"word": "Sakinleşince",
+"start": 33.627,
+"end": 34.469
+},
+{
+"word": "ona",
+"start": 34.549,
+"end": 34.689
+},
+{
+"word": "sarıl",
+"start": 34.729,
+"end": 35.15
+},
+{
+"word": "ve",
+"start": 35.21,
+"end": 35.311
+},
+{
+"word": "onu",
+"start": 35.431,
+"end": 35.591
+},
+{
+"word": "neyin",
+"start": 35.651,
+"end": 35.932
+},
+{
+"word": "kızdırdığını",
+"start": 35.972,
+"end": 36.593
+},
+{
+"word": "birlikte",
+"start": 36.633,
+"end": 37.014
+},
+{
+"word": "konuş.",
+"start": 37.054,
+"end": 37.295
+},
+{
+"word": "Böylece",
+"start": 37.668,
+"end": 38.029
+},
+{
+"word": "zamanla",
+"start": 38.07,
+"end": 38.491
+},
+{
+"word": "öfkesini",
+"start": 38.571,
+"end": 39.033
+},
+{
+"word": "kelimelerle",
+"start": 39.053,
+"end": 39.695
+},
+{
+"word": "anlatmayı",
+"start": 39.755,
+"end": 40.257
+},
+{
+"word": "senden",
+"start": 40.297,
+"end": 40.698
+},
+{
+"word": "öğrenir.",
+"start": 40.738,
+"end": 41.039
+},
+{
+"word": "Endişen",
+"start": 41.413,
+"end": 41.836
+},
+{
+"word": "varsa",
+"start": 41.897,
+"end": 42.28
+},
+{
+"word": "çocuk",
+"start": 42.36,
+"end": 42.602
+},
+{
+"word": "doktoruna",
+"start": 42.642,
+"end": 43.066
+},
+{
+"word": "danış.",
+"start": 43.106,
+"end": 43.408
+},
+{
+"word": "Bunu,",
+"start": 43.702,
+"end": 43.964
+},
+{
+"word": "işine",
+"start": 44.165,
+"end": 44.468
+},
+{
+"word": "yarayacak",
+"start": 44.488,
+"end": 44.911
+},
+{
+"word": "bir",
+"start": 44.952,
+"end": 45.012
+},
+{
+"word": "tanıdığına",
+"start": 45.052,
+"end": 45.536
+},
+{
+"word": "gönder.",
+"start": 45.556,
+"end": 45.899
+}
+],
+"lines": [
+{
+"text": "\"Senden nefret ediyorum\" mu dedi?",
+"start": 0.049,
+"end": 1.259
+},
+{
+"text": "Bu cümle kalbini kırar, ama çoğu zaman anlamı başka.",
+"start": 1.511,
+"end": 4.697
+},
+{
+"text": "Çocuk aslında \"Şu an çok kızgınım\" demek istiyor.",
+"start": 4.95,
+"end": 7.931
+},
+{
+"text": "Küçük bir çocuk, büyük öfkesini anlatacak kelimeleri henüz bilmiyor.",
+"start": 8.184,
+"end": 11.832
+},
+{
+"text": "Bazen üzüntü, hayal kırıklığı ya da dışlanmışlık da bu cümleye saklanır.",
+"start": 12.085,
+"end": 16.563
+},
+{
+"text": "\"Ayıp, öyle denir mi?\" diye azarlamak yerine şunu dene.",
+"start": 16.816,
+"end": 19.765
+},
+{
+"text": "Bir, cevap vermeden önce derin bir nefes al ve sakin kal.",
+"start": 20.017,
+"end": 23.688
+},
+{
+"text": "İki, duygusunu adlandır: \"Bana çok kızdın, değil mi?\"",
+"start": 23.94,
+"end": 27.241
+},
+{
+"text": "Üç, duyguya izin ver ama davranışa sınır koy.",
+"start": 27.493,
+"end": 30.692
+},
+{
+"text": "\"Kızgın olabilirsin, ama bana vurmak yok.\"",
+"start": 30.944,
+"end": 33.354
+},
+{
+"text": "Sakinleşince ona sarıl ve onu neyin kızdırdığını birlikte konuş.",
+"start": 33.607,
+"end": 37.415
+},
+{
+"text": "Böylece zamanla öfkesini kelimelerle anlatmayı senden öğrenir.",
+"start": 37.668,
+"end": 41.12
+},
+{
+"text": "Endişen varsa çocuk doktoruna danış.",
+"start": 41.372,
+"end": 43.429
+},
+{
+"text": "Bunu, işine yarayacak bir tanıdığına gönder.",
+"start": 43.681,
+"end": 45.94
+}
+],
+"duration": 46.193,
+"hizalama": "whisperx-tr"
+}
