@@ -110,3 +110,4 @@ Cem'e yazılan her şey Türkçe, kısa ve sade; uzun tire (em dash) asla kullan
 - Kare kontrolü: `python3 cizgi/motor.py <hikaye> --stills 0,0.5,1.0,1.9,... --scale 0.35`, kareler `out/kare/`. Karakter kadraj dışında kalmasın: iki karakterli planlarda zoom 1.1-1.25, tek karakterde 1.3-1.6.
 - Akış sırası: ses ve hizalama, cizgi.py, `motor.py --cues`, muzik.yml, `cd yumurta && python3 engine/audio/mix.py stories/<ad>`, render.
 - Üç ayakta karakter dar kadraja sığmaz (9:16'da zoom 1.05 yaklaşık 1030 px genişlik): en fazla iki karakter; anne dur yaklaşık 690 px geniş. Kart başa denk gelirse o kartı y .2'ye al.
+- Müzik araması (muzik.yml) sorguya uymayan parça getirebilir ("gentle warm piano" ile rap akapella, "calm tender piano" ile cyberpunk geldi): muzik.json başlığına bak, uymuyorsa başka sorgu dene. "lullaby music box" sakin konularda iyi sonuç verdi.
