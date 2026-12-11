@@ -59,5 +59,24 @@
     "yayin": "2026-12-10T20:30:00+03:00",
     "instagram_post": "6b1a86c982ad3202d459b0ff",
     "tiktok_post": "6b1a86c982ad3202d459b108"
+  },
+  {
+    "date": "2026-12-11",
+    "slug": "okul-nasildi",
+    "format": "Ekran, telefon, okul",
+    "yas_grubu": "6-12",
+    "konu": "\"Okul nasıldı?\" yerine ne sorulur?",
+    "baslik": "\"Okul nasıldı?\" deyince hep \"iyi\" mi diyor?",
+    "kaynaklar": [
+      "https://raisingchildren.net.au/school-age/school-learning/school-homework-tips/talking-about-school",
+      "https://www.aboutkidshealth.ca/encouraging-conversation",
+      "https://www.childrens.com/health-wellness/how-to-ask-kids-about-their-day"
+    ],
+    "sure_sn": 47.3,
+    "video": "videos/2026-12-11-okul-nasildi-dikey.mp4",
+    "muzik": "Cute Happy Background Music (Seth_Makes_Sounds, CC0)",
+    "instagram_post": "6b1bd91cbaead1aa1bfe6725",
+    "tiktok_post": "6b1bd91d7b7f7683b5f7e558",
+    "dueAt": "2026-12-11T20:30:00+03:00"
   }
 ]
