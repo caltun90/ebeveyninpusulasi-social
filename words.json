@@ -1,0 +1,683 @@
+{
+"words": [
+{
+"word": "\"Okul",
+"start": 0.04,
+"end": 0.242
+},
+{
+"word": "nasıldı?\"",
+"start": 0.283,
+"end": 0.647
+},
+{
+"word": "deyince",
+"start": 0.667,
+"end": 0.99
+},
+{
+"word": "hep",
+"start": 1.071,
+"end": 1.212
+},
+{
+"word": "\"iyi\"",
+"start": 1.233,
+"end": 1.455
+},
+{
+"word": "mi",
+"start": 1.475,
+"end": 1.556
+},
+{
+"word": "diyor?",
+"start": 1.576,
+"end": 1.778
+},
+{
+"word": "Bu",
+"start": 2.067,
+"end": 2.147
+},
+{
+"word": "soru,",
+"start": 2.188,
+"end": 2.488
+},
+{
+"word": "çocuk",
+"start": 2.588,
+"end": 2.849
+},
+{
+"word": "için",
+"start": 2.889,
+"end": 3.089
+},
+{
+"word": "düşündüğünden",
+"start": 3.149,
+"end": 3.831
+},
+{
+"word": "çok",
+"start": 3.891,
+"end": 4.111
+},
+{
+"word": "daha",
+"start": 4.172,
+"end": 4.372
+},
+{
+"word": "büyük.",
+"start": 4.412,
+"end": 4.693
+},
+{
+"word": "Koca",
+"start": 5.001,
+"end": 5.263
+},
+{
+"word": "bir",
+"start": 5.303,
+"end": 5.403
+},
+{
+"word": "günü",
+"start": 5.423,
+"end": 5.644
+},
+{
+"word": "tek",
+"start": 5.745,
+"end": 5.926
+},
+{
+"word": "kelimeyle",
+"start": 5.966,
+"end": 6.428
+},
+{
+"word": "özetlemesi",
+"start": 6.468,
+"end": 7.011
+},
+{
+"word": "gerekiyor,",
+"start": 7.031,
+"end": 7.554
+},
+{
+"word": "o",
+"start": 7.734,
+"end": 7.775
+},
+{
+"word": "da",
+"start": 7.815,
+"end": 7.935
+},
+{
+"word": "\"iyi\"",
+"start": 8.177,
+"end": 8.337
+},
+{
+"word": "deyip",
+"start": 8.377,
+"end": 8.599
+},
+{
+"word": "geçiyor.",
+"start": 8.639,
+"end": 9.021
+},
+{
+"word": "Üstelik",
+"start": 9.55,
+"end": 9.891
+},
+{
+"word": "okuldan",
+"start": 9.991,
+"end": 10.393
+},
+{
+"word": "yeni",
+"start": 10.453,
+"end": 10.613
+},
+{
+"word": "gelen",
+"start": 10.653,
+"end": 10.914
+},
+{
+"word": "çocuk",
+"start": 10.954,
+"end": 11.215
+},
+{
+"word": "çoğu",
+"start": 11.255,
+"end": 11.476
+},
+{
+"word": "zaman",
+"start": 11.496,
+"end": 11.777
+},
+{
+"word": "yorgun",
+"start": 11.857,
+"end": 12.298
+},
+{
+"word": "ve",
+"start": 12.338,
+"end": 12.439
+},
+{
+"word": "aç.",
+"start": 12.559,
+"end": 12.659
+},
+{
+"word": "Önce",
+"start": 13.109,
+"end": 13.311
+},
+{
+"word": "bir",
+"start": 13.331,
+"end": 13.412
+},
+{
+"word": "şeyler",
+"start": 13.432,
+"end": 13.795
+},
+{
+"word": "yesin,",
+"start": 13.835,
+"end": 14.199
+},
+{
+"word": "biraz",
+"start": 14.38,
+"end": 14.663
+},
+{
+"word": "dinlensin.",
+"start": 14.703,
+"end": 15.268
+},
+{
+"word": "Sonra",
+"start": 15.759,
+"end": 16.061
+},
+{
+"word": "genel",
+"start": 16.222,
+"end": 16.544
+},
+{
+"word": "soru",
+"start": 16.585,
+"end": 16.846
+},
+{
+"word": "yerine",
+"start": 16.866,
+"end": 17.189
+},
+{
+"word": "küçük",
+"start": 17.37,
+"end": 17.712
+},
+{
+"word": "ve",
+"start": 17.752,
+"end": 17.873
+},
+{
+"word": "somut",
+"start": 17.914,
+"end": 18.216
+},
+{
+"word": "sorular",
+"start": 18.256,
+"end": 18.659
+},
+{
+"word": "sor.",
+"start": 18.699,
+"end": 18.88
+},
+{
+"word": "Bir,",
+"start": 19.249,
+"end": 19.43
+},
+{
+"word": "\"Bugün",
+"start": 19.45,
+"end": 20.193
+},
+{
+"word": "seni",
+"start": 20.213,
+"end": 20.414
+},
+{
+"word": "en",
+"start": 20.515,
+"end": 20.595
+},
+{
+"word": "çok",
+"start": 20.635,
+"end": 20.836
+},
+{
+"word": "ne",
+"start": 20.876,
+"end": 20.997
+},
+{
+"word": "güldürdü?\"",
+"start": 21.017,
+"end": 21.58
+},
+{
+"word": "İki,",
+"start": 21.868,
+"end": 22.07
+},
+{
+"word": "\"Teneffüste",
+"start": 22.13,
+"end": 23.079
+},
+{
+"word": "kimle",
+"start": 23.119,
+"end": 23.402
+},
+{
+"word": "oynadın?\"",
+"start": 23.442,
+"end": 23.866
+},
+{
+"word": "Üç,",
+"start": 24.195,
+"end": 24.437
+},
+{
+"word": "\"Bugün",
+"start": 24.939,
+"end": 25.14
+},
+{
+"word": "sana",
+"start": 25.18,
+"end": 25.381
+},
+{
+"word": "kim",
+"start": 25.421,
+"end": 25.622
+},
+{
+"word": "iyi",
+"start": 25.723,
+"end": 25.863
+},
+{
+"word": "davrandı,",
+"start": 25.883,
+"end": 26.426
+},
+{
+"word": "sen",
+"start": 26.808,
+"end": 27.009
+},
+{
+"word": "kime",
+"start": 27.069,
+"end": 27.31
+},
+{
+"word": "iyi",
+"start": 27.37,
+"end": 27.511
+},
+{
+"word": "davrandın?\"",
+"start": 27.531,
+"end": 28.053
+},
+{
+"word": "Bazen",
+"start": 28.603,
+"end": 28.904
+},
+{
+"word": "önce",
+"start": 28.944,
+"end": 29.105
+},
+{
+"word": "sen",
+"start": 29.145,
+"end": 29.346
+},
+{
+"word": "anlat:",
+"start": 29.386,
+"end": 29.668
+},
+{
+"word": "\"Bil",
+"start": 29.688,
+"end": 30.311
+},
+{
+"word": "bakalım",
+"start": 30.351,
+"end": 30.692
+},
+{
+"word": "bugün",
+"start": 30.712,
+"end": 30.954
+},
+{
+"word": "işte",
+"start": 30.974,
+"end": 31.195
+},
+{
+"word": "ne",
+"start": 31.275,
+"end": 31.436
+},
+{
+"word": "oldu?\"",
+"start": 31.516,
+"end": 31.777
+},
+{
+"word": "Anlatmaya",
+"start": 32.105,
+"end": 32.527
+},
+{
+"word": "başlayınca",
+"start": 32.567,
+"end": 33.069
+},
+{
+"word": "telefonu",
+"start": 33.129,
+"end": 33.551
+},
+{
+"word": "bırak",
+"start": 33.591,
+"end": 33.872
+},
+{
+"word": "ve",
+"start": 33.932,
+"end": 34.053
+},
+{
+"word": "\"Sonra",
+"start": 34.073,
+"end": 34.695
+},
+{
+"word": "ne",
+"start": 34.715,
+"end": 34.796
+},
+{
+"word": "oldu?\"",
+"start": 34.856,
+"end": 35.097
+},
+{
+"word": "diye",
+"start": 35.378,
+"end": 35.539
+},
+{
+"word": "sor.",
+"start": 35.579,
+"end": 35.759
+},
+{
+"word": "Sohbet",
+"start": 36.309,
+"end": 36.67
+},
+{
+"word": "çoğu",
+"start": 36.71,
+"end": 36.911
+},
+{
+"word": "zaman",
+"start": 36.931,
+"end": 37.172
+},
+{
+"word": "akşam",
+"start": 37.272,
+"end": 37.594
+},
+{
+"word": "yemeğinde",
+"start": 37.634,
+"end": 38.115
+},
+{
+"word": "ya",
+"start": 38.236,
+"end": 38.316
+},
+{
+"word": "da",
+"start": 38.356,
+"end": 38.437
+},
+{
+"word": "yatmadan",
+"start": 38.497,
+"end": 38.958
+},
+{
+"word": "önce",
+"start": 38.999,
+"end": 39.159
+},
+{
+"word": "kendiliğinden",
+"start": 39.199,
+"end": 39.801
+},
+{
+"word": "açılır.",
+"start": 39.821,
+"end": 40.102
+},
+{
+"word": "Bazı",
+"start": 40.431,
+"end": 40.672
+},
+{
+"word": "günler",
+"start": 40.692,
+"end": 41.014
+},
+{
+"word": "hiç",
+"start": 41.055,
+"end": 41.236
+},
+{
+"word": "anlatmak",
+"start": 41.276,
+"end": 41.659
+},
+{
+"word": "istemeyebilir,",
+"start": 41.699,
+"end": 42.323
+},
+{
+"word": "bu",
+"start": 42.685,
+"end": 42.766
+},
+{
+"word": "da",
+"start": 42.806,
+"end": 42.887
+},
+{
+"word": "normal.",
+"start": 42.927,
+"end": 43.269
+},
+{
+"word": "Bunu,",
+"start": 43.578,
+"end": 43.779
+},
+{
+"word": "işine",
+"start": 43.96,
+"end": 44.242
+},
+{
+"word": "yarayacak",
+"start": 44.262,
+"end": 44.664
+},
+{
+"word": "bir",
+"start": 44.704,
+"end": 44.784
+},
+{
+"word": "tanıdığına",
+"start": 44.824,
+"end": 45.307
+},
+{
+"word": "gönder,",
+"start": 45.347,
+"end": 45.688
+},
+{
+"word": "o",
+"start": 46.05,
+"end": 46.09
+},
+{
+"word": "da",
+"start": 46.11,
+"end": 46.191
+},
+{
+"word": "denesin.",
+"start": 46.231,
+"end": 46.613
+}
+],
+"lines": [
+{
+"text": "\"Okul nasıldı?\" deyince hep \"iyi\" mi diyor?",
+"start": 0.048,
+"end": 1.779
+},
+{
+"text": "Bu soru, çocuk için düşündüğünden çok daha büyük.",
+"start": 2.027,
+"end": 4.753
+},
+{
+"text": "Koca bir günü tek kelimeyle özetlemesi gerekiyor, o da \"iyi\" deyip geçiyor.",
+"start": 5.001,
+"end": 9.041
+},
+{
+"text": "Üstelik okuldan yeni gelen çocuk çoğu zaman yorgun ve aç.",
+"start": 9.289,
+"end": 12.82
+},
+{
+"text": "Önce bir şeyler yesin, biraz dinlensin.",
+"start": 13.068,
+"end": 15.289
+},
+{
+"text": "Sonra genel soru yerine küçük ve somut sorular sor.",
+"start": 15.537,
+"end": 18.941
+},
+{
+"text": "Bir, \"Bugün seni en çok ne güldürdü?\"",
+"start": 19.188,
+"end": 21.6
+},
+{
+"text": "İki, \"Teneffüste kimle oynadın?\"",
+"start": 21.847,
+"end": 23.927
+},
+{
+"text": "Üç, \"Bugün sana kim iyi davrandı, sen kime iyi davrandın?\"",
+"start": 24.175,
+"end": 28.094
+},
+{
+"text": "Bazen önce sen anlat: \"Bil bakalım bugün işte ne oldu?\"",
+"start": 28.341,
+"end": 31.818
+},
+{
+"text": "Anlatmaya başlayınca telefonu bırak ve \"Sonra ne oldu?\" diye sor.",
+"start": 32.065,
+"end": 35.84
+},
+{
+"text": "Sohbet çoğu zaman akşam yemeğinde ya da yatmadan önce kendiliğinden açılır.",
+"start": 36.088,
+"end": 40.183
+},
+{
+"text": "Bazı günler hiç anlatmak istemeyebilir, bu da normal.",
+"start": 40.43,
+"end": 43.31
+},
+{
+"text": "Bunu, işine yarayacak bir tanıdığına gönder, o da denesin.",
+"start": 43.558,
+"end": 46.593
+}
+],
+"duration": 46.841,
+"hizalama": "whisperx-tr"
+}

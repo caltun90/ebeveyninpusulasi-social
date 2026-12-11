@@ -1,0 +1,15 @@
+WhisperX hizalama (tr, ses: voice.ogg): 121 kelime, 14/14 satır ölçüldü, tahminle ortalama fark 0.12 sn, en büyük 0.54 sn
+00 tamam  skor 0.87  ort. fark 0.05 sn  en büyük 0.09 sn | "Okul nasıldı?" deyince hep "iyi" mi diyor?
+01 tamam  skor 0.90  ort. fark 0.04 sn  en büyük 0.08 sn | Bu soru, çocuk için düşündüğünden çok daha büyük.
+02 tamam  skor 0.92  ort. fark 0.18 sn  en büyük 0.44 sn | Koca bir günü tek kelimeyle özetlemesi gerekiyor, o da "iyi" deyip geçiyor.
+03 tamam  skor 0.95  ort. fark 0.13 sn  en büyük 0.26 sn | Üstelik okuldan yeni gelen çocuk çoğu zaman yorgun ve aç.
+04 tamam  skor 0.91  ort. fark 0.05 sn  en büyük 0.13 sn | Önce bir şeyler yesin, biraz dinlensin.
+05 tamam  skor 0.89  ort. fark 0.17 sn  en büyük 0.31 sn | Sonra genel soru yerine küçük ve somut sorular sor.
+06 tamam  skor 0.93  ort. fark 0.17 sn  en büyük 0.54 sn | Bir, "Bugün seni en çok ne güldürdü?"
+07 tamam  skor 0.82  ort. fark 0.17 sn  en büyük 0.53 sn | İki, "Teneffüste kimle oynadın?"
+08 tamam  skor 0.88  ort. fark 0.06 sn  en büyük 0.11 sn | Üç, "Bugün sana kim iyi davrandı, sen kime iyi davrandın?"
+09 tamam  skor 0.89  ort. fark 0.14 sn  en büyük 0.50 sn | Bazen önce sen anlat: "Bil bakalım bugün işte ne oldu?"
+10 tamam  skor 0.87  ort. fark 0.16 sn  en büyük 0.37 sn | Anlatmaya başlayınca telefonu bırak ve "Sonra ne oldu?" diye sor.
+11 tamam  skor 0.93  ort. fark 0.24 sn  en büyük 0.32 sn | Sohbet çoğu zaman akşam yemeğinde ya da yatmadan önce kendiliğinden açılır.
+12 tamam  skor 0.93  ort. fark 0.06 sn  en büyük 0.14 sn | Bazı günler hiç anlatmak istemeyebilir, bu da normal.
+13 tamam  skor 0.92  ort. fark 0.04 sn  en büyük 0.09 sn | Bunu, işine yarayacak bir tanıdığına gönder, o da denesin.
