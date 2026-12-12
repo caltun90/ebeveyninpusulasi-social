@@ -1,0 +1,662 @@
+{
+"words": [
+{
+"word": "Bugün",
+"start": 0.045,
+"end": 0.263
+},
+{
+"word": "çocuğuna",
+"start": 0.263,
+"end": 0.663
+},
+{
+"word": "bağırdın",
+"start": 0.663,
+"end": 0.971
+},
+{
+"word": "mı?",
+"start": 0.971,
+"end": 1.098
+},
+{
+"word": "Akşam",
+"start": 1.335,
+"end": 1.571
+},
+{
+"word": "olunca",
+"start": 1.571,
+"end": 1.905
+},
+{
+"word": "o",
+"start": 1.905,
+"end": 2.043
+},
+{
+"word": "suçluluk",
+"start": 2.043,
+"end": 2.378
+},
+{
+"word": "duygusu",
+"start": 2.378,
+"end": 2.712
+},
+{
+"word": "içini",
+"start": 2.712,
+"end": 3.047
+},
+{
+"word": "kemiriyor,",
+"start": 3.047,
+"end": 3.48
+},
+{
+"word": "değil",
+"start": 3.535,
+"end": 4.066
+},
+{
+"word": "mi?",
+"start": 4.066,
+"end": 4.376
+},
+{
+"word": "Önce",
+"start": 4.612,
+"end": 4.851
+},
+{
+"word": "şunu",
+"start": 4.851,
+"end": 5.091
+},
+{
+"word": "bil:",
+"start": 5.091,
+"end": 5.23
+},
+{
+"word": "hiç",
+"start": 5.694,
+"end": 5.886
+},
+{
+"word": "bağırmamış",
+"start": 5.886,
+"end": 6.49
+},
+{
+"word": "anne",
+"start": 6.49,
+"end": 6.819
+},
+{
+"word": "baba",
+"start": 6.819,
+"end": 7.149
+},
+{
+"word": "neredeyse",
+"start": 7.149,
+"end": 7.753
+},
+{
+"word": "yok.",
+"start": 7.753,
+"end": 7.945
+},
+{
+"word": "Uzmanlara",
+"start": 8.181,
+"end": 8.761
+},
+{
+"word": "göre",
+"start": 8.761,
+"end": 9.078
+},
+{
+"word": "ilişkide",
+"start": 9.078,
+"end": 9.658
+},
+{
+"word": "kopmalar",
+"start": 9.658,
+"end": 10.106
+},
+{
+"word": "olağan,",
+"start": 10.106,
+"end": 10.554
+},
+{
+"word": "asıl",
+"start": 10.827,
+"end": 11.162
+},
+{
+"word": "önemli",
+"start": 11.162,
+"end": 11.637
+},
+{
+"word": "olan",
+"start": 11.637,
+"end": 11.972
+},
+{
+"word": "sonrasında",
+"start": 11.972,
+"end": 12.587
+},
+{
+"word": "onarmak.",
+"start": 12.587,
+"end": 13.062
+},
+{
+"word": "Onarılan",
+"start": 13.299,
+"end": 13.991
+},
+{
+"word": "her",
+"start": 13.991,
+"end": 14.212
+},
+{
+"word": "kopma,",
+"start": 14.212,
+"end": 14.589
+},
+{
+"word": "aranızdaki",
+"start": 14.744,
+"end": 15.361
+},
+{
+"word": "bağı",
+"start": 15.361,
+"end": 15.636
+},
+{
+"word": "daha",
+"start": 15.636,
+"end": 15.91
+},
+{
+"word": "da",
+"start": 15.91,
+"end": 16.07
+},
+{
+"word": "güçlendirebilir.",
+"start": 16.07,
+"end": 16.801
+},
+{
+"word": "Mükemmel",
+"start": 17.038,
+"end": 17.447
+},
+{
+"word": "olmak",
+"start": 17.447,
+"end": 17.737
+},
+{
+"word": "zorunda",
+"start": 17.737,
+"end": 18.146
+},
+{
+"word": "değilsin,",
+"start": 18.146,
+"end": 18.556
+},
+{
+"word": "onarmayı",
+"start": 19.001,
+"end": 19.614
+},
+{
+"word": "bilmen",
+"start": 19.614,
+"end": 19.949
+},
+{
+"word": "yeter.",
+"start": 19.949,
+"end": 20.283
+},
+{
+"word": "Bir,",
+"start": 20.52,
+"end": 20.783
+},
+{
+"word": "önce",
+"start": 21.247,
+"end": 21.611
+},
+{
+"word": "kendin",
+"start": 21.611,
+"end": 21.976
+},
+{
+"word": "sakinleş:",
+"start": 21.976,
+"end": 22.492
+},
+{
+"word": "derin",
+"start": 22.929,
+"end": 23.224
+},
+{
+"word": "bir",
+"start": 23.224,
+"end": 23.397
+},
+{
+"word": "nefes",
+"start": 23.397,
+"end": 23.692
+},
+{
+"word": "al,",
+"start": 23.692,
+"end": 23.865
+},
+{
+"word": "çocuk",
+"start": 24.22,
+"end": 24.517
+},
+{
+"word": "güvendeyse",
+"start": 24.517,
+"end": 25.063
+},
+{
+"word": "bir",
+"start": 25.063,
+"end": 25.236
+},
+{
+"word": "dakika",
+"start": 25.236,
+"end": 25.658
+},
+{
+"word": "odadan",
+"start": 25.658,
+"end": 26.08
+},
+{
+"word": "çık.",
+"start": 26.08,
+"end": 26.253
+},
+{
+"word": "İki,",
+"start": 26.49,
+"end": 26.708
+},
+{
+"word": "özür",
+"start": 27.271,
+"end": 27.558
+},
+{
+"word": "dile",
+"start": 27.558,
+"end": 27.845
+},
+{
+"word": "ama",
+"start": 27.845,
+"end": 28.132
+},
+{
+"word": "bahane",
+"start": 28.132,
+"end": 28.539
+},
+{
+"word": "bulma:",
+"start": 28.539,
+"end": 28.826
+},
+{
+"word": "\"Bağırdığım",
+"start": 29.471,
+"end": 29.943
+},
+{
+"word": "için",
+"start": 29.943,
+"end": 30.2
+},
+{
+"word": "özür",
+"start": 30.2,
+"end": 30.457
+},
+{
+"word": "dilerim.\"",
+"start": 30.457,
+"end": 30.821
+},
+{
+"word": "Üç,",
+"start": 31.057,
+"end": 31.293
+},
+{
+"word": "ne",
+"start": 31.739,
+"end": 31.898
+},
+{
+"word": "hissettiğini",
+"start": 31.898,
+"end": 32.512
+},
+{
+"word": "kısaca",
+"start": 32.512,
+"end": 32.899
+},
+{
+"word": "anlat",
+"start": 32.899,
+"end": 33.172
+},
+{
+"word": "ve",
+"start": 33.172,
+"end": 33.331
+},
+{
+"word": "bir",
+"start": 33.331,
+"end": 33.491
+},
+{
+"word": "dahaki",
+"start": 33.491,
+"end": 33.877
+},
+{
+"word": "sefere",
+"start": 33.877,
+"end": 34.264
+},
+{
+"word": "ne",
+"start": 34.264,
+"end": 34.423
+},
+{
+"word": "yapacağını",
+"start": 34.423,
+"end": 35.037
+},
+{
+"word": "söyle.",
+"start": 35.037,
+"end": 35.31
+},
+{
+"word": "Sonra",
+"start": 35.547,
+"end": 35.889
+},
+{
+"word": "sarıl",
+"start": 35.889,
+"end": 36.231
+},
+{
+"word": "ve",
+"start": 36.231,
+"end": 36.431
+},
+{
+"word": "onu",
+"start": 36.431,
+"end": 36.773
+},
+{
+"word": "her",
+"start": 36.773,
+"end": 36.973
+},
+{
+"word": "zaman",
+"start": 36.973,
+"end": 37.315
+},
+{
+"word": "sevdiğini",
+"start": 37.315,
+"end": 37.942
+},
+{
+"word": "söyle.",
+"start": 37.942,
+"end": 38.284
+},
+{
+"word": "Böylece",
+"start": 38.521,
+"end": 38.984
+},
+{
+"word": "çocuk,",
+"start": 38.984,
+"end": 39.312
+},
+{
+"word": "hata",
+"start": 39.475,
+"end": 39.752
+},
+{
+"word": "yapınca",
+"start": 39.752,
+"end": 40.144
+},
+{
+"word": "nasıl",
+"start": 40.144,
+"end": 40.421
+},
+{
+"word": "düzeltileceğini",
+"start": 40.421,
+"end": 41.274
+},
+{
+"word": "de",
+"start": 41.274,
+"end": 41.435
+},
+{
+"word": "senden",
+"start": 41.435,
+"end": 41.712
+},
+{
+"word": "öğrenir.",
+"start": 41.712,
+"end": 42.104
+},
+{
+"word": "Öfken",
+"start": 42.341,
+"end": 42.69
+},
+{
+"word": "sık",
+"start": 42.69,
+"end": 42.894
+},
+{
+"word": "sık",
+"start": 42.894,
+"end": 43.098
+},
+{
+"word": "kontrolden",
+"start": 43.098,
+"end": 43.593
+},
+{
+"word": "çıkıyorsa",
+"start": 43.593,
+"end": 44.234
+},
+{
+"word": "bir",
+"start": 44.234,
+"end": 44.438
+},
+{
+"word": "uzmandan",
+"start": 44.438,
+"end": 44.933
+},
+{
+"word": "destek",
+"start": 44.933,
+"end": 45.283
+},
+{
+"word": "al.",
+"start": 45.283,
+"end": 45.487
+},
+{
+"word": "Bunu,",
+"start": 45.723,
+"end": 45.978
+},
+{
+"word": "ihtiyacı",
+"start": 46.105,
+"end": 46.572
+},
+{
+"word": "olan",
+"start": 46.572,
+"end": 46.827
+},
+{
+"word": "bir",
+"start": 46.827,
+"end": 46.976
+},
+{
+"word": "tanıdığına",
+"start": 46.976,
+"end": 47.55
+},
+{
+"word": "gönder,",
+"start": 47.55,
+"end": 47.805
+},
+{
+"word": "o",
+"start": 48.041,
+"end": 48.175
+},
+{
+"word": "da",
+"start": 48.175,
+"end": 48.309
+},
+{
+"word": "bilsin.",
+"start": 48.309,
+"end": 48.538
+}
+],
+"lines": [
+{
+"text": "Bugün çocuğuna bağırdın mı?",
+"start": 0.045,
+"end": 1.098
+},
+{
+"text": "Akşam olunca o suçluluk duygusu içini kemiriyor, değil mi?",
+"start": 1.335,
+"end": 4.376
+},
+{
+"text": "Önce şunu bil: hiç bağırmamış anne baba neredeyse yok.",
+"start": 4.612,
+"end": 7.945
+},
+{
+"text": "Uzmanlara göre ilişkide kopmalar olağan, asıl önemli olan sonrasında onarmak.",
+"start": 8.181,
+"end": 13.062
+},
+{
+"text": "Onarılan her kopma, aranızdaki bağı daha da güçlendirebilir.",
+"start": 13.299,
+"end": 16.801
+},
+{
+"text": "Mükemmel olmak zorunda değilsin, onarmayı bilmen yeter.",
+"start": 17.038,
+"end": 20.283
+},
+{
+"text": "Bir, önce kendin sakinleş: derin bir nefes al, çocuk güvendeyse bir dakika odadan çık.",
+"start": 20.52,
+"end": 26.253
+},
+{
+"text": "İki, özür dile ama bahane bulma: \"Bağırdığım için özür dilerim.\"",
+"start": 26.49,
+"end": 30.821
+},
+{
+"text": "Üç, ne hissettiğini kısaca anlat ve bir dahaki sefere ne yapacağını söyle.",
+"start": 31.057,
+"end": 35.31
+},
+{
+"text": "Sonra sarıl ve onu her zaman sevdiğini söyle.",
+"start": 35.547,
+"end": 38.284
+},
+{
+"text": "Böylece çocuk, hata yapınca nasıl düzeltileceğini de senden öğrenir.",
+"start": 38.521,
+"end": 42.104
+},
+{
+"text": "Öfken sık sık kontrolden çıkıyorsa bir uzmandan destek al.",
+"start": 42.341,
+"end": 45.487
+},
+{
+"text": "Bunu, ihtiyacı olan bir tanıdığına gönder, o da bilsin.",
+"start": 45.723,
+"end": 48.538
+}
+],
+"duration": 48.775
+}
