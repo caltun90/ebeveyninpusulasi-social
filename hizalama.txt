@@ -1,0 +1,14 @@
+WhisperX hizalama (tr, ses: voice.ogg): 118 kelime, 13/13 satır ölçüldü, tahminle ortalama fark 0.09 sn, en büyük 0.64 sn
+00 tamam  skor 0.82  ort. fark 0.03 sn  en büyük 0.06 sn | Bugün çocuğuna bağırdın mı?
+01 tamam  skor 0.88  ort. fark 0.30 sn  en büyük 0.52 sn | Akşam olunca o suçluluk duygusu içini kemiriyor, değil mi?
+02 tamam  skor 0.91  ort. fark 0.05 sn  en büyük 0.13 sn | Önce şunu bil: hiç bağırmamış anne baba neredeyse yok.
+03 tamam  skor 0.90  ort. fark 0.05 sn  en büyük 0.17 sn | Uzmanlara göre ilişkide kopmalar olağan, asıl önemli olan sonrasında onarmak.
+04 tamam  skor 0.94  ort. fark 0.05 sn  en büyük 0.12 sn | Onarılan her kopma, aranızdaki bağı daha da güçlendirebilir.
+05 tamam  skor 0.91  ort. fark 0.06 sn  en büyük 0.13 sn | Mükemmel olmak zorunda değilsin, onarmayı bilmen yeter.
+06 tamam  skor 0.87  ort. fark 0.04 sn  en büyük 0.09 sn | Bir, önce kendin sakinleş: derin bir nefes al, çocuk güvendeyse bir dakika odadan çık.
+07 tamam  skor 0.90  ort. fark 0.14 sn  en büyük 0.64 sn | İki, özür dile ama bahane bulma: "Bağırdığım için özür dilerim."
+08 tamam  skor 0.94  ort. fark 0.12 sn  en büyük 0.31 sn | Üç, ne hissettiğini kısaca anlat ve bir dahaki sefere ne yapacağını söyle.
+09 tamam  skor 0.91  ort. fark 0.16 sn  en büyük 0.32 sn | Sonra sarıl ve onu her zaman sevdiğini söyle.
+10 tamam  skor 0.90  ort. fark 0.05 sn  en büyük 0.10 sn | Böylece çocuk, hata yapınca nasıl düzeltileceğini de senden öğrenir.
+11 tamam  skor 0.95  ort. fark 0.05 sn  en büyük 0.11 sn | Öfken sık sık kontrolden çıkıyorsa bir uzmandan destek al.
+12 tamam  skor 0.92  ort. fark 0.04 sn  en büyük 0.12 sn | Bunu, ihtiyacı olan bir tanıdığına gönder, o da bilsin.
