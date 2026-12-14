@@ -1,0 +1,647 @@
+{
+"words": [
+{
+"word": "Yerde",
+"start": 0.045,
+"end": 0.275
+},
+{
+"word": "tepiniyorken",
+"start": 0.275,
+"end": 0.791
+},
+{
+"word": "bunu",
+"start": 0.791,
+"end": 1.02
+},
+{
+"word": "söyleme.",
+"start": 1.02,
+"end": 1.345
+},
+{
+"word": "\"Sus",
+"start": 1.581,
+"end": 2.107
+},
+{
+"word": "artık,",
+"start": 2.107,
+"end": 3.008
+},
+{
+"word": "sakin",
+"start": 3.154,
+"end": 3.295
+},
+{
+"word": "ol!\"",
+"start": 3.295,
+"end": 3.377
+},
+{
+"word": "demek,",
+"start": 3.377,
+"end": 3.517
+},
+{
+"word": "nöbeti",
+"start": 3.617,
+"end": 4.035
+},
+{
+"word": "çoğu",
+"start": 4.035,
+"end": 4.329
+},
+{
+"word": "zaman",
+"start": 4.329,
+"end": 4.624
+},
+{
+"word": "büyütür.",
+"start": 4.624,
+"end": 5.041
+},
+{
+"word": "Öfke",
+"start": 5.277,
+"end": 5.626
+},
+{
+"word": "nöbetleri",
+"start": 5.626,
+"end": 6.265
+},
+{
+"word": "genelde",
+"start": 6.265,
+"end": 6.759
+},
+{
+"word": "on",
+"start": 6.759,
+"end": 6.963
+},
+{
+"word": "sekiz",
+"start": 6.963,
+"end": 7.311
+},
+{
+"word": "ay",
+"start": 7.311,
+"end": 7.515
+},
+{
+"word": "civarında",
+"start": 7.515,
+"end": 8.154
+},
+{
+"word": "başlar",
+"start": 8.154,
+"end": 8.502
+},
+{
+"word": "ve",
+"start": 8.502,
+"end": 8.706
+},
+{
+"word": "çok",
+"start": 8.706,
+"end": 8.909
+},
+{
+"word": "yaygındır.",
+"start": 8.909,
+"end": 9.403
+},
+{
+"word": "Çünkü",
+"start": 9.639,
+"end": 9.656
+},
+{
+"word": "ne",
+"start": 9.656,
+"end": 9.665
+},
+{
+"word": "istediğini",
+"start": 9.665,
+"end": 9.702
+},
+{
+"word": "henüz",
+"start": 9.702,
+"end": 9.718
+},
+{
+"word": "kelimelerle",
+"start": 9.718,
+"end": 9.755
+},
+{
+"word": "anlatamaz,",
+"start": 9.755,
+"end": 9.785
+},
+{
+"word": "öfke",
+"start": 9.93,
+"end": 11.162
+},
+{
+"word": "böyle",
+"start": 11.162,
+"end": 12.393
+},
+{
+"word": "taşar.",
+"start": 12.393,
+"end": 13.624
+},
+{
+"word": "Yani",
+"start": 13.861,
+"end": 14.182
+},
+{
+"word": "seni",
+"start": 14.182,
+"end": 14.504
+},
+{
+"word": "üzmek",
+"start": 14.504,
+"end": 14.826
+},
+{
+"word": "için",
+"start": 14.826,
+"end": 15.148
+},
+{
+"word": "değil,",
+"start": 15.148,
+"end": 15.47
+},
+{
+"word": "başa",
+"start": 15.697,
+"end": 16.01
+},
+{
+"word": "çıkamadığı",
+"start": 16.01,
+"end": 16.715
+},
+{
+"word": "için",
+"start": 16.715,
+"end": 17.028
+},
+{
+"word": "ağlıyor.",
+"start": 17.028,
+"end": 17.471
+},
+{
+"word": "Onun",
+"start": 17.708,
+"end": 18.037
+},
+{
+"word": "yerine",
+"start": 18.037,
+"end": 18.505
+},
+{
+"word": "yanına",
+"start": 18.505,
+"end": 18.972
+},
+{
+"word": "çök",
+"start": 18.972,
+"end": 19.165
+},
+{
+"word": "ve",
+"start": 19.165,
+"end": 19.357
+},
+{
+"word": "şunu",
+"start": 19.357,
+"end": 19.687
+},
+{
+"word": "söyle:",
+"start": 19.687,
+"end": 20.017
+},
+{
+"word": "\"Çok",
+"start": 20.444,
+"end": 20.635
+},
+{
+"word": "kızdın,",
+"start": 20.635,
+"end": 20.962
+},
+{
+"word": "buradayım.\"",
+"start": 21.262,
+"end": 21.648
+},
+{
+"word": "Bir,",
+"start": 21.885,
+"end": 21.958
+},
+{
+"word": "önce",
+"start": 22.194,
+"end": 22.699
+},
+{
+"word": "sen",
+"start": 22.699,
+"end": 22.994
+},
+{
+"word": "sakin",
+"start": 22.994,
+"end": 23.499
+},
+{
+"word": "kal,",
+"start": 23.499,
+"end": 23.794
+},
+{
+"word": "senin",
+"start": 24.021,
+"end": 24.319
+},
+{
+"word": "sakinliğin",
+"start": 24.319,
+"end": 24.865
+},
+{
+"word": "ona",
+"start": 24.865,
+"end": 25.163
+},
+{
+"word": "da",
+"start": 25.163,
+"end": 25.336
+},
+{
+"word": "geçer.",
+"start": 25.336,
+"end": 25.634
+},
+{
+"word": "İki,",
+"start": 25.871,
+"end": 26.407
+},
+{
+"word": "duygusunun",
+"start": 26.698,
+"end": 27.185
+},
+{
+"word": "adını",
+"start": 27.185,
+"end": 27.561
+},
+{
+"word": "koy:",
+"start": 27.561,
+"end": 27.716
+},
+{
+"word": "\"Parkta",
+"start": 28.252,
+"end": 28.563
+},
+{
+"word": "kalmak",
+"start": 28.563,
+"end": 28.874
+},
+{
+"word": "istiyordun,",
+"start": 28.874,
+"end": 29.443
+},
+{
+"word": "çok",
+"start": 29.607,
+"end": 29.802
+},
+{
+"word": "kızdın.\"",
+"start": 29.802,
+"end": 30.136
+},
+{
+"word": "Üç,",
+"start": 30.372,
+"end": 30.926
+},
+{
+"word": "sınırı",
+"start": 31.19,
+"end": 31.537
+},
+{
+"word": "koru:",
+"start": 31.537,
+"end": 31.781
+},
+{
+"word": "\"Kızgın",
+"start": 32.336,
+"end": 32.659
+},
+{
+"word": "olabilirsin",
+"start": 32.659,
+"end": 33.386
+},
+{
+"word": "ama",
+"start": 33.386,
+"end": 33.709
+},
+{
+"word": "şimdi",
+"start": 33.709,
+"end": 34.032
+},
+{
+"word": "eve",
+"start": 34.032,
+"end": 34.356
+},
+{
+"word": "gidiyoruz.\"",
+"start": 34.356,
+"end": 34.948
+},
+{
+"word": "Ağlayınca",
+"start": 35.184,
+"end": 35.788
+},
+{
+"word": "istediğini",
+"start": 35.788,
+"end": 36.528
+},
+{
+"word": "verirsen,",
+"start": 36.528,
+"end": 36.994
+},
+{
+"word": "nöbetler",
+"start": 37.139,
+"end": 37.635
+},
+{
+"word": "sürmeye",
+"start": 37.635,
+"end": 38.13
+},
+{
+"word": "devam",
+"start": 38.13,
+"end": 38.48
+},
+{
+"word": "eder.",
+"start": 38.48,
+"end": 38.83
+},
+{
+"word": "Tehlikeli",
+"start": 39.066,
+"end": 39.702
+},
+{
+"word": "bir",
+"start": 39.702,
+"end": 39.905
+},
+{
+"word": "şey",
+"start": 39.905,
+"end": 40.107
+},
+{
+"word": "yapıyorsa",
+"start": 40.107,
+"end": 40.743
+},
+{
+"word": "sakince",
+"start": 40.743,
+"end": 41.235
+},
+{
+"word": "sarıl",
+"start": 41.235,
+"end": 41.581
+},
+{
+"word": "ve",
+"start": 41.581,
+"end": 41.784
+},
+{
+"word": "güvende",
+"start": 41.784,
+"end": 42.275
+},
+{
+"word": "tut.",
+"start": 42.275,
+"end": 42.478
+},
+{
+"word": "Kuralları,",
+"start": 42.714,
+"end": 42.814
+},
+{
+"word": "sakinleştikten",
+"start": 43.041,
+"end": 44.049
+},
+{
+"word": "sonra",
+"start": 44.049,
+"end": 44.497
+},
+{
+"word": "kısaca",
+"start": 44.497,
+"end": 45.131
+},
+{
+"word": "anlat.",
+"start": 45.131,
+"end": 45.579
+},
+{
+"word": "Endişen",
+"start": 45.815,
+"end": 46.362
+},
+{
+"word": "varsa",
+"start": 46.362,
+"end": 46.748
+},
+{
+"word": "çocuk",
+"start": 46.748,
+"end": 47.133
+},
+{
+"word": "doktoruna",
+"start": 47.133,
+"end": 47.84
+},
+{
+"word": "danış.",
+"start": 47.84,
+"end": 48.226
+},
+{
+"word": "Bunu,",
+"start": 48.462,
+"end": 48.772
+},
+{
+"word": "ilgilenecek",
+"start": 48.999,
+"end": 49.611
+},
+{
+"word": "bir",
+"start": 49.611,
+"end": 49.769
+},
+{
+"word": "tanıdığına",
+"start": 49.769,
+"end": 50.381
+},
+{
+"word": "gönder,",
+"start": 50.381,
+"end": 50.653
+},
+{
+"word": "o",
+"start": 50.89,
+"end": 51.052
+},
+{
+"word": "da",
+"start": 51.052,
+"end": 51.214
+},
+{
+"word": "öğrensin.",
+"start": 51.214,
+"end": 51.608
+}
+],
+"lines": [
+{
+"text": "Yerde tepiniyorken bunu söyleme.",
+"start": 0.045,
+"end": 1.345
+},
+{
+"text": "\"Sus artık, sakin ol!\" demek, nöbeti çoğu zaman büyütür.",
+"start": 1.581,
+"end": 5.041
+},
+{
+"text": "Öfke nöbetleri genelde on sekiz ay civarında başlar ve çok yaygındır.",
+"start": 5.277,
+"end": 9.403
+},
+{
+"text": "Çünkü ne istediğini henüz kelimelerle anlatamaz, öfke böyle taşar.",
+"start": 9.639,
+"end": 13.624
+},
+{
+"text": "Yani seni üzmek için değil, başa çıkamadığı için ağlıyor.",
+"start": 13.861,
+"end": 17.471
+},
+{
+"text": "Onun yerine yanına çök ve şunu söyle: \"Çok kızdın, buradayım.\"",
+"start": 17.708,
+"end": 21.648
+},
+{
+"text": "Bir, önce sen sakin kal, senin sakinliğin ona da geçer.",
+"start": 21.885,
+"end": 25.634
+},
+{
+"text": "İki, duygusunun adını koy: \"Parkta kalmak istiyordun, çok kızdın.\"",
+"start": 25.871,
+"end": 30.136
+},
+{
+"text": "Üç, sınırı koru: \"Kızgın olabilirsin ama şimdi eve gidiyoruz.\"",
+"start": 30.372,
+"end": 34.948
+},
+{
+"text": "Ağlayınca istediğini verirsen, nöbetler sürmeye devam eder.",
+"start": 35.184,
+"end": 38.83
+},
+{
+"text": "Tehlikeli bir şey yapıyorsa sakince sarıl ve güvende tut.",
+"start": 39.066,
+"end": 42.478
+},
+{
+"text": "Kuralları, sakinleştikten sonra kısaca anlat.",
+"start": 42.714,
+"end": 45.579
+},
+{
+"text": "Endişen varsa çocuk doktoruna danış.",
+"start": 45.815,
+"end": 48.226
+},
+{
+"text": "Bunu, ilgilenecek bir tanıdığına gönder, o da öğrensin.",
+"start": 48.462,
+"end": 51.608
+}
+],
+"duration": 51.844
+}
