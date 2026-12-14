@@ -120,5 +120,27 @@
   "instagram_post": "6b1fd03b5925c04bac8c645a",
   "tiktok_post": "6b1fd03b0b459dc07eeb4e3b",
   "dueAt": "2026-12-14T20:30:00+03:00"
+ },
+ {
+  "date": "2026-12-13",
+  "slug": "kitap-oku",
+  "format": "Bunu bilmiyordum",
+  "yas_grubu": "0-1",
+  "konu": "Henüz konuşmayan bebeğe kitap okumak işe yarar mı, nasıl okunur?",
+  "baslik": "Henüz konuşmuyor ama kitap oku.",
+  "kaynaklar": [
+   "https://www.healthychildren.org/English/news/Pages/beyond-literacy-shared-reading-starting-in-infancy-offers-lifelong-benefits.aspx",
+   "https://www.healthychildren.org/English/ages-stages/baby/Pages/How-to-Share-Books-with-Your-Baby.aspx",
+   "https://www2.hse.ie/babies-children/checks-milestones/communication-development/reading-with-your-baby/",
+   "https://raisingchildren.net.au/babies/play-learning/literacy-reading-stories/reading-from-birth",
+   "https://www.nhs.uk/start-for-life/baby/learning-to-talk/first-sounds-0-to-6-months/"
+  ],
+  "sure_sn": 50.9,
+  "video": "videos/2026-12-13-kitap-oku-dikey.mp4",
+  "muzik": "Not To Notice (Andrewkn, freesound, CC0)",
+  "instagram_post": "6b2054046a6778747be6ae6b",
+  "tiktok_post": "6b205425f48c02a611259de5",
+  "dueAt": "2026-12-15T00:10:00+03:00",
+  "not": "13 Aralık çalışması yarıda kaldı; Cem'in onayıyla 14 Aralık gecesi üretilip hazır olunca planlandı."
  }
 ]
