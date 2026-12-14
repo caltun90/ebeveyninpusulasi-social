@@ -1,0 +1,628 @@
+{
+"words": [
+{
+"word": "Henüz",
+"start": 0.04,
+"end": 0.263
+},
+{
+"word": "konuşmuyor",
+"start": 0.283,
+"end": 0.749
+},
+{
+"word": "ama",
+"start": 0.931,
+"end": 1.053
+},
+{
+"word": "kitap",
+"start": 1.073,
+"end": 1.296
+},
+{
+"word": "oku.",
+"start": 1.316,
+"end": 1.458
+},
+{
+"word": "Amerikan",
+"start": 2.018,
+"end": 2.46
+},
+{
+"word": "Pediatri",
+"start": 2.5,
+"end": 2.962
+},
+{
+"word": "Akademisi,",
+"start": 3.002,
+"end": 3.565
+},
+{
+"word": "kitap",
+"start": 3.725,
+"end": 3.986
+},
+{
+"word": "okumaya",
+"start": 4.027,
+"end": 4.408
+},
+{
+"word": "doğumdan",
+"start": 4.509,
+"end": 4.971
+},
+{
+"word": "itibaren",
+"start": 5.011,
+"end": 5.493
+},
+{
+"word": "başlamayı",
+"start": 5.533,
+"end": 6.015
+},
+{
+"word": "öneriyor.",
+"start": 6.056,
+"end": 6.437
+},
+{
+"word": "Bebek",
+"start": 7.014,
+"end": 7.275
+},
+{
+"word": "kelimeleri",
+"start": 7.315,
+"end": 7.775
+},
+{
+"word": "anlamasa",
+"start": 7.875,
+"end": 8.356
+},
+{
+"word": "da",
+"start": 8.396,
+"end": 8.556
+},
+{
+"word": "senin",
+"start": 8.756,
+"end": 9.056
+},
+{
+"word": "sesini,",
+"start": 9.096,
+"end": 9.677
+},
+{
+"word": "ritmini",
+"start": 9.837,
+"end": 10.378
+},
+{
+"word": "ve",
+"start": 10.718,
+"end": 10.798
+},
+{
+"word": "yüzünü",
+"start": 10.838,
+"end": 11.178
+},
+{
+"word": "öğreniyor.",
+"start": 11.218,
+"end": 11.639
+},
+{
+"word": "Kucağında",
+"start": 11.956,
+"end": 12.377
+},
+{
+"word": "geçen",
+"start": 12.397,
+"end": 12.677
+},
+{
+"word": "bu",
+"start": 12.737,
+"end": 12.798
+},
+{
+"word": "dakikalar,",
+"start": 12.838,
+"end": 13.439
+},
+{
+"word": "dilin",
+"start": 13.699,
+"end": 14.08
+},
+{
+"word": "ve",
+"start": 14.2,
+"end": 14.28
+},
+{
+"word": "aranızdaki",
+"start": 14.36,
+"end": 14.841
+},
+{
+"word": "bağın",
+"start": 14.921,
+"end": 15.201
+},
+{
+"word": "temelini",
+"start": 15.241,
+"end": 15.662
+},
+{
+"word": "atıyor.",
+"start": 15.722,
+"end": 16.003
+},
+{
+"word": "Bir,",
+"start": 16.36,
+"end": 16.581
+},
+{
+"word": "hikâyeyi",
+"start": 17.002,
+"end": 17.503
+},
+{
+"word": "okuman",
+"start": 17.563,
+"end": 17.904
+},
+{
+"word": "şart",
+"start": 17.924,
+"end": 18.205
+},
+{
+"word": "değil,",
+"start": 18.245,
+"end": 18.486
+},
+{
+"word": "resimleri",
+"start": 18.786,
+"end": 19.207
+},
+{
+"word": "gösterip",
+"start": 19.227,
+"end": 19.669
+},
+{
+"word": "adlarını",
+"start": 19.809,
+"end": 20.17
+},
+{
+"word": "söyle.",
+"start": 20.19,
+"end": 20.511
+},
+{
+"word": "İki,",
+"start": 20.808,
+"end": 21.089
+},
+{
+"word": "sesini",
+"start": 21.109,
+"end": 21.79
+},
+{
+"word": "değiştir,",
+"start": 21.83,
+"end": 22.331
+},
+{
+"word": "hayvan",
+"start": 22.351,
+"end": 22.913
+},
+{
+"word": "seslerini",
+"start": 22.953,
+"end": 23.374
+},
+{
+"word": "çıkar,",
+"start": 23.414,
+"end": 23.834
+},
+{
+"word": "yüzünle",
+"start": 23.855,
+"end": 24.516
+},
+{
+"word": "oyna.",
+"start": 24.576,
+"end": 24.857
+},
+{
+"word": "Üç,",
+"start": 25.214,
+"end": 25.475
+},
+{
+"word": "kitabı",
+"start": 25.817,
+"end": 26.119
+},
+{
+"word": "ağzına",
+"start": 26.2,
+"end": 26.502
+},
+{
+"word": "götürürse",
+"start": 26.522,
+"end": 27.045
+},
+{
+"word": "kızma,",
+"start": 27.106,
+"end": 27.488
+},
+{
+"word": "bu",
+"start": 27.991,
+"end": 28.052
+},
+{
+"word": "yaşta",
+"start": 28.092,
+"end": 28.354
+},
+{
+"word": "çok",
+"start": 28.394,
+"end": 28.555
+},
+{
+"word": "normal.",
+"start": 28.595,
+"end": 28.937
+},
+{
+"word": "Başka",
+"start": 29.194,
+"end": 29.475
+},
+{
+"word": "yere",
+"start": 29.515,
+"end": 29.656
+},
+{
+"word": "bakıyor",
+"start": 29.696,
+"end": 30.137
+},
+{
+"word": "ya",
+"start": 30.197,
+"end": 30.278
+},
+{
+"word": "da",
+"start": 30.298,
+"end": 30.398
+},
+{
+"word": "huzursuzlanıyorsa",
+"start": 30.438,
+"end": 31.421
+},
+{
+"word": "kitabı",
+"start": 31.542,
+"end": 31.802
+},
+{
+"word": "kapat,",
+"start": 31.843,
+"end": 32.164
+},
+{
+"word": "bitirmek",
+"start": 32.404,
+"end": 32.745
+},
+{
+"word": "zorunda",
+"start": 32.786,
+"end": 33.066
+},
+{
+"word": "değilsin.",
+"start": 33.107,
+"end": 33.468
+},
+{
+"word": "Aynı",
+"start": 34.246,
+"end": 34.427
+},
+{
+"word": "kitabı",
+"start": 34.467,
+"end": 34.788
+},
+{
+"word": "defalarca",
+"start": 34.828,
+"end": 35.491
+},
+{
+"word": "isterse",
+"start": 35.531,
+"end": 35.952
+},
+{
+"word": "sorun",
+"start": 35.992,
+"end": 36.313
+},
+{
+"word": "yok,",
+"start": 36.354,
+"end": 36.554
+},
+{
+"word": "bebekler",
+"start": 36.795,
+"end": 37.197
+},
+{
+"word": "tekrarı",
+"start": 37.237,
+"end": 37.678
+},
+{
+"word": "sever",
+"start": 37.698,
+"end": 38.039
+},
+{
+"word": "ve",
+"start": 38.16,
+"end": 38.24
+},
+{
+"word": "tekrarla",
+"start": 38.3,
+"end": 38.762
+},
+{
+"word": "öğrenir.",
+"start": 38.842,
+"end": 39.143
+},
+{
+"word": "Ekran",
+"start": 40.143,
+"end": 40.444
+},
+{
+"word": "yerine",
+"start": 40.484,
+"end": 40.785
+},
+{
+"word": "basılı",
+"start": 40.885,
+"end": 41.186
+},
+{
+"word": "kitap",
+"start": 41.226,
+"end": 41.506
+},
+{
+"word": "seç,",
+"start": 41.546,
+"end": 41.767
+},
+{
+"word": "çünkü",
+"start": 42.028,
+"end": 42.308
+},
+{
+"word": "sohbeti",
+"start": 42.368,
+"end": 42.89
+},
+{
+"word": "ve",
+"start": 42.93,
+"end": 43.03
+},
+{
+"word": "yakınlığı",
+"start": 43.07,
+"end": 43.551
+},
+{
+"word": "o",
+"start": 43.651,
+"end": 43.692
+},
+{
+"word": "başlatır.",
+"start": 43.732,
+"end": 44.153
+},
+{
+"word": "Uykudan",
+"start": 44.911,
+"end": 45.252
+},
+{
+"word": "önce",
+"start": 45.312,
+"end": 45.512
+},
+{
+"word": "kısa",
+"start": 45.572,
+"end": 45.813
+},
+{
+"word": "bir",
+"start": 45.833,
+"end": 45.913
+},
+{
+"word": "kitap,",
+"start": 45.933,
+"end": 46.274
+},
+{
+"word": "güzel",
+"start": 46.494,
+"end": 46.775
+},
+{
+"word": "bir",
+"start": 46.815,
+"end": 46.915
+},
+{
+"word": "rutin",
+"start": 46.935,
+"end": 47.175
+},
+{
+"word": "olur.",
+"start": 47.215,
+"end": 47.356
+},
+{
+"word": "Bunu,",
+"start": 47.692,
+"end": 47.893
+},
+{
+"word": "merak",
+"start": 48.053,
+"end": 48.354
+},
+{
+"word": "eden",
+"start": 48.394,
+"end": 48.575
+},
+{
+"word": "bir",
+"start": 48.595,
+"end": 48.675
+},
+{
+"word": "tanıdığına",
+"start": 48.715,
+"end": 49.136
+},
+{
+"word": "gönder,",
+"start": 49.157,
+"end": 49.558
+},
+{
+"word": "o",
+"start": 49.778,
+"end": 49.818
+},
+{
+"word": "da",
+"start": 49.859,
+"end": 49.919
+},
+{
+"word": "bilsin.",
+"start": 49.959,
+"end": 50.28
+}
+],
+"lines": [
+{
+"text": "Henüz konuşmuyor ama kitap oku.",
+"start": 0.045,
+"end": 1.479
+},
+{
+"text": "Amerikan Pediatri Akademisi, kitap okumaya doğumdan itibaren başlamayı öneriyor.",
+"start": 1.716,
+"end": 6.498
+},
+{
+"text": "Bebek kelimeleri anlamasa da senin sesini, ritmini ve yüzünü öğreniyor.",
+"start": 6.734,
+"end": 11.719
+},
+{
+"text": "Kucağında geçen bu dakikalar, dilin ve aranızdaki bağın temelini atıyor.",
+"start": 11.956,
+"end": 16.083
+},
+{
+"text": "Bir, hikâyeyi okuman şart değil, resimleri gösterip adlarını söyle.",
+"start": 16.32,
+"end": 20.551
+},
+{
+"text": "İki, sesini değiştir, hayvan seslerini çıkar, yüzünle oyna.",
+"start": 20.788,
+"end": 24.957
+},
+{
+"text": "Üç, kitabı ağzına götürürse kızma, bu yaşta çok normal.",
+"start": 25.193,
+"end": 28.958
+},
+{
+"text": "Başka yere bakıyor ya da huzursuzlanıyorsa kitabı kapat, bitirmek zorunda değilsin.",
+"start": 29.194,
+"end": 33.488
+},
+{
+"text": "Aynı kitabı defalarca isterse sorun yok, bebekler tekrarı sever ve tekrarla öğrenir.",
+"start": 33.724,
+"end": 39.525
+},
+{
+"text": "Ekran yerine basılı kitap seç, çünkü sohbeti ve yakınlığı o başlatır.",
+"start": 39.762,
+"end": 44.233
+},
+{
+"text": "Uykudan önce kısa bir kitap, güzel bir rutin olur.",
+"start": 44.47,
+"end": 47.436
+},
+{
+"text": "Bunu, merak eden bir tanıdığına gönder, o da bilsin.",
+"start": 47.672,
+"end": 50.26
+}
+],
+"duration": 50.496,
+"hizalama": "whisperx-tr"
+}
