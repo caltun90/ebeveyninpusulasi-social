@@ -1,0 +1,15 @@
+WhisperX hizalama (tr, ses: voice.ogg): 114 kelime, 14/14 satır ölçüldü, tahminle ortalama fark 0.23 sn, en büyük 2.75 sn
+00 tamam  skor 0.92  ort. fark 0.03 sn  en büyük 0.05 sn | Yerde tepiniyorken bunu söyleme.
+01 tamam  skor 0.91  ort. fark 0.18 sn  en büyük 0.71 sn | "Sus artık, sakin ol!" demek, nöbeti çoğu zaman büyütür.
+02 tamam  skor 0.91  ort. fark 0.12 sn  en büyük 0.32 sn | Öfke nöbetleri genelde on sekiz ay civarında başlar ve çok yaygındır.
+03 tamam  skor 0.92  ort. fark 1.32 sn  en büyük 2.75 sn | Çünkü ne istediğini henüz kelimelerle anlatamaz, öfke böyle taşar.
+04 tamam  skor 0.91  ort. fark 0.13 sn  en büyük 0.24 sn | Yani seni üzmek için değil, başa çıkamadığı için ağlıyor.
+05 tamam  skor 0.92  ort. fark 0.13 sn  en büyük 0.38 sn | Onun yerine yanına çök ve şunu söyle: "Çok kızdın, buradayım."
+06 tamam  skor 0.91  ort. fark 0.16 sn  en büyük 0.53 sn | Bir, önce sen sakin kal, senin sakinliğin ona da geçer.
+07 tamam  skor 0.92  ort. fark 0.14 sn  en büyük 0.45 sn | İki, duygusunun adını koy: "Parkta kalmak istiyordun, çok kızdın."
+08 tamam  skor 0.87  ort. fark 0.15 sn  en büyük 0.52 sn | Üç, sınırı koru: "Kızgın olabilirsin ama şimdi eve gidiyoruz."
+09 tamam  skor 0.89  ort. fark 0.13 sn  en büyük 0.34 sn | Ağlayınca istediğini verirsen, nöbetler sürmeye devam eder.
+10 tamam  skor 0.93  ort. fark 0.08 sn  en büyük 0.26 sn | Tehlikeli bir şey yapıyorsa sakince sarıl ve güvende tut.
+11 tamam  skor 0.91  ort. fark 0.37 sn  en büyük 0.60 sn | Kuralları, sakinleştikten sonra kısaca anlat.
+12 tamam  skor 0.93  ort. fark 0.21 sn  en büyük 0.32 sn | Endişen varsa çocuk doktoruna danış.
+13 tamam  skor 0.87  ort. fark 0.06 sn  en büyük 0.14 sn | Bunu, ilgilenecek bir tanıdığına gönder, o da öğrensin.
