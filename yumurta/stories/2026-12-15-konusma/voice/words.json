@@ -1,0 +1,637 @@
+{
+"words": [
+{
+"word": "İki",
+"start": 0.045,
+"end": 0.273
+},
+{
+"word": "yaşında",
+"start": 0.273,
+"end": 0.596
+},
+{
+"word": "hâlâ",
+"start": 0.596,
+"end": 0.824
+},
+{
+"word": "az",
+"start": 0.824,
+"end": 0.957
+},
+{
+"word": "mı",
+"start": 0.957,
+"end": 1.09
+},
+{
+"word": "konuşuyor?",
+"start": 1.09,
+"end": 1.508
+},
+{
+"word": "Bu",
+"start": 1.745,
+"end": 1.903
+},
+{
+"word": "yaşta",
+"start": 1.903,
+"end": 2.174
+},
+{
+"word": "çoğu",
+"start": 2.174,
+"end": 2.444
+},
+{
+"word": "çocuk",
+"start": 2.444,
+"end": 2.715
+},
+{
+"word": "iki",
+"start": 2.715,
+"end": 2.986
+},
+{
+"word": "kelimeyi",
+"start": 2.986,
+"end": 3.483
+},
+{
+"word": "birleştirmeye",
+"start": 3.483,
+"end": 4.092
+},
+{
+"word": "başlar,",
+"start": 4.092,
+"end": 4.363
+},
+{
+"word": "\"su",
+"start": 4.572,
+"end": 4.804
+},
+{
+"word": "ver\"",
+"start": 4.804,
+"end": 5.037
+},
+{
+"word": "gibi.",
+"start": 5.037,
+"end": 5.435
+},
+{
+"word": "Ama",
+"start": 5.672,
+"end": 5.998
+},
+{
+"word": "her",
+"start": 5.998,
+"end": 6.189
+},
+{
+"word": "çocuk",
+"start": 6.189,
+"end": 6.515
+},
+{
+"word": "kendi",
+"start": 6.515,
+"end": 6.842
+},
+{
+"word": "hızında",
+"start": 6.842,
+"end": 7.304
+},
+{
+"word": "konuşur.",
+"start": 7.304,
+"end": 7.767
+},
+{
+"word": "Beş",
+"start": 8.003,
+"end": 8.219
+},
+{
+"word": "çocuktan",
+"start": 8.219,
+"end": 8.743
+},
+{
+"word": "biri,",
+"start": 8.743,
+"end": 9.112
+},
+{
+"word": "yaşıtlarından",
+"start": 9.24,
+"end": 9.93
+},
+{
+"word": "daha",
+"start": 9.93,
+"end": 10.237
+},
+{
+"word": "geç",
+"start": 10.237,
+"end": 10.416
+},
+{
+"word": "konuşmaya",
+"start": 10.416,
+"end": 10.978
+},
+{
+"word": "başlar.",
+"start": 10.978,
+"end": 11.285
+},
+{
+"word": "Bir",
+"start": 11.522,
+"end": 11.657
+},
+{
+"word": "de",
+"start": 11.657,
+"end": 11.792
+},
+{
+"word": "şuna",
+"start": 11.792,
+"end": 12.023
+},
+{
+"word": "bak:",
+"start": 12.023,
+"end": 12.158
+},
+{
+"word": "söylediklerini",
+"start": 12.449,
+"end": 13.243
+},
+{
+"word": "anlıyor",
+"start": 13.243,
+"end": 13.665
+},
+{
+"word": "mu?",
+"start": 13.665,
+"end": 13.839
+},
+{
+"word": "Mesela",
+"start": 14.075,
+"end": 14.164
+},
+{
+"word": "\"ayakkabını",
+"start": 14.164,
+"end": 14.306
+},
+{
+"word": "getir\"",
+"start": 14.306,
+"end": 14.369
+},
+{
+"word": "dediğinde,",
+"start": 14.369,
+"end": 14.484
+},
+{
+"word": "eliyle",
+"start": 14.766,
+"end": 15.639
+},
+{
+"word": "göstermeden",
+"start": 15.639,
+"end": 16.769
+},
+{
+"word": "anlıyor",
+"start": 16.769,
+"end": 17.642
+},
+{
+"word": "mu?",
+"start": 17.642,
+"end": 18.002
+},
+{
+"word": "Basit",
+"start": 18.238,
+"end": 18.537
+},
+{
+"word": "gecikmeler",
+"start": 18.537,
+"end": 19.086
+},
+{
+"word": "bazen",
+"start": 19.086,
+"end": 19.385
+},
+{
+"word": "evdeki",
+"start": 19.385,
+"end": 19.809
+},
+{
+"word": "küçük",
+"start": 19.809,
+"end": 20.108
+},
+{
+"word": "destekle",
+"start": 20.108,
+"end": 20.532
+},
+{
+"word": "düzelir,",
+"start": 20.532,
+"end": 20.956
+},
+{
+"word": "şu",
+"start": 21.256,
+"end": 21.411
+},
+{
+"word": "üçünü",
+"start": 21.411,
+"end": 21.788
+},
+{
+"word": "dene.",
+"start": 21.788,
+"end": 22.053
+},
+{
+"word": "Bir,",
+"start": 22.29,
+"end": 22.744
+},
+{
+"word": "yemekte",
+"start": 22.935,
+"end": 23.339
+},
+{
+"word": "ve",
+"start": 23.339,
+"end": 23.505
+},
+{
+"word": "giyinirken",
+"start": 23.505,
+"end": 24.027
+},
+{
+"word": "ne",
+"start": 24.027,
+"end": 24.193
+},
+{
+"word": "yaptığını",
+"start": 24.193,
+"end": 24.715
+},
+{
+"word": "kısa",
+"start": 24.715,
+"end": 24.999
+},
+{
+"word": "cümlelerle",
+"start": 24.999,
+"end": 25.521
+},
+{
+"word": "anlat.",
+"start": 25.521,
+"end": 25.806
+},
+{
+"word": "İki,",
+"start": 26.042,
+"end": 26.379
+},
+{
+"word": "yanlış",
+"start": 26.642,
+"end": 26.986
+},
+{
+"word": "söylerse",
+"start": 26.986,
+"end": 27.474
+},
+{
+"word": "düzeltme,",
+"start": 27.474,
+"end": 27.961
+},
+{
+"word": "doğrusunu",
+"start": 28.306,
+"end": 28.899
+},
+{
+"word": "sevgiyle",
+"start": 28.899,
+"end": 29.357
+},
+{
+"word": "tekrar",
+"start": 29.357,
+"end": 29.68
+},
+{
+"word": "et.",
+"start": 29.68,
+"end": 29.868
+},
+{
+"word": "Üç,",
+"start": 30.105,
+"end": 30.223
+},
+{
+"word": "soru",
+"start": 30.287,
+"end": 30.297
+},
+{
+"word": "yerine",
+"start": 30.297,
+"end": 30.311
+},
+{
+"word": "seçenek",
+"start": 30.311,
+"end": 30.326
+},
+{
+"word": "sun:",
+"start": 30.326,
+"end": 30.332
+},
+{
+"word": "\"Elma",
+"start": 30.605,
+"end": 31.334
+},
+{
+"word": "mı,",
+"start": 31.334,
+"end": 31.759
+},
+{
+"word": "muz",
+"start": 32.196,
+"end": 32.625
+},
+{
+"word": "mu?\"",
+"start": 32.625,
+"end": 33.055
+},
+{
+"word": "Arkada",
+"start": 33.291,
+"end": 33.659
+},
+{
+"word": "açık",
+"start": 33.659,
+"end": 33.919
+},
+{
+"word": "kalan",
+"start": 33.919,
+"end": 34.179
+},
+{
+"word": "televizyonu",
+"start": 34.179,
+"end": 34.763
+},
+{
+"word": "da",
+"start": 34.763,
+"end": 34.915
+},
+{
+"word": "kapat.",
+"start": 34.915,
+"end": 35.174
+},
+{
+"word": "Kelimelerinin",
+"start": 35.411,
+"end": 36.284
+},
+{
+"word": "neredeyse",
+"start": 36.284,
+"end": 36.884
+},
+{
+"word": "hiçbirini",
+"start": 36.884,
+"end": 37.483
+},
+{
+"word": "anlayamıyorsan",
+"start": 37.483,
+"end": 38.356
+},
+{
+"word": "ya",
+"start": 38.356,
+"end": 38.547
+},
+{
+"word": "da",
+"start": 38.547,
+"end": 38.738
+},
+{
+"word": "bildiği",
+"start": 38.738,
+"end": 39.202
+},
+{
+"word": "kelimeleri",
+"start": 39.202,
+"end": 39.938
+},
+{
+"word": "kaybediyorsa",
+"start": 39.938,
+"end": 40.674
+},
+{
+"word": "bekleme.",
+"start": 40.674,
+"end": 41.138
+},
+{
+"word": "Endişen",
+"start": 41.374,
+"end": 41.785
+},
+{
+"word": "varsa",
+"start": 41.785,
+"end": 42.075
+},
+{
+"word": "çocuk",
+"start": 42.075,
+"end": 42.364
+},
+{
+"word": "doktoruna",
+"start": 42.364,
+"end": 42.896
+},
+{
+"word": "danış.",
+"start": 42.896,
+"end": 43.185
+},
+{
+"word": "Bunu,",
+"start": 43.422,
+"end": 43.676
+},
+{
+"word": "merak",
+"start": 43.767,
+"end": 44.021
+},
+{
+"word": "eden",
+"start": 44.021,
+"end": 44.275
+},
+{
+"word": "bir",
+"start": 44.275,
+"end": 44.423
+},
+{
+"word": "tanıdığına",
+"start": 44.423,
+"end": 44.995
+},
+{
+"word": "gönder,",
+"start": 44.995,
+"end": 45.249
+},
+{
+"word": "o",
+"start": 45.403,
+"end": 45.534
+},
+{
+"word": "da",
+"start": 45.534,
+"end": 45.664
+},
+{
+"word": "bilsin.",
+"start": 45.664,
+"end": 45.888
+}
+],
+"lines": [
+{
+"text": "İki yaşında hâlâ az mı konuşuyor?",
+"start": 0.045,
+"end": 1.508
+},
+{
+"text": "Bu yaşta çoğu çocuk iki kelimeyi birleştirmeye başlar, \"su ver\" gibi.",
+"start": 1.745,
+"end": 5.435
+},
+{
+"text": "Ama her çocuk kendi hızında konuşur.",
+"start": 5.672,
+"end": 7.767
+},
+{
+"text": "Beş çocuktan biri, yaşıtlarından daha geç konuşmaya başlar.",
+"start": 8.003,
+"end": 11.285
+},
+{
+"text": "Bir de şuna bak: söylediklerini anlıyor mu?",
+"start": 11.522,
+"end": 13.839
+},
+{
+"text": "Mesela \"ayakkabını getir\" dediğinde, eliyle göstermeden anlıyor mu?",
+"start": 14.075,
+"end": 18.002
+},
+{
+"text": "Basit gecikmeler bazen evdeki küçük destekle düzelir, şu üçünü dene.",
+"start": 18.238,
+"end": 22.053
+},
+{
+"text": "Bir, yemekte ve giyinirken ne yaptığını kısa cümlelerle anlat.",
+"start": 22.29,
+"end": 25.806
+},
+{
+"text": "İki, yanlış söylerse düzeltme, doğrusunu sevgiyle tekrar et.",
+"start": 26.042,
+"end": 29.868
+},
+{
+"text": "Üç, soru yerine seçenek sun: \"Elma mı, muz mu?\"",
+"start": 30.105,
+"end": 33.055
+},
+{
+"text": "Arkada açık kalan televizyonu da kapat.",
+"start": 33.291,
+"end": 35.174
+},
+{
+"text": "Kelimelerinin neredeyse hiçbirini anlayamıyorsan ya da bildiği kelimeleri kaybediyorsa bekleme.",
+"start": 35.411,
+"end": 41.138
+},
+{
+"text": "Endişen varsa çocuk doktoruna danış.",
+"start": 41.374,
+"end": 43.185
+},
+{
+"text": "Bunu, merak eden bir tanıdığına gönder, o da bilsin.",
+"start": 43.422,
+"end": 45.888
+}
+],
+"duration": 46.125
+}
