@@ -1,0 +1,15 @@
+WhisperX hizalama (tr, ses: voice.ogg): 112 kelime, 14/14 satır ölçüldü, tahminle ortalama fark 0.17 sn, en büyük 1.53 sn
+00 tamam  skor 0.92  ort. fark 0.05 sn  en büyük 0.11 sn | İki yaşında hâlâ az mı konuşuyor?
+01 tamam  skor 0.91  ort. fark 0.08 sn  en büyük 0.20 sn | Bu yaşta çoğu çocuk iki kelimeyi birleştirmeye başlar, "su ver" gibi.
+02 tamam  skor 0.88  ort. fark 0.09 sn  en büyük 0.14 sn | Ama her çocuk kendi hızında konuşur.
+03 tamam  skor 0.94  ort. fark 0.06 sn  en büyük 0.16 sn | Beş çocuktan biri, yaşıtlarından daha geç konuşmaya başlar.
+04 tamam  skor 0.75  ort. fark 0.03 sn  en büyük 0.05 sn | Bir de şuna bak: söylediklerini anlıyor mu?
+05 tamam  skor 0.89  ort. fark 0.79 sn  en büyük 1.53 sn | Mesela "ayakkabını getir" dediğinde, eliyle göstermeden anlıyor mu?
+06 tamam  skor 0.89  ort. fark 0.08 sn  en büyük 0.22 sn | Basit gecikmeler bazen evdeki küçük destekle düzelir, şu üçünü dene.
+07 tamam  skor 0.92  ort. fark 0.04 sn  en büyük 0.09 sn | Bir, yemekte ve giyinirken ne yaptığını kısa cümlelerle anlat.
+08 tamam  skor 0.89  ort. fark 0.12 sn  en büyük 0.32 sn | İki, yanlış söylerse düzeltme, doğrusunu sevgiyle tekrar et.
+09 tamam  skor 0.88  ort. fark 0.70 sn  en büyük 1.28 sn | Üç, soru yerine seçenek sun: "Elma mı, muz mu?"
+10 tamam  skor 0.88  ort. fark 0.07 sn  en büyük 0.17 sn | Arkada açık kalan televizyonu da kapat.
+11 tamam  skor 0.91  ort. fark 0.09 sn  en büyük 0.18 sn | Kelimelerinin neredeyse hiçbirini anlayamıyorsan ya da bildiği kelimeleri kaybediyorsa bekleme.
+12 tamam  skor 0.90  ort. fark 0.06 sn  en büyük 0.10 sn | Endişen varsa çocuk doktoruna danış.
+13 tamam  skor 0.91  ort. fark 0.05 sn  en büyük 0.11 sn | Bunu, merak eden bir tanıdığına gönder, o da bilsin.
