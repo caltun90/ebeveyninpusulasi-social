@@ -142,5 +142,27 @@
   "tiktok_post": "6b205425f48c02a611259de5",
   "dueAt": "2026-12-14T23:55:00+03:00",
   "not": "13 Aralık çalışması yarıda kaldı; Cem'in onayıyla 14 Aralık gecesi üretilip hazır olunca planlandı."
+ },
+ {
+  "date": "2026-12-15",
+  "slug": "konusma",
+  "format": "Bu normal mi?",
+  "yas_grubu": "1-3",
+  "konu": "İki yaşında az konuşan çocuk: ne normal, evde ne yapılır, ne zaman danışılır?",
+  "baslik": "İki yaşında hâlâ az mı konuşuyor?",
+  "kaynaklar": [
+   "https://www.cdc.gov/act-early/media/pdfs/CDC-LTSAE-Brochure-Eng_FNL2-2021-508.pdf",
+   "https://healthychildren.org/English/ages-stages/toddler/Pages/Language-Delay.aspx",
+   "https://www.mayoclinic.org/health/toddler-speech-development/AN01940",
+   "https://www.nhs.uk/conditions/pregnancy-and-baby/helping-your-childs-speech/",
+   "https://www.nhs.uk/start-for-life/toddler/learning-to-talk/learning-to-talk-1-to-2-years/",
+   "https://www.aap.org/en/patient-care/media-and-children/center-of-excellence-on-social-media-and-youth-mental-health/qa-portal/qa-portal-library/qa-portal-library-questions/tv-in-the-background/"
+  ],
+  "sure_sn": 46.6,
+  "video": "videos/2026-12-15-konusma-dikey.mp4",
+  "muzik": "Piano loops 024 octave long loop 120 bpm (josefpres, freesound, CC0)",
+  "instagram_post": "6b21204ce5b7d3c7aa634d8e",
+  "tiktok_post": "6b21204d314c0cecc5de9d9a",
+  "dueAt": "2026-12-15T20:30:00+03:00"
  }
 ]
