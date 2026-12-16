@@ -1,0 +1,623 @@
+{
+"words": [
+{
+"word": "Yürüteç",
+"start": 0.04,
+"end": 0.403
+},
+{
+"word": "yürümeyi",
+"start": 0.443,
+"end": 0.725
+},
+{
+"word": "hızlandırmıyor.",
+"start": 0.745,
+"end": 1.269
+},
+{
+"word": "Büyüklerimiz",
+"start": 1.707,
+"end": 2.309
+},
+{
+"word": "iyi",
+"start": 2.409,
+"end": 2.529
+},
+{
+"word": "niyetle",
+"start": 2.569,
+"end": 2.97
+},
+{
+"word": "\"alın,",
+"start": 2.99,
+"end": 3.511
+},
+{
+"word": "çabuk",
+"start": 3.571,
+"end": 3.892
+},
+{
+"word": "yürüsün\"",
+"start": 3.912,
+"end": 4.272
+},
+{
+"word": "der.",
+"start": 4.312,
+"end": 4.473
+},
+{
+"word": "Ama",
+"start": 4.81,
+"end": 4.95
+},
+{
+"word": "çocuk",
+"start": 4.99,
+"end": 5.271
+},
+{
+"word": "doktorları",
+"start": 5.291,
+"end": 5.831
+},
+{
+"word": "tam",
+"start": 5.891,
+"end": 6.092
+},
+{
+"word": "tersini",
+"start": 6.132,
+"end": 6.512
+},
+{
+"word": "söylüyor:",
+"start": 6.532,
+"end": 6.953
+},
+{
+"word": "yürüteç",
+"start": 7.393,
+"end": 7.814
+},
+{
+"word": "yürümeyi",
+"start": 7.894,
+"end": 8.254
+},
+{
+"word": "geciktirebilir.",
+"start": 8.274,
+"end": 8.955
+},
+{
+"word": "Çünkü",
+"start": 9.533,
+"end": 9.774
+},
+{
+"word": "bebek",
+"start": 9.814,
+"end": 10.155
+},
+{
+"word": "yürümeyi",
+"start": 10.255,
+"end": 10.676
+},
+{
+"word": "yerde",
+"start": 10.716,
+"end": 11.057
+},
+{
+"word": "öğrenir:",
+"start": 11.137,
+"end": 11.498
+},
+{
+"word": "emekleyerek,",
+"start": 11.819,
+"end": 12.561
+},
+{
+"word": "tutunup",
+"start": 12.641,
+"end": 13.002
+},
+{
+"word": "kalkarak,",
+"start": 13.042,
+"end": 13.604
+},
+{
+"word": "düşüp",
+"start": 13.824,
+"end": 14.105
+},
+{
+"word": "dengesini",
+"start": 14.145,
+"end": 14.607
+},
+{
+"word": "kurarak.",
+"start": 14.627,
+"end": 14.988
+},
+{
+"word": "Yürüteç",
+"start": 15.566,
+"end": 15.927
+},
+{
+"word": "ona",
+"start": 16.028,
+"end": 16.208
+},
+{
+"word": "ne",
+"start": 16.289,
+"end": 16.389
+},
+{
+"word": "tutunup",
+"start": 16.429,
+"end": 16.751
+},
+{
+"word": "kalkmayı",
+"start": 16.811,
+"end": 17.374
+},
+{
+"word": "ne",
+"start": 17.474,
+"end": 17.554
+},
+{
+"word": "de",
+"start": 17.595,
+"end": 17.655
+},
+{
+"word": "dengeyi",
+"start": 17.695,
+"end": 18.057
+},
+{
+"word": "öğretir.",
+"start": 18.117,
+"end": 18.438
+},
+{
+"word": "Üstelik",
+"start": 19.017,
+"end": 19.338
+},
+{
+"word": "yürüteçteki",
+"start": 19.379,
+"end": 19.982
+},
+{
+"word": "bebek",
+"start": 20.002,
+"end": 20.303
+},
+{
+"word": "saniyede",
+"start": 20.363,
+"end": 20.926
+},
+{
+"word": "neredeyse",
+"start": 20.987,
+"end": 21.429
+},
+{
+"word": "bir",
+"start": 21.509,
+"end": 21.63
+},
+{
+"word": "metre",
+"start": 21.65,
+"end": 21.931
+},
+{
+"word": "yol",
+"start": 21.951,
+"end": 22.112
+},
+{
+"word": "alabilir.",
+"start": 22.152,
+"end": 22.494
+},
+{
+"word": "En",
+"start": 23.174,
+"end": 23.275
+},
+{
+"word": "sık",
+"start": 23.335,
+"end": 23.496
+},
+{
+"word": "kaza",
+"start": 23.536,
+"end": 23.878
+},
+{
+"word": "merdivenden",
+"start": 23.978,
+"end": 24.541
+},
+{
+"word": "düşmek",
+"start": 24.561,
+"end": 24.923
+},
+{
+"word": "ve",
+"start": 25.225,
+"end": 25.325
+},
+{
+"word": "çoğu,",
+"start": 25.405,
+"end": 25.727
+},
+{
+"word": "yetişkin",
+"start": 25.848,
+"end": 26.29
+},
+{
+"word": "yanındayken",
+"start": 26.33,
+"end": 26.913
+},
+{
+"word": "oluyor.",
+"start": 26.953,
+"end": 27.214
+},
+{
+"word": "Kanada",
+"start": 27.894,
+"end": 28.175
+},
+{
+"word": "bu",
+"start": 28.216,
+"end": 28.296
+},
+{
+"word": "yüzden",
+"start": 28.336,
+"end": 28.637
+},
+{
+"word": "yürüteç",
+"start": 28.698,
+"end": 29.039
+},
+{
+"word": "satışını",
+"start": 29.079,
+"end": 29.461
+},
+{
+"word": "yasakladı,",
+"start": 29.501,
+"end": 30.064
+},
+{
+"word": "Amerikan",
+"start": 30.345,
+"end": 30.747
+},
+{
+"word": "Pediatri",
+"start": 30.787,
+"end": 31.249
+},
+{
+"word": "Akademisi",
+"start": 31.309,
+"end": 31.731
+},
+{
+"word": "de",
+"start": 31.751,
+"end": 31.832
+},
+{
+"word": "yasak",
+"start": 31.872,
+"end": 32.153
+},
+{
+"word": "istiyor.",
+"start": 32.173,
+"end": 32.494
+},
+{
+"word": "Yürüteç",
+"start": 33.134,
+"end": 33.537
+},
+{
+"word": "yerine",
+"start": 33.578,
+"end": 33.92
+},
+{
+"word": "evde",
+"start": 34.142,
+"end": 34.364
+},
+{
+"word": "şu",
+"start": 34.404,
+"end": 34.585
+},
+{
+"word": "üçünü",
+"start": 34.706,
+"end": 34.968
+},
+{
+"word": "dene.",
+"start": 35.008,
+"end": 35.25
+},
+{
+"word": "Bir,",
+"start": 35.507,
+"end": 35.668
+},
+{
+"word": "onu",
+"start": 35.97,
+"end": 36.171
+},
+{
+"word": "güvenli",
+"start": 36.211,
+"end": 36.593
+},
+{
+"word": "bir",
+"start": 36.614,
+"end": 36.714
+},
+{
+"word": "alanda",
+"start": 36.774,
+"end": 37.096
+},
+{
+"word": "bol",
+"start": 37.197,
+"end": 37.398
+},
+{
+"word": "bol",
+"start": 37.438,
+"end": 37.639
+},
+{
+"word": "yere",
+"start": 37.68,
+"end": 37.881
+},
+{
+"word": "bırak.",
+"start": 37.901,
+"end": 38.122
+},
+{
+"word": "İki,",
+"start": 38.479,
+"end": 38.68
+},
+{
+"word": "tutunup",
+"start": 38.7,
+"end": 39.262
+},
+{
+"word": "kalkabileceği",
+"start": 39.302,
+"end": 39.985
+},
+{
+"word": "sağlam",
+"start": 40.025,
+"end": 40.446
+},
+{
+"word": "bir",
+"start": 40.466,
+"end": 40.567
+},
+{
+"word": "koltuk",
+"start": 40.587,
+"end": 40.928
+},
+{
+"word": "ya",
+"start": 40.988,
+"end": 41.069
+},
+{
+"word": "da",
+"start": 41.089,
+"end": 41.169
+},
+{
+"word": "sehpa",
+"start": 41.189,
+"end": 41.49
+},
+{
+"word": "olsun.",
+"start": 41.611,
+"end": 41.912
+},
+{
+"word": "Üç,",
+"start": 42.489,
+"end": 42.669
+},
+{
+"word": "oyalamak",
+"start": 42.97,
+"end": 43.35
+},
+{
+"word": "istersen",
+"start": 43.391,
+"end": 43.831
+},
+{
+"word": "tekerleksiz,",
+"start": 43.891,
+"end": 44.633
+},
+{
+"word": "sabit",
+"start": 44.753,
+"end": 45.114
+},
+{
+"word": "bir",
+"start": 45.154,
+"end": 45.234
+},
+{
+"word": "oyun",
+"start": 45.294,
+"end": 45.475
+},
+{
+"word": "merkezi",
+"start": 45.495,
+"end": 45.855
+},
+{
+"word": "seç.",
+"start": 45.895,
+"end": 46.156
+},
+{
+"word": "Bunu,",
+"start": 46.655,
+"end": 46.836
+},
+{
+"word": "işine",
+"start": 46.937,
+"end": 47.199
+},
+{
+"word": "yarayacak",
+"start": 47.24,
+"end": 47.623
+},
+{
+"word": "bir",
+"start": 47.643,
+"end": 47.724
+},
+{
+"word": "tanıdığına",
+"start": 47.744,
+"end": 48.167
+},
+{
+"word": "gönder.",
+"start": 48.208,
+"end": 48.53
+}
+],
+"lines": [
+{
+"text": "Yürüteç yürümeyi hızlandırmıyor.",
+"start": 0.045,
+"end": 1.29
+},
+{
+"text": "Büyüklerimiz iyi niyetle \"alın, çabuk yürüsün\" der.",
+"start": 1.527,
+"end": 4.533
+},
+{
+"text": "Ama çocuk doktorları tam tersini söylüyor: yürüteç yürümeyi geciktirebilir.",
+"start": 4.77,
+"end": 9.055
+},
+{
+"text": "Çünkü bebek yürümeyi yerde öğrenir: emekleyerek, tutunup kalkarak, düşüp dengesini kurarak.",
+"start": 9.292,
+"end": 15.068
+},
+{
+"text": "Yürüteç ona ne tutunup kalkmayı ne de dengeyi öğretir.",
+"start": 15.304,
+"end": 18.519
+},
+{
+"text": "Üstelik yürüteçteki bebek saniyede neredeyse bir metre yol alabilir.",
+"start": 18.755,
+"end": 22.575
+},
+{
+"text": "En sık kaza merdivenden düşmek ve çoğu, yetişkin yanındayken oluyor.",
+"start": 22.812,
+"end": 27.235
+},
+{
+"text": "Kanada bu yüzden yürüteç satışını yasakladı, Amerikan Pediatri Akademisi de yasak istiyor.",
+"start": 27.472,
+"end": 32.535
+},
+{
+"text": "Yürüteç yerine evde şu üçünü dene.",
+"start": 32.771,
+"end": 35.271
+},
+{
+"text": "Bir, onu güvenli bir alanda bol bol yere bırak.",
+"start": 35.507,
+"end": 38.223
+},
+{
+"text": "İki, tutunup kalkabileceği sağlam bir koltuk ya da sehpa olsun.",
+"start": 38.459,
+"end": 41.932
+},
+{
+"text": "Üç, oyalamak istersen tekerleksiz, sabit bir oyun merkezi seç.",
+"start": 42.168,
+"end": 46.156
+},
+{
+"text": "Bunu, işine yarayacak bir tanıdığına gönder.",
+"start": 46.392,
+"end": 48.551
+}
+],
+"duration": 48.787,
+"hizalama": "whisperx-tr"
+}
