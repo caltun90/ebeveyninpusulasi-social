@@ -1,0 +1,15 @@
+WhisperX hizalama (tr, ses: voice.ogg): 111 kelime, 14/14 satır ölçüldü, tahminle ortalama fark 0.29 sn, en büyük 1.85 sn
+00 tamam  skor 0.82  ort. fark 0.06 sn  en büyük 0.09 sn | Kardeş gelince büyüğü bebekleşti mi?
+01 tamam  skor 0.93  ort. fark 0.14 sn  en büyük 0.32 sn | Altına kaçırıyor, bebek gibi konuşuyor, geceleri yeniden uyanıyor.
+02 tamam  skor 0.88  ort. fark 0.24 sn  en büyük 0.35 sn | Bu, küçük çocuklarda çok yaygın ve geçici bir durum.
+03 tamam  skor 0.88  ort. fark 0.19 sn  en büyük 0.31 sn | Çocuğun aslında "Beni hâlâ seviyor musun?" diye soruyor.
+04 tamam  skor 0.88  ort. fark 0.11 sn  en büyük 0.21 sn | Bebek gibi davranınca senden daha çok ilgi göreceğini hissediyor.
+05 tamam  skor 0.91  ort. fark 0.03 sn  en büyük 0.06 sn | Yani bu bir yaramazlık değil, bir ihtiyaç.
+06 tamam  skor 0.91  ort. fark 0.54 sn  en büyük 0.87 sn | "Büyüdün artık, bebek gibi yapma" demek yerine şunu dene.
+07 tamam  skor 0.91  ort. fark 0.18 sn  en büyük 0.32 sn | Bir, her gün yalnızca ona ait birkaç dakika ayır.
+08 tamam  skor 0.91  ort. fark 1.03 sn  en büyük 1.85 sn | İki, duygusunu adlandır: "Bazen kardeşini kıskanıyorsun, değil mi?"
+09 tamam  skor 0.94  ort. fark 0.07 sn  en büyük 0.36 sn | Üç, bebeğin bakımında yardım etmesine fırsat ver, ama zorlama.
+10 tamam  skor 0.91  ort. fark 0.16 sn  en büyük 0.42 sn | Büyük gibi davrandığında bunu fark et ve ona söyle.
+11 tamam  skor 0.92  ort. fark 0.86 sn  en büyük 1.63 sn | Kendini sevilmiş hissettikçe, zamanla yaşına uygun davranışlara döner.
+12 tamam  skor 0.87  ort. fark 0.07 sn  en büyük 0.15 sn | Endişen varsa çocuk doktoruna danış.
+13 tamam  skor 0.86  ort. fark 0.19 sn  en büyük 0.43 sn | Bunu, ilgilenecek bir tanıdığına gönder, o da öğrensin.
