@@ -1,0 +1,632 @@
+{
+"words": [
+{
+"word": "Kardeş",
+"start": 0.045,
+"end": 0.275
+},
+{
+"word": "gelince",
+"start": 0.275,
+"end": 0.601
+},
+{
+"word": "büyüğü",
+"start": 0.601,
+"end": 0.926
+},
+{
+"word": "bebekleşti",
+"start": 0.926,
+"end": 1.347
+},
+{
+"word": "mi?",
+"start": 1.347,
+"end": 1.481
+},
+{
+"word": "Altına",
+"start": 1.718,
+"end": 2.296
+},
+{
+"word": "kaçırıyor,",
+"start": 2.296,
+"end": 3.045
+},
+{
+"word": "bebek",
+"start": 3.145,
+"end": 3.365
+},
+{
+"word": "gibi",
+"start": 3.365,
+"end": 3.586
+},
+{
+"word": "konuşuyor,",
+"start": 3.586,
+"end": 3.99
+},
+{
+"word": "geceleri",
+"start": 4.208,
+"end": 4.656
+},
+{
+"word": "yeniden",
+"start": 4.656,
+"end": 5.002
+},
+{
+"word": "uyanıyor.",
+"start": 5.002,
+"end": 5.45
+},
+{
+"word": "Bu,",
+"start": 5.687,
+"end": 5.768
+},
+{
+"word": "küçük",
+"start": 5.877,
+"end": 6.189
+},
+{
+"word": "çocuklarda",
+"start": 6.189,
+"end": 6.76
+},
+{
+"word": "çok",
+"start": 6.76,
+"end": 6.942
+},
+{
+"word": "yaygın",
+"start": 6.942,
+"end": 7.254
+},
+{
+"word": "ve",
+"start": 7.254,
+"end": 7.436
+},
+{
+"word": "geçici",
+"start": 7.436,
+"end": 7.877
+},
+{
+"word": "bir",
+"start": 7.877,
+"end": 8.059
+},
+{
+"word": "durum.",
+"start": 8.059,
+"end": 8.37
+},
+{
+"word": "Çocuğun",
+"start": 8.607,
+"end": 9.13
+},
+{
+"word": "aslında",
+"start": 9.13,
+"end": 9.654
+},
+{
+"word": "\"Beni",
+"start": 9.654,
+"end": 10.023
+},
+{
+"word": "hâlâ",
+"start": 10.023,
+"end": 10.393
+},
+{
+"word": "seviyor",
+"start": 10.393,
+"end": 10.916
+},
+{
+"word": "musun?\"",
+"start": 10.916,
+"end": 11.286
+},
+{
+"word": "diye",
+"start": 11.286,
+"end": 11.655
+},
+{
+"word": "soruyor.",
+"start": 11.655,
+"end": 12.179
+},
+{
+"word": "Bebek",
+"start": 12.415,
+"end": 12.684
+},
+{
+"word": "gibi",
+"start": 12.684,
+"end": 12.952
+},
+{
+"word": "davranınca",
+"start": 12.952,
+"end": 13.445
+},
+{
+"word": "senden",
+"start": 13.445,
+"end": 13.713
+},
+{
+"word": "daha",
+"start": 13.713,
+"end": 13.982
+},
+{
+"word": "çok",
+"start": 13.982,
+"end": 14.139
+},
+{
+"word": "ilgi",
+"start": 14.139,
+"end": 14.407
+},
+{
+"word": "göreceğini",
+"start": 14.407,
+"end": 15.012
+},
+{
+"word": "hissediyor.",
+"start": 15.012,
+"end": 15.504
+},
+{
+"word": "Yani",
+"start": 15.74,
+"end": 16.004
+},
+{
+"word": "bu",
+"start": 16.004,
+"end": 16.158
+},
+{
+"word": "bir",
+"start": 16.158,
+"end": 16.312
+},
+{
+"word": "yaramazlık",
+"start": 16.312,
+"end": 16.795
+},
+{
+"word": "değil,",
+"start": 16.795,
+"end": 17.059
+},
+{
+"word": "bir",
+"start": 17.231,
+"end": 17.459
+},
+{
+"word": "ihtiyaç.",
+"start": 17.459,
+"end": 18.012
+},
+{
+"word": "\"Büyüdün",
+"start": 18.249,
+"end": 18.35
+},
+{
+"word": "artık,",
+"start": 18.35,
+"end": 18.421
+},
+{
+"word": "bebek",
+"start": 18.685,
+"end": 19.086
+},
+{
+"word": "gibi",
+"start": 19.086,
+"end": 19.487
+},
+{
+"word": "yapma\"",
+"start": 19.487,
+"end": 19.887
+},
+{
+"word": "demek",
+"start": 19.887,
+"end": 20.288
+},
+{
+"word": "yerine",
+"start": 20.288,
+"end": 20.856
+},
+{
+"word": "şunu",
+"start": 20.856,
+"end": 21.257
+},
+{
+"word": "dene.",
+"start": 21.257,
+"end": 21.657
+},
+{
+"word": "Bir,",
+"start": 21.894,
+"end": 22.421
+},
+{
+"word": "her",
+"start": 22.757,
+"end": 22.956
+},
+{
+"word": "gün",
+"start": 22.956,
+"end": 23.154
+},
+{
+"word": "yalnızca",
+"start": 23.154,
+"end": 23.637
+},
+{
+"word": "ona",
+"start": 23.637,
+"end": 23.977
+},
+{
+"word": "ait",
+"start": 23.977,
+"end": 24.317
+},
+{
+"word": "birkaç",
+"start": 24.317,
+"end": 24.658
+},
+{
+"word": "dakika",
+"start": 24.658,
+"end": 25.14
+},
+{
+"word": "ayır.",
+"start": 25.14,
+"end": 25.48
+},
+{
+"word": "İki,",
+"start": 25.717,
+"end": 25.771
+},
+{
+"word": "duygusunu",
+"start": 25.989,
+"end": 26.117
+},
+{
+"word": "adlandır:",
+"start": 26.117,
+"end": 26.217
+},
+{
+"word": "\"Bazen",
+"start": 26.589,
+"end": 26.782
+},
+{
+"word": "kardeşini",
+"start": 26.782,
+"end": 27.136
+},
+{
+"word": "kıskanıyorsun,",
+"start": 27.136,
+"end": 27.571
+},
+{
+"word": "değil",
+"start": 28.035,
+"end": 29.309
+},
+{
+"word": "mi?\"",
+"start": 29.309,
+"end": 30.052
+},
+{
+"word": "Üç,",
+"start": 30.289,
+"end": 30.834
+},
+{
+"word": "bebeğin",
+"start": 31.198,
+"end": 31.592
+},
+{
+"word": "bakımında",
+"start": 31.592,
+"end": 32.103
+},
+{
+"word": "yardım",
+"start": 32.103,
+"end": 32.382
+},
+{
+"word": "etmesine",
+"start": 32.382,
+"end": 32.893
+},
+{
+"word": "fırsat",
+"start": 32.893,
+"end": 33.171
+},
+{
+"word": "ver,",
+"start": 33.171,
+"end": 33.334
+},
+{
+"word": "ama",
+"start": 33.579,
+"end": 33.856
+},
+{
+"word": "zorlama.",
+"start": 33.856,
+"end": 34.248
+},
+{
+"word": "Büyük",
+"start": 34.484,
+"end": 34.821
+},
+{
+"word": "gibi",
+"start": 34.821,
+"end": 35.157
+},
+{
+"word": "davrandığında",
+"start": 35.157,
+"end": 35.914
+},
+{
+"word": "bunu",
+"start": 35.914,
+"end": 36.25
+},
+{
+"word": "fark",
+"start": 36.25,
+"end": 36.446
+},
+{
+"word": "et",
+"start": 36.446,
+"end": 36.642
+},
+{
+"word": "ve",
+"start": 36.642,
+"end": 36.838
+},
+{
+"word": "ona",
+"start": 36.838,
+"end": 37.174
+},
+{
+"word": "söyle.",
+"start": 37.174,
+"end": 37.511
+},
+{
+"word": "Kendini",
+"start": 37.747,
+"end": 37.766
+},
+{
+"word": "sevilmiş",
+"start": 37.766,
+"end": 37.786
+},
+{
+"word": "hissettikçe,",
+"start": 37.786,
+"end": 37.811
+},
+{
+"word": "zamanla",
+"start": 38.002,
+"end": 38.748
+},
+{
+"word": "yaşına",
+"start": 38.748,
+"end": 39.494
+},
+{
+"word": "uygun",
+"start": 39.494,
+"end": 40.02
+},
+{
+"word": "davranışlara",
+"start": 40.02,
+"end": 41.205
+},
+{
+"word": "döner.",
+"start": 41.205,
+"end": 41.732
+},
+{
+"word": "Endişen",
+"start": 41.968,
+"end": 42.396
+},
+{
+"word": "varsa",
+"start": 42.396,
+"end": 42.697
+},
+{
+"word": "çocuk",
+"start": 42.697,
+"end": 42.999
+},
+{
+"word": "doktoruna",
+"start": 42.999,
+"end": 43.552
+},
+{
+"word": "danış.",
+"start": 43.552,
+"end": 43.854
+},
+{
+"word": "Bunu,",
+"start": 44.091,
+"end": 44.2
+},
+{
+"word": "ilgilenecek",
+"start": 44.445,
+"end": 45.144
+},
+{
+"word": "bir",
+"start": 45.144,
+"end": 45.326
+},
+{
+"word": "tanıdığına",
+"start": 45.326,
+"end": 46.025
+},
+{
+"word": "gönder,",
+"start": 46.025,
+"end": 46.336
+},
+{
+"word": "o",
+"start": 46.527,
+"end": 46.666
+},
+{
+"word": "da",
+"start": 46.666,
+"end": 46.806
+},
+{
+"word": "öğrensin.",
+"start": 46.806,
+"end": 47.144
+}
+],
+"lines": [
+{
+"text": "Kardeş gelince büyüğü bebekleşti mi?",
+"start": 0.045,
+"end": 1.481
+},
+{
+"text": "Altına kaçırıyor, bebek gibi konuşuyor, geceleri yeniden uyanıyor.",
+"start": 1.718,
+"end": 5.45
+},
+{
+"text": "Bu, küçük çocuklarda çok yaygın ve geçici bir durum.",
+"start": 5.687,
+"end": 8.37
+},
+{
+"text": "Çocuğun aslında \"Beni hâlâ seviyor musun?\" diye soruyor.",
+"start": 8.607,
+"end": 12.179
+},
+{
+"text": "Bebek gibi davranınca senden daha çok ilgi göreceğini hissediyor.",
+"start": 12.415,
+"end": 15.504
+},
+{
+"text": "Yani bu bir yaramazlık değil, bir ihtiyaç.",
+"start": 15.74,
+"end": 18.012
+},
+{
+"text": "\"Büyüdün artık, bebek gibi yapma\" demek yerine şunu dene.",
+"start": 18.249,
+"end": 21.657
+},
+{
+"text": "Bir, her gün yalnızca ona ait birkaç dakika ayır.",
+"start": 21.894,
+"end": 25.48
+},
+{
+"text": "İki, duygusunu adlandır: \"Bazen kardeşini kıskanıyorsun, değil mi?\"",
+"start": 25.717,
+"end": 30.052
+},
+{
+"text": "Üç, bebeğin bakımında yardım etmesine fırsat ver, ama zorlama.",
+"start": 30.289,
+"end": 34.248
+},
+{
+"text": "Büyük gibi davrandığında bunu fark et ve ona söyle.",
+"start": 34.484,
+"end": 37.511
+},
+{
+"text": "Kendini sevilmiş hissettikçe, zamanla yaşına uygun davranışlara döner.",
+"start": 37.747,
+"end": 41.732
+},
+{
+"text": "Endişen varsa çocuk doktoruna danış.",
+"start": 41.968,
+"end": 43.854
+},
+{
+"text": "Bunu, ilgilenecek bir tanıdığına gönder, o da öğrensin.",
+"start": 44.091,
+"end": 47.144
+}
+],
+"duration": 47.38
+}
