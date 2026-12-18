@@ -1,0 +1,653 @@
+{
+"words": [
+{
+"word": "Kaç",
+"start": 0.041,
+"end": 0.184
+},
+{
+"word": "yaşında",
+"start": 0.204,
+"end": 0.551
+},
+{
+"word": "ne",
+"start": 0.571,
+"end": 0.653
+},
+{
+"word": "kadar",
+"start": 0.673,
+"end": 0.816
+},
+{
+"word": "ekran?",
+"start": 0.857,
+"end": 1.102
+},
+{
+"word": "Cevap,",
+"start": 1.44,
+"end": 1.822
+},
+{
+"word": "çocuğun",
+"start": 2.003,
+"end": 2.345
+},
+{
+"word": "yaşına",
+"start": 2.385,
+"end": 2.687
+},
+{
+"word": "göre",
+"start": 2.707,
+"end": 2.889
+},
+{
+"word": "değişiyor.",
+"start": 2.909,
+"end": 3.351
+},
+{
+"word": "Dünya",
+"start": 4.027,
+"end": 4.328
+},
+{
+"word": "Sağlık",
+"start": 4.349,
+"end": 4.69
+},
+{
+"word": "Örgütü,",
+"start": 4.77,
+"end": 5.171
+},
+{
+"word": "bir",
+"start": 5.352,
+"end": 5.452
+},
+{
+"word": "yaşından",
+"start": 5.492,
+"end": 5.914
+},
+{
+"word": "küçük",
+"start": 5.954,
+"end": 6.194
+},
+{
+"word": "bebeğe",
+"start": 6.255,
+"end": 6.576
+},
+{
+"word": "hiç",
+"start": 6.696,
+"end": 6.897
+},
+{
+"word": "ekran",
+"start": 6.977,
+"end": 7.258
+},
+{
+"word": "önermiyor.",
+"start": 7.318,
+"end": 7.8
+},
+{
+"word": "İki",
+"start": 8.417,
+"end": 8.537
+},
+{
+"word": "yaşına",
+"start": 8.577,
+"end": 8.879
+},
+{
+"word": "kadar",
+"start": 8.899,
+"end": 9.16
+},
+{
+"word": "ekran",
+"start": 9.2,
+"end": 9.561
+},
+{
+"word": "çok",
+"start": 9.602,
+"end": 9.802
+},
+{
+"word": "sınırlı",
+"start": 9.843,
+"end": 10.244
+},
+{
+"word": "olmalı,",
+"start": 10.285,
+"end": 10.666
+},
+{
+"word": "hep",
+"start": 10.686,
+"end": 11.048
+},
+{
+"word": "yanında",
+"start": 11.108,
+"end": 11.409
+},
+{
+"word": "bir",
+"start": 11.449,
+"end": 11.53
+},
+{
+"word": "yetişkinle.",
+"start": 11.57,
+"end": 12.172
+},
+{
+"word": "Büyüklerle",
+"start": 12.911,
+"end": 13.433
+},
+{
+"word": "görüntülü",
+"start": 13.453,
+"end": 13.835
+},
+{
+"word": "konuşmak",
+"start": 13.876,
+"end": 14.298
+},
+{
+"word": "ise",
+"start": 14.338,
+"end": 14.539
+},
+{
+"word": "bu",
+"start": 14.64,
+"end": 14.72
+},
+{
+"word": "yaşta",
+"start": 14.76,
+"end": 15.042
+},
+{
+"word": "güzel",
+"start": 15.062,
+"end": 15.343
+},
+{
+"word": "bir",
+"start": 15.363,
+"end": 15.464
+},
+{
+"word": "istisna.",
+"start": 15.484,
+"end": 15.906
+},
+{
+"word": "İki",
+"start": 16.683,
+"end": 16.844
+},
+{
+"word": "ile",
+"start": 16.864,
+"end": 17.004
+},
+{
+"word": "beş",
+"start": 17.044,
+"end": 17.205
+},
+{
+"word": "yaş",
+"start": 17.245,
+"end": 17.385
+},
+{
+"word": "arasında",
+"start": 17.425,
+"end": 17.886
+},
+{
+"word": "günde",
+"start": 17.946,
+"end": 18.247
+},
+{
+"word": "en",
+"start": 18.287,
+"end": 18.528
+},
+{
+"word": "fazla",
+"start": 18.568,
+"end": 18.909
+},
+{
+"word": "bir",
+"start": 18.929,
+"end": 19.009
+},
+{
+"word": "saat,",
+"start": 19.049,
+"end": 19.45
+},
+{
+"word": "azı",
+"start": 19.47,
+"end": 19.931
+},
+{
+"word": "daha",
+"start": 19.992,
+"end": 20.172
+},
+{
+"word": "iyi.",
+"start": 20.232,
+"end": 20.413
+},
+{
+"word": "Çünkü",
+"start": 21.03,
+"end": 21.272
+},
+{
+"word": "bu",
+"start": 21.312,
+"end": 21.392
+},
+{
+"word": "yaşta",
+"start": 21.412,
+"end": 21.734
+},
+{
+"word": "en",
+"start": 21.875,
+"end": 21.976
+},
+{
+"word": "iyi,",
+"start": 22.016,
+"end": 22.197
+},
+{
+"word": "seninle",
+"start": 22.338,
+"end": 22.72
+},
+{
+"word": "konuşarak",
+"start": 22.76,
+"end": 23.263
+},
+{
+"word": "ve",
+"start": 23.304,
+"end": 23.384
+},
+{
+"word": "oynayarak",
+"start": 23.445,
+"end": 23.907
+},
+{
+"word": "öğreniyor.",
+"start": 23.968,
+"end": 24.39
+},
+{
+"word": "Okul",
+"start": 25.126,
+"end": 25.347
+},
+{
+"word": "çağında",
+"start": 25.387,
+"end": 25.828
+},
+{
+"word": "süre",
+"start": 25.968,
+"end": 26.208
+},
+{
+"word": "kadar,",
+"start": 26.248,
+"end": 26.589
+},
+{
+"word": "ne",
+"start": 26.749,
+"end": 26.87
+},
+{
+"word": "izlediği",
+"start": 26.95,
+"end": 27.451
+},
+{
+"word": "ve",
+"start": 27.471,
+"end": 27.591
+},
+{
+"word": "uykusunu",
+"start": 27.691,
+"end": 28.092
+},
+{
+"word": "bölüp",
+"start": 28.132,
+"end": 28.333
+},
+{
+"word": "bölmediği",
+"start": 28.373,
+"end": 28.814
+},
+{
+"word": "de",
+"start": 28.854,
+"end": 28.934
+},
+{
+"word": "önemli.",
+"start": 28.974,
+"end": 29.315
+},
+{
+"word": "Bir,",
+"start": 30.031,
+"end": 30.232
+},
+{
+"word": "mümkünse",
+"start": 30.494,
+"end": 30.956
+},
+{
+"word": "yanında",
+"start": 30.976,
+"end": 31.358
+},
+{
+"word": "izle",
+"start": 31.398,
+"end": 31.64
+},
+{
+"word": "ve",
+"start": 31.82,
+"end": 31.901
+},
+{
+"word": "gördüklerinizi",
+"start": 31.941,
+"end": 32.584
+},
+{
+"word": "konuşun.",
+"start": 32.604,
+"end": 32.986
+},
+{
+"word": "İki,",
+"start": 33.302,
+"end": 33.543
+},
+{
+"word": "yemekte",
+"start": 33.563,
+"end": 34.204
+},
+{
+"word": "ve",
+"start": 34.264,
+"end": 34.344
+},
+{
+"word": "yatmadan",
+"start": 34.384,
+"end": 34.865
+},
+{
+"word": "bir",
+"start": 34.905,
+"end": 35.025
+},
+{
+"word": "saat",
+"start": 35.045,
+"end": 35.286
+},
+{
+"word": "önce",
+"start": 35.326,
+"end": 35.506
+},
+{
+"word": "ekranları",
+"start": 35.546,
+"end": 35.967
+},
+{
+"word": "kapatın.",
+"start": 35.987,
+"end": 36.368
+},
+{
+"word": "Üç,",
+"start": 37.185,
+"end": 37.386
+},
+{
+"word": "telefonu",
+"start": 37.668,
+"end": 38.049
+},
+{
+"word": "önce",
+"start": 38.21,
+"end": 38.411
+},
+{
+"word": "sen",
+"start": 38.451,
+"end": 38.672
+},
+{
+"word": "bırak,",
+"start": 38.692,
+"end": 38.973
+},
+{
+"word": "çocuk",
+"start": 39.134,
+"end": 39.395
+},
+{
+"word": "seni",
+"start": 39.415,
+"end": 39.616
+},
+{
+"word": "örnek",
+"start": 39.656,
+"end": 39.897
+},
+{
+"word": "alır.",
+"start": 39.938,
+"end": 40.078
+},
+{
+"word": "Yani",
+"start": 40.756,
+"end": 41.038
+},
+{
+"word": "mesele",
+"start": 41.099,
+"end": 41.441
+},
+{
+"word": "yasak",
+"start": 41.481,
+"end": 41.783
+},
+{
+"word": "değil,",
+"start": 41.823,
+"end": 42.085
+},
+{
+"word": "birlikte",
+"start": 42.326,
+"end": 42.668
+},
+{
+"word": "geçen",
+"start": 42.709,
+"end": 42.99
+},
+{
+"word": "zaman.",
+"start": 43.031,
+"end": 43.292
+},
+{
+"word": "Bunu,",
+"start": 43.99,
+"end": 44.231
+},
+{
+"word": "merak",
+"start": 44.391,
+"end": 44.692
+},
+{
+"word": "eden",
+"start": 44.732,
+"end": 44.933
+},
+{
+"word": "bir",
+"start": 44.953,
+"end": 45.033
+},
+{
+"word": "tanıdığına",
+"start": 45.073,
+"end": 45.535
+},
+{
+"word": "gönder,",
+"start": 45.555,
+"end": 45.957
+},
+{
+"word": "o",
+"start": 46.137,
+"end": 46.177
+},
+{
+"word": "da",
+"start": 46.197,
+"end": 46.278
+},
+{
+"word": "bilsin.",
+"start": 46.298,
+"end": 46.679
+}
+],
+"lines": [
+{
+"text": "Kaç yaşında ne kadar ekran?",
+"start": 0.049,
+"end": 1.124
+},
+{
+"text": "Cevap, çocuğun yaşına göre değişiyor.",
+"start": 1.379,
+"end": 3.392
+},
+{
+"text": "Dünya Sağlık Örgütü, bir yaşından küçük bebeğe hiç ekran önermiyor.",
+"start": 3.646,
+"end": 7.84
+},
+{
+"text": "İki yaşına kadar ekran çok sınırlı olmalı, hep yanında bir yetişkinle.",
+"start": 8.095,
+"end": 12.233
+},
+{
+"text": "Büyüklerle görüntülü konuşmak ise bu yaşta güzel bir istisna.",
+"start": 12.488,
+"end": 15.987
+},
+{
+"text": "İki ile beş yaş arasında günde en fazla bir saat, azı daha iyi.",
+"start": 16.242,
+"end": 20.513
+},
+{
+"text": "Çünkü bu yaşta en iyi, seninle konuşarak ve oynayarak öğreniyor.",
+"start": 20.768,
+"end": 24.431
+},
+{
+"text": "Okul çağında süre kadar, ne izlediği ve uykusunu bölüp bölmediği de önemli.",
+"start": 24.685,
+"end": 29.375
+},
+{
+"text": "Bir, mümkünse yanında izle ve gördüklerinizi konuşun.",
+"start": 29.629,
+"end": 33.027
+},
+{
+"text": "İki, yemekte ve yatmadan bir saat önce ekranları kapatın.",
+"start": 33.282,
+"end": 36.448
+},
+{
+"text": "Üç, telefonu önce sen bırak, çocuk seni örnek alır.",
+"start": 36.703,
+"end": 40.199
+},
+{
+"text": "Yani mesele yasak değil, birlikte geçen zaman.",
+"start": 40.454,
+"end": 43.313
+},
+{
+"text": "Bunu, merak eden bir tanıdığına gönder, o da bilsin.",
+"start": 43.568,
+"end": 46.599
+}
+],
+"duration": 46.854,
+"hizalama": "whisperx-tr"
+}

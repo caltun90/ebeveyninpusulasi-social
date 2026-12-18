@@ -1,0 +1,14 @@
+WhisperX hizalama (tr, ses: voice.ogg): 116 kelime, 13/13 satır ölçüldü, tahminle ortalama fark 0.47 sn, en büyük 1.77 sn
+00 tamam  skor 0.83  ort. fark 0.03 sn  en büyük 0.05 sn | Kaç yaşında ne kadar ekran?
+01 tamam  skor 0.92  ort. fark 0.03 sn  en büyük 0.06 sn | Cevap, çocuğun yaşına göre değişiyor.
+02 tamam  skor 0.93  ort. fark 0.77 sn  en büyük 1.33 sn | Dünya Sağlık Örgütü, bir yaşından küçük bebeğe hiç ekran önermiyor.
+03 tamam  skor 0.90  ort. fark 0.11 sn  en büyük 0.32 sn | İki yaşına kadar ekran çok sınırlı olmalı, hep yanında bir yetişkinle.
+04 tamam  skor 0.96  ort. fark 0.17 sn  en büyük 0.42 sn | Büyüklerle görüntülü konuşmak ise bu yaşta güzel bir istisna.
+05 tamam  skor 0.87  ort. fark 0.12 sn  en büyük 0.44 sn | İki ile beş yaş arasında günde en fazla bir saat, azı daha iyi.
+06 tamam  skor 0.90  ort. fark 0.77 sn  en büyük 1.28 sn | Çünkü bu yaşta en iyi, seninle konuşarak ve oynayarak öğreniyor.
+07 tamam  skor 0.90  ort. fark 0.96 sn  en büyük 1.61 sn | Okul çağında süre kadar, ne izlediği ve uykusunu bölüp bölmediği de önemli.
+08 tamam  skor 0.92  ort. fark 0.70 sn  en büyük 1.33 sn | Bir, mümkünse yanında izle ve gördüklerinizi konuşun.
+09 tamam  skor 0.91  ort. fark 0.08 sn  en büyük 0.23 sn | İki, yemekte ve yatmadan bir saat önce ekranları kapatın.
+10 tamam  skor 0.88  ort. fark 0.90 sn  en büyük 1.46 sn | Üç, telefonu önce sen bırak, çocuk seni örnek alır.
+11 tamam  skor 0.93  ort. fark 0.14 sn  en büyük 0.30 sn | Yani mesele yasak değil, birlikte geçen zaman.
+12 tamam  skor 0.92  ort. fark 0.94 sn  en büyük 1.77 sn | Bunu, merak eden bir tanıdığına gönder, o da bilsin.
