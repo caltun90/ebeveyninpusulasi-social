@@ -1,0 +1,637 @@
+{
+"words": [
+{
+"word": "Çocuğunun",
+"start": 0.045,
+"end": 0.453
+},
+{
+"word": "önünde",
+"start": 0.453,
+"end": 0.769
+},
+{
+"word": "eşinle",
+"start": 0.769,
+"end": 1.084
+},
+{
+"word": "tartıştın",
+"start": 1.084,
+"end": 1.399
+},
+{
+"word": "mı?",
+"start": 1.399,
+"end": 1.529
+},
+{
+"word": "İçin",
+"start": 1.765,
+"end": 2.062
+},
+{
+"word": "rahat",
+"start": 2.062,
+"end": 2.359
+},
+{
+"word": "olsun,",
+"start": 2.359,
+"end": 2.656
+},
+{
+"word": "her",
+"start": 3.056,
+"end": 3.26
+},
+{
+"word": "anlaşmazlık",
+"start": 3.26,
+"end": 3.901
+},
+{
+"word": "çocuğa",
+"start": 3.901,
+"end": 4.397
+},
+{
+"word": "zarar",
+"start": 4.397,
+"end": 4.747
+},
+{
+"word": "vermez.",
+"start": 4.747,
+"end": 5.096
+},
+{
+"word": "Araştırmalara",
+"start": 5.333,
+"end": 6.221
+},
+{
+"word": "göre",
+"start": 6.221,
+"end": 6.554
+},
+{
+"word": "çocuğu",
+"start": 6.554,
+"end": 7.026
+},
+{
+"word": "asıl",
+"start": 7.026,
+"end": 7.359
+},
+{
+"word": "etkileyen,",
+"start": 7.359,
+"end": 7.969
+},
+{
+"word": "tartışmanın",
+"start": 8.16,
+"end": 8.654
+},
+{
+"word": "konusu",
+"start": 8.654,
+"end": 9.036
+},
+{
+"word": "değil,",
+"start": 9.036,
+"end": 9.306
+},
+{
+"word": "nasıl",
+"start": 9.606,
+"end": 9.938
+},
+{
+"word": "tartışıldığı.",
+"start": 9.938,
+"end": 10.686
+},
+{
+"word": "Bağırmak,",
+"start": 10.923,
+"end": 12.877
+},
+{
+"word": "hakaret",
+"start": 13.077,
+"end": 13.461
+},
+{
+"word": "etmek",
+"start": 13.461,
+"end": 13.733
+},
+{
+"word": "ve",
+"start": 13.733,
+"end": 13.891
+},
+{
+"word": "günlerce",
+"start": 13.891,
+"end": 14.275
+},
+{
+"word": "küs",
+"start": 14.275,
+"end": 14.433
+},
+{
+"word": "kalmak",
+"start": 14.433,
+"end": 14.704
+},
+{
+"word": "çocuğu",
+"start": 14.704,
+"end": 15.088
+},
+{
+"word": "korkutur",
+"start": 15.088,
+"end": 15.472
+},
+{
+"word": "ve",
+"start": 15.472,
+"end": 15.63
+},
+{
+"word": "strese",
+"start": 15.63,
+"end": 15.901
+},
+{
+"word": "sokar.",
+"start": 15.901,
+"end": 16.172
+},
+{
+"word": "Ama",
+"start": 16.409,
+"end": 16.781
+},
+{
+"word": "sakin",
+"start": 16.781,
+"end": 17.153
+},
+{
+"word": "bir",
+"start": 17.153,
+"end": 17.371
+},
+{
+"word": "anlaşmazlığın",
+"start": 17.371,
+"end": 18.208
+},
+{
+"word": "çözüldüğünü",
+"start": 18.208,
+"end": 19.046
+},
+{
+"word": "görmek,",
+"start": 19.046,
+"end": 19.418
+},
+{
+"word": "ona",
+"start": 19.682,
+"end": 19.955
+},
+{
+"word": "çok",
+"start": 19.955,
+"end": 20.114
+},
+{
+"word": "değerli",
+"start": 20.114,
+"end": 20.501
+},
+{
+"word": "bir",
+"start": 20.501,
+"end": 20.66
+},
+{
+"word": "şey",
+"start": 20.66,
+"end": 20.819
+},
+{
+"word": "öğretir.",
+"start": 20.819,
+"end": 21.206
+},
+{
+"word": "Bir,",
+"start": 21.442,
+"end": 21.661
+},
+{
+"word": "sesler",
+"start": 22.088,
+"end": 22.385
+},
+{
+"word": "yükselirse",
+"start": 22.385,
+"end": 22.93
+},
+{
+"word": "mola",
+"start": 22.93,
+"end": 23.227
+},
+{
+"word": "verin:",
+"start": 23.227,
+"end": 23.524
+},
+{
+"word": "\"Sakinleşince",
+"start": 23.979,
+"end": 24.59
+},
+{
+"word": "konuşalım\"",
+"start": 24.59,
+"end": 25.089
+},
+{
+"word": "deyin.",
+"start": 25.089,
+"end": 25.36
+},
+{
+"word": "İki,",
+"start": 25.597,
+"end": 26.16
+},
+{
+"word": "barıştığınızı",
+"start": 26.588,
+"end": 27.241
+},
+{
+"word": "da",
+"start": 27.241,
+"end": 27.384
+},
+{
+"word": "çocuğa",
+"start": 27.384,
+"end": 27.731
+},
+{
+"word": "gösterin,",
+"start": 27.731,
+"end": 28.079
+},
+{
+"word": "çünkü",
+"start": 28.479,
+"end": 28.782
+},
+{
+"word": "kapalı",
+"start": 28.782,
+"end": 29.211
+},
+{
+"word": "kapı",
+"start": 29.211,
+"end": 29.513
+},
+{
+"word": "arkasında",
+"start": 29.513,
+"end": 30.069
+},
+{
+"word": "kalan",
+"start": 30.069,
+"end": 30.372
+},
+{
+"word": "kavgayı",
+"start": 30.372,
+"end": 30.801
+},
+{
+"word": "o",
+"start": 30.801,
+"end": 30.977
+},
+{
+"word": "yine",
+"start": 30.977,
+"end": 31.28
+},
+{
+"word": "hisseder.",
+"start": 31.28,
+"end": 31.709
+},
+{
+"word": "Üç,",
+"start": 31.946,
+"end": 32.537
+},
+{
+"word": "kısaca",
+"start": 32.891,
+"end": 33.22
+},
+{
+"word": "açıklayın:",
+"start": 33.22,
+"end": 33.646
+},
+{
+"word": "\"Tartıştık",
+"start": 34.009,
+"end": 34.513
+},
+{
+"word": "ama",
+"start": 34.513,
+"end": 34.869
+},
+{
+"word": "anlaştık,",
+"start": 34.869,
+"end": 35.373
+},
+{
+"word": "bu",
+"start": 35.637,
+"end": 35.777
+},
+{
+"word": "seninle",
+"start": 35.777,
+"end": 36.119
+},
+{
+"word": "ilgili",
+"start": 36.119,
+"end": 36.461
+},
+{
+"word": "değil.\"",
+"start": 36.461,
+"end": 36.702
+},
+{
+"word": "Çünkü",
+"start": 36.939,
+"end": 37.311
+},
+{
+"word": "küçük",
+"start": 37.311,
+"end": 37.684
+},
+{
+"word": "çocuklar,",
+"start": 37.684,
+"end": 38.211
+},
+{
+"word": "büyüklerin",
+"start": 38.421,
+"end": 38.91
+},
+{
+"word": "kavgasında",
+"start": 38.91,
+"end": 39.399
+},
+{
+"word": "suçu",
+"start": 39.399,
+"end": 39.666
+},
+{
+"word": "kendinde",
+"start": 39.666,
+"end": 40.044
+},
+{
+"word": "arayabilir.",
+"start": 40.044,
+"end": 40.644
+},
+{
+"word": "Böylece",
+"start": 40.88,
+"end": 41.509
+},
+{
+"word": "çocuk,",
+"start": 41.509,
+"end": 41.953
+},
+{
+"word": "birbirini",
+"start": 42.19,
+"end": 42.679
+},
+{
+"word": "sevenlerin",
+"start": 42.679,
+"end": 43.169
+},
+{
+"word": "de",
+"start": 43.169,
+"end": 43.325
+},
+{
+"word": "anlaşamayabileceğini",
+"start": 43.325,
+"end": 44.482
+},
+{
+"word": "ve",
+"start": 44.482,
+"end": 44.638
+},
+{
+"word": "barışabileceğini",
+"start": 44.638,
+"end": 45.573
+},
+{
+"word": "öğrenir.",
+"start": 45.573,
+"end": 45.951
+},
+{
+"word": "Tartışmalar",
+"start": 46.188,
+"end": 46.962
+},
+{
+"word": "sık",
+"start": 46.962,
+"end": 47.208
+},
+{
+"word": "ve",
+"start": 47.208,
+"end": 47.454
+},
+{
+"word": "sert",
+"start": 47.454,
+"end": 47.701
+},
+{
+"word": "hale",
+"start": 47.701,
+"end": 48.123
+},
+{
+"word": "geldiyse",
+"start": 48.123,
+"end": 48.721
+},
+{
+"word": "bir",
+"start": 48.721,
+"end": 48.968
+},
+{
+"word": "uzmandan",
+"start": 48.968,
+"end": 49.566
+},
+{
+"word": "destek",
+"start": 49.566,
+"end": 49.988
+},
+{
+"word": "alın.",
+"start": 49.988,
+"end": 50.41
+},
+{
+"word": "Bunu,",
+"start": 50.647,
+"end": 51.201
+},
+{
+"word": "ilgilenecek",
+"start": 51.356,
+"end": 51.927
+},
+{
+"word": "bir",
+"start": 51.927,
+"end": 52.076
+},
+{
+"word": "tanıdığına",
+"start": 52.076,
+"end": 52.647
+},
+{
+"word": "gönder,",
+"start": 52.647,
+"end": 52.901
+},
+{
+"word": "o",
+"start": 53.119,
+"end": 53.263
+},
+{
+"word": "da",
+"start": 53.263,
+"end": 53.407
+},
+{
+"word": "öğrensin.",
+"start": 53.407,
+"end": 53.756
+}
+],
+"lines": [
+{
+"text": "Çocuğunun önünde eşinle tartıştın mı?",
+"start": 0.045,
+"end": 1.529
+},
+{
+"text": "İçin rahat olsun, her anlaşmazlık çocuğa zarar vermez.",
+"start": 1.765,
+"end": 5.096
+},
+{
+"text": "Araştırmalara göre çocuğu asıl etkileyen, tartışmanın konusu değil, nasıl tartışıldığı.",
+"start": 5.333,
+"end": 10.686
+},
+{
+"text": "Bağırmak, hakaret etmek ve günlerce küs kalmak çocuğu korkutur ve strese sokar.",
+"start": 10.923,
+"end": 16.172
+},
+{
+"text": "Ama sakin bir anlaşmazlığın çözüldüğünü görmek, ona çok değerli bir şey öğretir.",
+"start": 16.409,
+"end": 21.206
+},
+{
+"text": "Bir, sesler yükselirse mola verin: \"Sakinleşince konuşalım\" deyin.",
+"start": 21.442,
+"end": 25.36
+},
+{
+"text": "İki, barıştığınızı da çocuğa gösterin, çünkü kapalı kapı arkasında kalan kavgayı o yine hisseder.",
+"start": 25.597,
+"end": 31.709
+},
+{
+"text": "Üç, kısaca açıklayın: \"Tartıştık ama anlaştık, bu seninle ilgili değil.\"",
+"start": 31.946,
+"end": 36.702
+},
+{
+"text": "Çünkü küçük çocuklar, büyüklerin kavgasında suçu kendinde arayabilir.",
+"start": 36.939,
+"end": 40.644
+},
+{
+"text": "Böylece çocuk, birbirini sevenlerin de anlaşamayabileceğini ve barışabileceğini öğrenir.",
+"start": 40.88,
+"end": 45.951
+},
+{
+"text": "Tartışmalar sık ve sert hale geldiyse bir uzmandan destek alın.",
+"start": 46.188,
+"end": 50.41
+},
+{
+"text": "Bunu, ilgilenecek bir tanıdığına gönder, o da öğrensin.",
+"start": 50.647,
+"end": 53.756
+}
+],
+"duration": 53.992
+}
