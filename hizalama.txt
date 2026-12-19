@@ -1,0 +1,13 @@
+WhisperX hizalama (tr, ses: voice.ogg): 114 kelime, 12/12 satır ölçüldü, tahminle ortalama fark 0.16 sn, en büyük 0.99 sn
+00 tamam  skor 0.77  ort. fark 0.03 sn  en büyük 0.06 sn | Çocuğunun önünde eşinle tartıştın mı?
+01 tamam  skor 0.92  ort. fark 0.11 sn  en büyük 0.37 sn | İçin rahat olsun, her anlaşmazlık çocuğa zarar vermez.
+02 tamam  skor 0.93  ort. fark 0.12 sn  en büyük 0.32 sn | Araştırmalara göre çocuğu asıl etkileyen, tartışmanın konusu değil, nasıl tartışıldığı.
+03 tamam  skor 0.93  ort. fark 0.49 sn  en büyük 0.99 sn | Bağırmak, hakaret etmek ve günlerce küs kalmak çocuğu korkutur ve strese sokar.
+04 tamam  skor 0.89  ort. fark 0.16 sn  en büyük 0.40 sn | Ama sakin bir anlaşmazlığın çözüldüğünü görmek, ona çok değerli bir şey öğretir.
+05 tamam  skor 0.85  ort. fark 0.07 sn  en büyük 0.16 sn | Bir, sesler yükselirse mola verin: "Sakinleşince konuşalım" deyin.
+06 tamam  skor 0.95  ort. fark 0.18 sn  en büyük 0.41 sn | İki, barıştığınızı da çocuğa gösterin, çünkü kapalı kapı arkasında kalan kavgayı o yine hisseder.
+07 tamam  skor 0.90  ort. fark 0.09 sn  en büyük 0.38 sn | Üç, kısaca açıklayın: "Tartıştık ama anlaştık, bu seninle ilgili değil."
+08 tamam  skor 0.87  ort. fark 0.08 sn  en büyük 0.26 sn | Çünkü küçük çocuklar, büyüklerin kavgasında suçu kendinde arayabilir.
+09 tamam  skor 0.96  ort. fark 0.09 sn  en büyük 0.38 sn | Böylece çocuk, birbirini sevenlerin de anlaşamayabileceğini ve barışabileceğini öğrenir.
+10 tamam  skor 0.88  ort. fark 0.22 sn  en büyük 0.42 sn | Tartışmalar sık ve sert hale geldiyse bir uzmandan destek alın.
+11 tamam  skor 0.86  ort. fark 0.08 sn  en büyük 0.34 sn | Bunu, ilgilenecek bir tanıdığına gönder, o da öğrensin.
