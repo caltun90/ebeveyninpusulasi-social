@@ -1,247 +1,247 @@
 [
-  {
-    "date": "2026-12-08",
-    "slug": "kucak",
-    "format": "Büyüklerin dediği ve bilim",
-    "yas_grubu": "0-1",
-    "konu": "\"Kucağa alma, alışır\" doğru mu?",
-    "baslik": "\"Kucağa alma, alışır\" doğru mu?",
-    "kaynaklar": [
-      "AAP HealthyChildren.org: Responding to Your Baby's Cries",
-      "Raising Children Network: Can you spoil a baby?",
-      "Bell ve Ainsworth (1972), Child Development"
-    ],
-    "sure_sn": 34.6,
-    "video": "videos/2026-12-08-kucak-dikey.mp4",
-    "hazir": true,
-    "yayin": "2026-12-08T20:30:00+03:00",
-    "instagram_post": "6b17eed009a259e90c363340",
-    "tiktok_post": "6b17eed04c812eeceb347083"
-  },
-  {
-    "date": "2026-12-09",
-    "slug": "ciplak-ayak",
-    "format": "Büyüklerin dediği ve bilim",
-    "yas_grubu": "1-3",
-    "konu": "\"Yere basma, üşütürsün\" doğru mu?",
-    "baslik": "\"Yere basma, üşütürsün\" doğru mu?",
-    "kaynaklar": [
-      "NHS: Common cold in children",
-      "MedlinePlus: Common cold",
-      "AAP HealthyChildren.org: Shoes for Active Toddlers",
-      "Healthdirect Australia: Children's feet",
-      "Nemours KidsHealth: Baby shoes"
-    ],
-    "sure_sn": 45.7,
-    "video": "videos/2026-12-09-ciplak-ayak-dikey.mp4",
-    "muzik": "Deephouse on the gecko (Duisterwho, CC0)",
-    "yayin": "2026-12-09T20:30:00+03:00",
-    "instagram_post": "6b1934d49ed241940f4c9ef1",
-    "tiktok_post": "6b1934d88518de05f27bf21c"
-  },
-  {
-    "date": "2026-12-10",
-    "slug": "nefret",
-    "format": "Çocuğun aslında şunu demek istiyor",
-    "yas_grubu": "3-6",
-    "konu": "Çocuk \"Senden nefret ediyorum\" derse ne demek istiyor?",
-    "baslik": "\"Senden nefret ediyorum\" ne demek?",
-    "kaynaklar": [
-      "CDC: Tips for Noticing and Naming Emotions",
-      "Raising Children Network: Helping children calm down 3-8 years",
-      "Michigan State University Extension: What to do when your child says \"I hate you!\"",
-      "GreatSchools: How to react when your child says \"I hate you\"",
-      "Psychology Today: 2 things not to say when your child says \"I hate you\""
-    ],
-    "sure_sn": 46.6,
-    "video": "videos/2026-12-10-nefret-dikey.mp4",
-    "muzik": "Music Box (Swan Lake) (freesound, CC0)",
-    "yayin": "2026-12-10T20:30:00+03:00",
-    "instagram_post": "6b1a86c982ad3202d459b0ff",
-    "tiktok_post": "6b1a86c982ad3202d459b108"
-  },
-  {
-    "date": "2026-12-11",
-    "slug": "okul-nasildi",
-    "format": "Ekran, telefon, okul",
-    "yas_grubu": "6-12",
-    "konu": "\"Okul nasıldı?\" yerine ne sorulur?",
-    "baslik": "\"Okul nasıldı?\" deyince hep \"iyi\" mi diyor?",
-    "kaynaklar": [
-      "https://raisingchildren.net.au/school-age/school-learning/school-homework-tips/talking-about-school",
-      "https://www.aboutkidshealth.ca/encouraging-conversation",
-      "https://www.childrens.com/health-wellness/how-to-ask-kids-about-their-day"
-    ],
-    "sure_sn": 47.3,
-    "video": "videos/2026-12-11-okul-nasildi-dikey.mp4",
-    "muzik": "Cute Happy Background Music (Seth_Makes_Sounds, CC0)",
-    "instagram_post": "6b1bd91cbaead1aa1bfe6725",
-    "tiktok_post": "6b1bd91d7b7f7683b5f7e558",
-    "dueAt": "2026-12-11T20:30:00+03:00"
-  },
-  {
-    "date": "2026-12-12",
-    "slug": "bagirdin",
-    "format": "Ebeveynin kendisi",
-    "yas_grubu": "3-6 (her yaş)",
-    "konu": "Çocuğuna bağırdıktan sonra ne yapmalı? (kopma ve onarma)",
-    "baslik": "Bugün çocuğuna bağırdın mı?",
-    "kaynaklar": [
-      "https://parenting.mountsinai.org/tip-of-the-week/rupture-repair",
-      "https://www.health.harvard.edu/mindscape/for-parents-and-caregivers/giving-and-getting-support/giving-support/repair",
-      "https://childmind.org/article/calm-voices-calmer-kids",
-      "https://raisingchildren.net.au/for-professionals/mental-health-resources/parent-mental-health-and-wellbeing/parent-mental-health-problems/anger-management-for-parents",
-      "https://kidshealth.org/CHW/en/parents/temper.html"
-    ],
-    "sure_sn": 49.2,
-    "video": "videos/2026-12-12-bagirdin-dikey.mp4",
-    "muzik": "Verpluvia-AR15-2_54 (AngeloRizzo, freesound, CC0)",
-    "instagram_post": "6b1d2ae3bc9ba00e325fe608",
-    "tiktok_post": "6b1d2ae3669944ad5fcbfe7a",
-    "dueAt": "2026-12-12T20:30:00+03:00"
-  },
-  {
-    "date": "2026-12-14",
-    "slug": "ofke-nobeti",
-    "format": "Bunu söyleme, bunu söyle",
-    "yas_grubu": "1-3",
-    "konu": "Öfke nöbetinde ne söylenmeli, ne söylenmemeli?",
-    "baslik": "Yerde tepiniyorken bunu söyleme.",
-    "kaynaklar": [
-      "https://www.nhs.uk/baby/babys-development/behaviour/temper-tantrums/",
-      "https://www.mayoclinic.org/healthy-lifestyle/infant-and-toddler-health/in-depth/tantrum/art-20047845",
-      "https://www.zerotothree.org/resource/toddlers-and-tantrums/",
-      "https://cdc.gov/parenting-toddlers/noticing-and-naming/emotion-coaching.html",
-      "https://childmind.org/article/what-not-to-do-when-your-child-is-having-a-tantrum/"
-    ],
-    "sure_sn": 52.3,
-    "video": "videos/2026-12-14-ofke-nobeti-dikey.mp4",
-    "muzik": "Old vinyl piano song (OSFX, freesound, CC0)",
-    "instagram_post": "6b1fd03b5925c04bac8c645a",
-    "tiktok_post": "6b1fd03b0b459dc07eeb4e3b",
-    "dueAt": "2026-12-14T20:30:00+03:00"
-  },
-  {
-    "date": "2026-12-13",
-    "slug": "kitap-oku",
-    "format": "Bunu bilmiyordum",
-    "yas_grubu": "0-1",
-    "konu": "Henüz konuşmayan bebeğe kitap okumak işe yarar mı, nasıl okunur?",
-    "baslik": "Henüz konuşmuyor ama kitap oku.",
-    "kaynaklar": [
-      "https://www.healthychildren.org/English/news/Pages/beyond-literacy-shared-reading-starting-in-infancy-offers-lifelong-benefits.aspx",
-      "https://www.healthychildren.org/English/ages-stages/baby/Pages/How-to-Share-Books-with-Your-Baby.aspx",
-      "https://www2.hse.ie/babies-children/checks-milestones/communication-development/reading-with-your-baby/",
-      "https://raisingchildren.net.au/babies/play-learning/literacy-reading-stories/reading-from-birth",
-      "https://www.nhs.uk/start-for-life/baby/learning-to-talk/first-sounds-0-to-6-months/"
-    ],
-    "sure_sn": 50.9,
-    "video": "videos/2026-12-13-kitap-oku-dikey.mp4",
-    "muzik": "Not To Notice (Andrewkn, freesound, CC0)",
-    "instagram_post": "6b2054046a6778747be6ae6b",
-    "tiktok_post": "6b205425f48c02a611259de5",
-    "dueAt": "2026-12-14T23:55:00+03:00",
-    "not": "13 Aralık çalışması yarıda kaldı; Cem'in onayıyla 14 Aralık gecesi üretilip hazır olunca planlandı."
-  },
-  {
-    "date": "2026-12-15",
-    "slug": "konusma",
-    "format": "Bu normal mi?",
-    "yas_grubu": "1-3",
-    "konu": "İki yaşında az konuşan çocuk: ne normal, evde ne yapılır, ne zaman danışılır?",
-    "baslik": "İki yaşında hâlâ az mı konuşuyor?",
-    "kaynaklar": [
-      "https://www.cdc.gov/act-early/media/pdfs/CDC-LTSAE-Brochure-Eng_FNL2-2021-508.pdf",
-      "https://healthychildren.org/English/ages-stages/toddler/Pages/Language-Delay.aspx",
-      "https://www.mayoclinic.org/health/toddler-speech-development/AN01940",
-      "https://www.nhs.uk/conditions/pregnancy-and-baby/helping-your-childs-speech/",
-      "https://www.nhs.uk/start-for-life/toddler/learning-to-talk/learning-to-talk-1-to-2-years/",
-      "https://www.aap.org/en/patient-care/media-and-children/center-of-excellence-on-social-media-and-youth-mental-health/qa-portal/qa-portal-library/qa-portal-library-questions/tv-in-the-background/"
-    ],
-    "sure_sn": 46.6,
-    "video": "videos/2026-12-15-konusma-dikey.mp4",
-    "muzik": "Piano loops 024 octave long loop 120 bpm (josefpres, freesound, CC0)",
-    "instagram_post": "6b21204ce5b7d3c7aa634d8e",
-    "tiktok_post": "6b21204d314c0cecc5de9d9a",
-    "dueAt": "2026-12-15T20:30:00+03:00"
-  },
-  {
-    "date": "2026-12-16",
-    "slug": "yurutec",
-    "format": "Büyüklerin dediği ve bilim",
-    "yas_grubu": "0-1",
-    "konu": "\"Yürüteç alın, çabuk yürüsün\" doğru mu? Yürüteç yerine ne yapılmalı?",
-    "baslik": "Yürüteç yürümeyi hızlandırmıyor",
-    "kaynaklar": [
-      "AAP healthychildren.org",
-      "Harvard Health",
-      "Nationwide Children's Hospital",
-      "Pregnancy Birth Baby (Avustralya)",
-      "APCP (İngiltere)"
-    ],
-    "sure_sn": 49.2,
-    "video": "videos/2026-12-16-yurutec-dikey.mp4",
-    "muzik": "Slow Time Keys Piano Music Cinematic (szegvari, CC0)",
-    "instagram_post": "6b2270b772fba15f742e476d",
-    "tiktok_post": "6b2270b82df6227ba038a54d",
-    "planlanan": "2026-12-16T20:30:00+03:00"
-  },
-  {
-    "date": "2026-12-17",
-    "slug": "kardes",
-    "format": "Çocuğun aslında şunu demek istiyor",
-    "yas_grubu": "3-6",
-    "konu": "Yeni kardeş gelince büyük çocuğun bebekleşmesi: aslında ne demek istiyor, ne yapılır?",
-    "baslik": "Kardeş gelince büyüğü bebekleşti mi?",
-    "kaynaklar": [
-      "AAP HealthyChildren",
-      "UNICEF",
-      "ZERO TO THREE",
-      "CDC"
-    ],
-    "sure_sn": 47.8,
-    "muzik": "sad song (cheesepuff, CC0)",
-    "video": "videos/2026-12-17-kardes-dikey.mp4",
-    "instagram_post": "6b23c1ed7003560018776c2a",
-    "tiktok_post": "6b23c1ee918b6a14d14756dd",
-    "planlanan": "2026-12-17T20:30:00+03:00"
-  },
-  {
-    "date": "2026-12-18",
-    "slug": "ekran-suresi",
-    "format": "Ekran, telefon, okul",
-    "yas_grubu": "her yaş (0-12)",
-    "konu": "Kaç yaşında ne kadar ekran? Yaşa göre öneriler ve evde 3 ipucu",
-    "baslik": "Kaç yaşında ne kadar ekran?",
-    "kaynaklar": [
-      "https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more",
-      "https://healthychildren.org/English/family-life/Media/Pages/Healthy-Digital-Media-Use-Habits-for-Babies-Toddlers-Preschoolers.aspx",
-      "https://www.healthychildren.org/English/family-life/Media/Pages/helping-kids-thrive-in-a-digital-world-AAP-Policy-Explained.aspx",
-      "https://edsurge.com/news/2026-02-05-new-aap-screen-time-recommendations-focus-less-on-screens-more-on-family-time"
-    ],
-    "sure_sn": 47.3,
-    "video": "videos/2026-12-18-ekran-suresi-dikey.mp4",
-    "muzik": "Music box lullaby (csnmedia, CC0)",
-    "instagram_post": "6b2515bb88350640e978ad94",
-    "tiktok_post": "6b2515c1897aab219c53f306",
-    "dueAt": "2026-12-18T20:30:00+03:00"
-  },
-  {
-    "date": "2026-12-19",
-    "slug": "tartisma",
-    "format": "Ebeveynin kendisi",
-    "yas_grubu": "3-6 (her yaş)",
-    "konu": "Çocuğun önünde eşle tartışmak: zarar verir mi, ne yapmalı? (yapıcı çatışma ve barışmayı göstermek)",
-    "baslik": "Çocuğunun önünde eşinle tartıştın mı?",
-    "kaynaklar": [
-      "Raising Children Network: Conflict management for parents",
-      "Children's Hospital Los Angeles: Tips for arguing the right way in front of your kids",
-      "UC Berkeley Greater Good: What happens to kids when parents fight (Cummings & Davies)"
-    ],
-    "sure_sn": 54.4,
-    "instagram_post": "6b26647126775268ff4720f1",
-    "tiktok_post": "6b266471d0c4ec9f2a5613b7",
-    "video": "videos/2026-12-19-tartisma-dikey.mp4",
-    "muzik": "Per Adele (pipiniello, CC0)"
-  }
+ {
+  "date": "2026-12-08",
+  "slug": "kucak",
+  "format": "Büyüklerin dediği ve bilim",
+  "yas_grubu": "0-1",
+  "konu": "\"Kucağa alma, alışır\" doğru mu?",
+  "baslik": "\"Kucağa alma, alışır\" doğru mu?",
+  "kaynaklar": [
+   "AAP HealthyChildren.org: Responding to Your Baby's Cries",
+   "Raising Children Network: Can you spoil a baby?",
+   "Bell ve Ainsworth (1972), Child Development"
+  ],
+  "sure_sn": 34.6,
+  "video": "videos/2026-12-08-kucak-dikey.mp4",
+  "hazir": true,
+  "yayin": "2026-12-08T20:30:00+03:00",
+  "instagram_post": "6b17eed009a259e90c363340",
+  "tiktok_post": "6b17eed04c812eeceb347083"
+ },
+ {
+  "date": "2026-12-09",
+  "slug": "ciplak-ayak",
+  "format": "Büyüklerin dediği ve bilim",
+  "yas_grubu": "1-3",
+  "konu": "\"Yere basma, üşütürsün\" doğru mu?",
+  "baslik": "\"Yere basma, üşütürsün\" doğru mu?",
+  "kaynaklar": [
+   "NHS: Common cold in children",
+   "MedlinePlus: Common cold",
+   "AAP HealthyChildren.org: Shoes for Active Toddlers",
+   "Healthdirect Australia: Children's feet",
+   "Nemours KidsHealth: Baby shoes"
+  ],
+  "sure_sn": 45.7,
+  "video": "videos/2026-12-09-ciplak-ayak-dikey.mp4",
+  "muzik": "Deephouse on the gecko (Duisterwho, CC0)",
+  "yayin": "2026-12-09T20:30:00+03:00",
+  "instagram_post": "6b1934d49ed241940f4c9ef1",
+  "tiktok_post": "6b1934d88518de05f27bf21c"
+ },
+ {
+  "date": "2026-12-10",
+  "slug": "nefret",
+  "format": "Çocuğun aslında şunu demek istiyor",
+  "yas_grubu": "3-6",
+  "konu": "Çocuk \"Senden nefret ediyorum\" derse ne demek istiyor?",
+  "baslik": "\"Senden nefret ediyorum\" ne demek?",
+  "kaynaklar": [
+   "CDC: Tips for Noticing and Naming Emotions",
+   "Raising Children Network: Helping children calm down 3-8 years",
+   "Michigan State University Extension: What to do when your child says \"I hate you!\"",
+   "GreatSchools: How to react when your child says \"I hate you\"",
+   "Psychology Today: 2 things not to say when your child says \"I hate you\""
+  ],
+  "sure_sn": 46.6,
+  "video": "videos/2026-12-10-nefret-dikey.mp4",
+  "muzik": "Music Box (Swan Lake) (freesound, CC0)",
+  "yayin": "2026-12-10T20:30:00+03:00",
+  "instagram_post": "6b1a86c982ad3202d459b0ff",
+  "tiktok_post": "6b1a86c982ad3202d459b108"
+ },
+ {
+  "date": "2026-12-11",
+  "slug": "okul-nasildi",
+  "format": "Ekran, telefon, okul",
+  "yas_grubu": "6-12",
+  "konu": "\"Okul nasıldı?\" yerine ne sorulur?",
+  "baslik": "\"Okul nasıldı?\" deyince hep \"iyi\" mi diyor?",
+  "kaynaklar": [
+   "https://raisingchildren.net.au/school-age/school-learning/school-homework-tips/talking-about-school",
+   "https://www.aboutkidshealth.ca/encouraging-conversation",
+   "https://www.childrens.com/health-wellness/how-to-ask-kids-about-their-day"
+  ],
+  "sure_sn": 47.3,
+  "video": "videos/2026-12-11-okul-nasildi-dikey.mp4",
+  "muzik": "Cute Happy Background Music (Seth_Makes_Sounds, CC0)",
+  "instagram_post": "6b1bd91cbaead1aa1bfe6725",
+  "tiktok_post": "6b1bd91d7b7f7683b5f7e558",
+  "dueAt": "2026-12-11T20:30:00+03:00"
+ },
+ {
+  "date": "2026-12-12",
+  "slug": "bagirdin",
+  "format": "Ebeveynin kendisi",
+  "yas_grubu": "3-6 (her yaş)",
+  "konu": "Çocuğuna bağırdıktan sonra ne yapmalı? (kopma ve onarma)",
+  "baslik": "Bugün çocuğuna bağırdın mı?",
+  "kaynaklar": [
+   "https://parenting.mountsinai.org/tip-of-the-week/rupture-repair",
+   "https://www.health.harvard.edu/mindscape/for-parents-and-caregivers/giving-and-getting-support/giving-support/repair",
+   "https://childmind.org/article/calm-voices-calmer-kids",
+   "https://raisingchildren.net.au/for-professionals/mental-health-resources/parent-mental-health-and-wellbeing/parent-mental-health-problems/anger-management-for-parents",
+   "https://kidshealth.org/CHW/en/parents/temper.html"
+  ],
+  "sure_sn": 49.2,
+  "video": "videos/2026-12-12-bagirdin-dikey.mp4",
+  "muzik": "Verpluvia-AR15-2_54 (AngeloRizzo, freesound, CC0)",
+  "instagram_post": "6b1d2ae3bc9ba00e325fe608",
+  "tiktok_post": "6b1d2ae3669944ad5fcbfe7a",
+  "dueAt": "2026-12-12T20:30:00+03:00"
+ },
+ {
+  "date": "2026-12-14",
+  "slug": "ofke-nobeti",
+  "format": "Bunu söyleme, bunu söyle",
+  "yas_grubu": "1-3",
+  "konu": "Öfke nöbetinde ne söylenmeli, ne söylenmemeli?",
+  "baslik": "Yerde tepiniyorken bunu söyleme.",
+  "kaynaklar": [
+   "https://www.nhs.uk/baby/babys-development/behaviour/temper-tantrums/",
+   "https://www.mayoclinic.org/healthy-lifestyle/infant-and-toddler-health/in-depth/tantrum/art-20047845",
+   "https://www.zerotothree.org/resource/toddlers-and-tantrums/",
+   "https://cdc.gov/parenting-toddlers/noticing-and-naming/emotion-coaching.html",
+   "https://childmind.org/article/what-not-to-do-when-your-child-is-having-a-tantrum/"
+  ],
+  "sure_sn": 52.3,
+  "video": "videos/2026-12-14-ofke-nobeti-dikey.mp4",
+  "muzik": "Old vinyl piano song (OSFX, freesound, CC0)",
+  "instagram_post": "6b1fd03b5925c04bac8c645a",
+  "tiktok_post": "6b1fd03b0b459dc07eeb4e3b",
+  "dueAt": "2026-12-14T20:30:00+03:00"
+ },
+ {
+  "date": "2026-12-13",
+  "slug": "kitap-oku",
+  "format": "Bunu bilmiyordum",
+  "yas_grubu": "0-1",
+  "konu": "Henüz konuşmayan bebeğe kitap okumak işe yarar mı, nasıl okunur?",
+  "baslik": "Henüz konuşmuyor ama kitap oku.",
+  "kaynaklar": [
+   "https://www.healthychildren.org/English/news/Pages/beyond-literacy-shared-reading-starting-in-infancy-offers-lifelong-benefits.aspx",
+   "https://www.healthychildren.org/English/ages-stages/baby/Pages/How-to-Share-Books-with-Your-Baby.aspx",
+   "https://www2.hse.ie/babies-children/checks-milestones/communication-development/reading-with-your-baby/",
+   "https://raisingchildren.net.au/babies/play-learning/literacy-reading-stories/reading-from-birth",
+   "https://www.nhs.uk/start-for-life/baby/learning-to-talk/first-sounds-0-to-6-months/"
+  ],
+  "sure_sn": 50.9,
+  "video": "videos/2026-12-13-kitap-oku-dikey.mp4",
+  "muzik": "Not To Notice (Andrewkn, freesound, CC0)",
+  "instagram_post": "6b2054046a6778747be6ae6b",
+  "tiktok_post": "6b205425f48c02a611259de5",
+  "dueAt": "2026-12-14T23:55:00+03:00",
+  "not": "13 Aralık çalışması yarıda kaldı; Cem'in onayıyla 14 Aralık gecesi üretilip hazır olunca planlandı."
+ },
+ {
+  "date": "2026-12-15",
+  "slug": "konusma",
+  "format": "Bu normal mi?",
+  "yas_grubu": "1-3",
+  "konu": "İki yaşında az konuşan çocuk: ne normal, evde ne yapılır, ne zaman danışılır?",
+  "baslik": "İki yaşında hâlâ az mı konuşuyor?",
+  "kaynaklar": [
+   "https://www.cdc.gov/act-early/media/pdfs/CDC-LTSAE-Brochure-Eng_FNL2-2021-508.pdf",
+   "https://healthychildren.org/English/ages-stages/toddler/Pages/Language-Delay.aspx",
+   "https://www.mayoclinic.org/health/toddler-speech-development/AN01940",
+   "https://www.nhs.uk/conditions/pregnancy-and-baby/helping-your-childs-speech/",
+   "https://www.nhs.uk/start-for-life/toddler/learning-to-talk/learning-to-talk-1-to-2-years/",
+   "https://www.aap.org/en/patient-care/media-and-children/center-of-excellence-on-social-media-and-youth-mental-health/qa-portal/qa-portal-library/qa-portal-library-questions/tv-in-the-background/"
+  ],
+  "sure_sn": 46.6,
+  "video": "videos/2026-12-15-konusma-dikey.mp4",
+  "muzik": "Piano loops 024 octave long loop 120 bpm (josefpres, freesound, CC0)",
+  "instagram_post": "6b21204ce5b7d3c7aa634d8e",
+  "tiktok_post": "6b21204d314c0cecc5de9d9a",
+  "dueAt": "2026-12-15T20:30:00+03:00"
+ },
+ {
+  "date": "2026-12-16",
+  "slug": "yurutec",
+  "format": "Büyüklerin dediği ve bilim",
+  "yas_grubu": "0-1",
+  "konu": "\"Yürüteç alın, çabuk yürüsün\" doğru mu? Yürüteç yerine ne yapılmalı?",
+  "baslik": "Yürüteç yürümeyi hızlandırmıyor",
+  "kaynaklar": [
+   "AAP healthychildren.org",
+   "Harvard Health",
+   "Nationwide Children's Hospital",
+   "Pregnancy Birth Baby (Avustralya)",
+   "APCP (İngiltere)"
+  ],
+  "sure_sn": 49.2,
+  "video": "videos/2026-12-16-yurutec-dikey.mp4",
+  "muzik": "Slow Time Keys Piano Music Cinematic (szegvari, CC0)",
+  "instagram_post": "6b2270b772fba15f742e476d",
+  "tiktok_post": "6b2270b82df6227ba038a54d",
+  "planlanan": "2026-12-16T20:30:00+03:00"
+ },
+ {
+  "date": "2026-12-17",
+  "slug": "kardes",
+  "format": "Çocuğun aslında şunu demek istiyor",
+  "yas_grubu": "3-6",
+  "konu": "Yeni kardeş gelince büyük çocuğun bebekleşmesi: aslında ne demek istiyor, ne yapılır?",
+  "baslik": "Kardeş gelince büyüğü bebekleşti mi?",
+  "kaynaklar": [
+   "AAP HealthyChildren",
+   "UNICEF",
+   "ZERO TO THREE",
+   "CDC"
+  ],
+  "sure_sn": 47.8,
+  "muzik": "sad song (cheesepuff, CC0)",
+  "video": "videos/2026-12-17-kardes-dikey.mp4",
+  "instagram_post": "6b23c1ed7003560018776c2a",
+  "tiktok_post": "6b23c1ee918b6a14d14756dd",
+  "planlanan": "2026-12-17T20:30:00+03:00"
+ },
+ {
+  "date": "2026-12-18",
+  "slug": "ekran-suresi",
+  "format": "Ekran, telefon, okul",
+  "yas_grubu": "her yaş (0-12)",
+  "konu": "Kaç yaşında ne kadar ekran? Yaşa göre öneriler ve evde 3 ipucu",
+  "baslik": "Kaç yaşında ne kadar ekran?",
+  "kaynaklar": [
+   "https://www.who.int/news/item/24-04-2019-to-grow-up-healthy-children-need-to-sit-less-and-play-more",
+   "https://healthychildren.org/English/family-life/Media/Pages/Healthy-Digital-Media-Use-Habits-for-Babies-Toddlers-Preschoolers.aspx",
+   "https://www.healthychildren.org/English/family-life/Media/Pages/helping-kids-thrive-in-a-digital-world-AAP-Policy-Explained.aspx",
+   "https://edsurge.com/news/2026-02-05-new-aap-screen-time-recommendations-focus-less-on-screens-more-on-family-time"
+  ],
+  "sure_sn": 47.3,
+  "video": "videos/2026-12-18-ekran-suresi-dikey.mp4",
+  "muzik": "Music box lullaby (csnmedia, CC0)",
+  "instagram_post": "6b2515bb88350640e978ad94",
+  "tiktok_post": "6b2515c1897aab219c53f306",
+  "dueAt": "2026-12-18T20:30:00+03:00"
+ },
+ {
+  "date": "2026-12-19",
+  "slug": "tartisma",
+  "format": "Ebeveynin kendisi",
+  "yas_grubu": "3-6 (her yaş)",
+  "konu": "Çocuğun önünde eşle tartışmak: zarar verir mi, ne yapmalı? (yapıcı çatışma ve barışmayı göstermek)",
+  "baslik": "Çocuğunun önünde eşinle tartıştın mı?",
+  "kaynaklar": [
+   "Raising Children Network: Conflict management for parents",
+   "Children's Hospital Los Angeles: Tips for arguing the right way in front of your kids",
+   "UC Berkeley Greater Good: What happens to kids when parents fight (Cummings & Davies)"
+  ],
+  "sure_sn": 54.4,
+  "instagram_post": "6b26647126775268ff4720f1",
+  "tiktok_post": "6b266471d0c4ec9f2a5613b7",
+  "video": "videos/2026-12-19-tartisma-dikey.mp4",
+  "muzik": "Per Adele (pipiniello, CC0)"
+ }
 ]
