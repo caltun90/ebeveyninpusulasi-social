@@ -1,0 +1,15 @@
+WhisperX hizalama (tr, ses: voice.ogg): 114 kelime, 14/14 satır ölçüldü, tahminle ortalama fark 0.23 sn, en büyük 1.71 sn
+00 tamam  skor 0.86  ort. fark 0.06 sn  en büyük 0.11 sn | "Çok zekisin" demek ters tepebilir.
+01 tamam  skor 0.87  ort. fark 0.22 sn  en büyük 0.40 sn | Stanford'da beşinci sınıf öğrencileriyle bir deney yapıldı.
+02 tamam  skor 0.89  ort. fark 0.09 sn  en büyük 0.22 sn | Bir gruba "Çok zekisin", diğerine "Çok çalıştın" dendi.
+03 tamam  skor 0.93  ort. fark 0.06 sn  en büyük 0.10 sn | Sonra seçim sunuldu: kolay görev mi, zor görev mi?
+04 tamam  skor 0.91  ort. fark 0.14 sn  en büyük 0.31 sn | "Zekisin" denenlerin çoğu kolayı seçti, çünkü "zeki" etiketini kaybetmekten korktular.
+05 tamam  skor 0.90  ort. fark 0.19 sn  en büyük 0.26 sn | Sorular zorlaşınca keyifleri kaçtı ve başarıları düştü.
+06 tamam  skor 0.93  ort. fark 0.90 sn  en büyük 1.71 sn | Üstelik yaklaşık yüzde kırkı, puanını olduğundan yüksek söyledi.
+07 tamam  skor 0.88  ort. fark 0.09 sn  en büyük 0.28 sn | "Çalıştın" denenlerin çoğu ise zoru seçti ve vazgeçmedi.
+08 tamam  skor 0.91  ort. fark 0.08 sn  en büyük 0.22 sn | Başka bir araştırmada, küçükken çabası övülen çocuklar yıllar sonra zor işleri daha çok seçti.
+09 tamam  skor 0.85  ort. fark 0.99 sn  en büyük 1.61 sn | Bir, zekâyı değil çabayı öv: "Çok uğraştın, pes etmedin."
+10 tamam  skor 0.89  ort. fark 0.13 sn  en büyük 0.38 sn | İki, somut ol: "Hikâyeni çok açık anlatmışsın."
+11 tamam  skor 0.83  ort. fark 0.07 sn  en büyük 0.39 sn | Üç, yolunu öv: "Farklı bir yol denedin, işe yaradı."
+12 tamam  skor 0.86  ort. fark 0.12 sn  en büyük 0.28 sn | Övgü azalmasın, sadece yönü değişsin.
+13 tamam  skor 0.88  ort. fark 0.06 sn  en büyük 0.18 sn | Bunu, ilgilenecek bir tanıdığına gönder, o da öğrensin.

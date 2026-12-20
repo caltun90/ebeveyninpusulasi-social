@@ -1,0 +1,648 @@
+{
+"words": [
+{
+"word": "\"Çok",
+"start": 0.04,
+"end": 0.222
+},
+{
+"word": "zekisin\"",
+"start": 0.243,
+"end": 0.647
+},
+{
+"word": "demek",
+"start": 0.667,
+"end": 0.889
+},
+{
+"word": "ters",
+"start": 0.97,
+"end": 1.132
+},
+{
+"word": "tepebilir.",
+"start": 1.152,
+"end": 1.496
+},
+{
+"word": "Stanford'da",
+"start": 2.054,
+"end": 2.596
+},
+{
+"word": "beşinci",
+"start": 2.637,
+"end": 2.978
+},
+{
+"word": "sınıf",
+"start": 3.018,
+"end": 3.239
+},
+{
+"word": "öğrencileriyle",
+"start": 3.299,
+"end": 3.922
+},
+{
+"word": "bir",
+"start": 3.942,
+"end": 4.022
+},
+{
+"word": "deney",
+"start": 4.062,
+"end": 4.323
+},
+{
+"word": "yapıldı.",
+"start": 4.343,
+"end": 4.684
+},
+{
+"word": "Bir",
+"start": 5.202,
+"end": 5.302
+},
+{
+"word": "gruba",
+"start": 5.342,
+"end": 5.662
+},
+{
+"word": "\"Çok",
+"start": 5.682,
+"end": 6.063
+},
+{
+"word": "zekisin\",",
+"start": 6.103,
+"end": 6.644
+},
+{
+"word": "diğerine",
+"start": 6.885,
+"end": 7.306
+},
+{
+"word": "\"Çok",
+"start": 7.326,
+"end": 7.666
+},
+{
+"word": "çalıştın\"",
+"start": 7.706,
+"end": 8.127
+},
+{
+"word": "dendi.",
+"start": 8.167,
+"end": 8.428
+},
+{
+"word": "Sonra",
+"start": 8.746,
+"end": 9.048
+},
+{
+"word": "seçim",
+"start": 9.088,
+"end": 9.37
+},
+{
+"word": "sunuldu:",
+"start": 9.411,
+"end": 9.773
+},
+{
+"word": "kolay",
+"start": 10.076,
+"end": 10.358
+},
+{
+"word": "görev",
+"start": 10.398,
+"end": 10.68
+},
+{
+"word": "mi,",
+"start": 10.72,
+"end": 10.841
+},
+{
+"word": "zor",
+"start": 10.982,
+"end": 11.204
+},
+{
+"word": "görev",
+"start": 11.244,
+"end": 11.506
+},
+{
+"word": "mi?",
+"start": 11.547,
+"end": 11.607
+},
+{
+"word": "\"Zekisin\"",
+"start": 12.186,
+"end": 12.668
+},
+{
+"word": "denenlerin",
+"start": 12.688,
+"end": 13.15
+},
+{
+"word": "çoğu",
+"start": 13.19,
+"end": 13.471
+},
+{
+"word": "kolayı",
+"start": 13.531,
+"end": 13.812
+},
+{
+"word": "seçti,",
+"start": 13.852,
+"end": 14.213
+},
+{
+"word": "çünkü",
+"start": 14.374,
+"end": 14.635
+},
+{
+"word": "\"zeki\"",
+"start": 14.655,
+"end": 15.157
+},
+{
+"word": "etiketini",
+"start": 15.217,
+"end": 15.658
+},
+{
+"word": "kaybetmekten",
+"start": 15.699,
+"end": 16.341
+},
+{
+"word": "korktular.",
+"start": 16.381,
+"end": 16.822
+},
+{
+"word": "Sorular",
+"start": 17.4,
+"end": 17.8
+},
+{
+"word": "zorlaşınca",
+"start": 17.84,
+"end": 18.381
+},
+{
+"word": "keyifleri",
+"start": 18.421,
+"end": 18.902
+},
+{
+"word": "kaçtı",
+"start": 18.942,
+"end": 19.262
+},
+{
+"word": "ve",
+"start": 19.302,
+"end": 19.403
+},
+{
+"word": "başarıları",
+"start": 19.483,
+"end": 19.963
+},
+{
+"word": "düştü.",
+"start": 19.983,
+"end": 20.264
+},
+{
+"word": "Üstelik",
+"start": 20.821,
+"end": 21.161
+},
+{
+"word": "yaklaşık",
+"start": 21.201,
+"end": 21.582
+},
+{
+"word": "yüzde",
+"start": 21.642,
+"end": 21.922
+},
+{
+"word": "kırkı,",
+"start": 22.002,
+"end": 22.423
+},
+{
+"word": "puanını",
+"start": 22.523,
+"end": 22.924
+},
+{
+"word": "olduğundan",
+"start": 23.004,
+"end": 23.465
+},
+{
+"word": "yüksek",
+"start": 23.505,
+"end": 23.805
+},
+{
+"word": "söyledi.",
+"start": 23.845,
+"end": 24.186
+},
+{
+"word": "\"Çalıştın\"",
+"start": 24.583,
+"end": 25.225
+},
+{
+"word": "denenlerin",
+"start": 25.245,
+"end": 25.686
+},
+{
+"word": "çoğu",
+"start": 25.727,
+"end": 25.947
+},
+{
+"word": "ise",
+"start": 26.008,
+"end": 26.269
+},
+{
+"word": "zoru",
+"start": 26.329,
+"end": 26.55
+},
+{
+"word": "seçti",
+"start": 26.57,
+"end": 26.911
+},
+{
+"word": "ve",
+"start": 26.931,
+"end": 27.031
+},
+{
+"word": "vazgeçmedi.",
+"start": 27.111,
+"end": 27.694
+},
+{
+"word": "Başka",
+"start": 28.211,
+"end": 28.471
+},
+{
+"word": "bir",
+"start": 28.491,
+"end": 28.591
+},
+{
+"word": "araştırmada,",
+"start": 28.631,
+"end": 29.232
+},
+{
+"word": "küçükken",
+"start": 29.473,
+"end": 29.893
+},
+{
+"word": "çabası",
+"start": 29.913,
+"end": 30.254
+},
+{
+"word": "övülen",
+"start": 30.314,
+"end": 30.615
+},
+{
+"word": "çocuklar",
+"start": 30.635,
+"end": 31.075
+},
+{
+"word": "yıllar",
+"start": 31.216,
+"end": 31.536
+},
+{
+"word": "sonra",
+"start": 31.576,
+"end": 31.857
+},
+{
+"word": "zor",
+"start": 31.897,
+"end": 32.097
+},
+{
+"word": "işleri",
+"start": 32.117,
+"end": 32.418
+},
+{
+"word": "daha",
+"start": 32.458,
+"end": 32.618
+},
+{
+"word": "çok",
+"start": 32.658,
+"end": 32.818
+},
+{
+"word": "seçti.",
+"start": 32.838,
+"end": 33.159
+},
+{
+"word": "Bir,",
+"start": 33.736,
+"end": 33.937
+},
+{
+"word": "zekâyı",
+"start": 34.238,
+"end": 34.68
+},
+{
+"word": "değil",
+"start": 34.72,
+"end": 34.981
+},
+{
+"word": "çabayı",
+"start": 35.162,
+"end": 35.503
+},
+{
+"word": "öv:",
+"start": 35.524,
+"end": 35.624
+},
+{
+"word": "\"Çok",
+"start": 35.644,
+"end": 36.046
+},
+{
+"word": "uğraştın,",
+"start": 36.106,
+"end": 36.528
+},
+{
+"word": "pes",
+"start": 36.628,
+"end": 36.829
+},
+{
+"word": "etmedin.\"",
+"start": 36.849,
+"end": 37.311
+},
+{
+"word": "İki,",
+"start": 37.547,
+"end": 37.828
+},
+{
+"word": "somut",
+"start": 37.848,
+"end": 38.349
+},
+{
+"word": "ol:",
+"start": 38.389,
+"end": 38.55
+},
+{
+"word": "\"Hikâyeni",
+"start": 38.57,
+"end": 39.332
+},
+{
+"word": "çok",
+"start": 39.372,
+"end": 39.512
+},
+{
+"word": "açık",
+"start": 39.552,
+"end": 39.733
+},
+{
+"word": "anlatmışsın.\"",
+"start": 39.773,
+"end": 40.375
+},
+{
+"word": "Üç,",
+"start": 40.711,
+"end": 40.952
+},
+{
+"word": "yolunu",
+"start": 41.173,
+"end": 41.514
+},
+{
+"word": "öv:",
+"start": 41.574,
+"end": 41.735
+},
+{
+"word": "\"Farklı",
+"start": 41.755,
+"end": 42.437
+},
+{
+"word": "bir",
+"start": 42.457,
+"end": 42.557
+},
+{
+"word": "yol",
+"start": 42.578,
+"end": 42.738
+},
+{
+"word": "denedin,",
+"start": 42.778,
+"end": 43.119
+},
+{
+"word": "işe",
+"start": 43.26,
+"end": 43.46
+},
+{
+"word": "yaradı.\"",
+"start": 43.481,
+"end": 43.802
+},
+{
+"word": "Övgü",
+"start": 44.361,
+"end": 44.582
+},
+{
+"word": "azalmasın,",
+"start": 44.622,
+"end": 45.145
+},
+{
+"word": "sadece",
+"start": 45.266,
+"end": 45.648
+},
+{
+"word": "yönü",
+"start": 45.688,
+"end": 45.89
+},
+{
+"word": "değişsin.",
+"start": 45.91,
+"end": 46.332
+},
+{
+"word": "Bunu,",
+"start": 46.851,
+"end": 47.053
+},
+{
+"word": "ilgilenecek",
+"start": 47.214,
+"end": 47.737
+},
+{
+"word": "bir",
+"start": 47.757,
+"end": 47.837
+},
+{
+"word": "tanıdığına",
+"start": 47.857,
+"end": 48.3
+},
+{
+"word": "gönder,",
+"start": 48.34,
+"end": 48.702
+},
+{
+"word": "o",
+"start": 48.923,
+"end": 48.963
+},
+{
+"word": "da",
+"start": 48.984,
+"end": 49.084
+},
+{
+"word": "öğrensin.",
+"start": 49.124,
+"end": 49.587
+}
+],
+"lines": [
+{
+"text": "\"Çok zekisin\" demek ters tepebilir.",
+"start": 0.045,
+"end": 1.557
+},
+{
+"text": "Stanford'da beşinci sınıf öğrencileriyle bir deney yapıldı.",
+"start": 1.793,
+"end": 4.745
+},
+{
+"text": "Bir gruba \"Çok zekisin\", diğerine \"Çok çalıştın\" dendi.",
+"start": 4.981,
+"end": 8.488
+},
+{
+"text": "Sonra seçim sunuldu: kolay görev mi, zor görev mi?",
+"start": 8.725,
+"end": 11.648
+},
+{
+"text": "\"Zekisin\" denenlerin çoğu kolayı seçti, çünkü \"zeki\" etiketini kaybetmekten korktular.",
+"start": 11.885,
+"end": 16.903
+},
+{
+"text": "Sorular zorlaşınca keyifleri kaçtı ve başarıları düştü.",
+"start": 17.139,
+"end": 20.324
+},
+{
+"text": "Üstelik yaklaşık yüzde kırkı, puanını olduğundan yüksek söyledi.",
+"start": 20.56,
+"end": 24.246
+},
+{
+"text": "\"Çalıştın\" denenlerin çoğu ise zoru seçti ve vazgeçmedi.",
+"start": 24.482,
+"end": 27.754
+},
+{
+"text": "Başka bir araştırmada, küçükken çabası övülen çocuklar yıllar sonra zor işleri daha çok seçti.",
+"start": 27.99,
+"end": 33.219
+},
+{
+"text": "Bir, zekâyı değil çabayı öv: \"Çok uğraştın, pes etmedin.\"",
+"start": 33.455,
+"end": 37.311
+},
+{
+"text": "İki, somut ol: \"Hikâyeni çok açık anlatmışsın.\"",
+"start": 37.547,
+"end": 40.435
+},
+{
+"text": "Üç, yolunu öv: \"Farklı bir yol denedin, işe yaradı.\"",
+"start": 40.671,
+"end": 43.842
+},
+{
+"text": "Övgü azalmasın, sadece yönü değişsin.",
+"start": 44.079,
+"end": 46.433
+},
+{
+"text": "Bunu, ilgilenecek bir tanıdığına gönder, o da öğrensin.",
+"start": 46.67,
+"end": 49.507
+}
+],
+"duration": 49.743,
+"hizalama": "whisperx-tr"
+}
