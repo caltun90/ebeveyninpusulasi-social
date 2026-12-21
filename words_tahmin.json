@@ -1,0 +1,672 @@
+{
+"words": [
+{
+"word": "Tabağı",
+"start": 0.045,
+"end": 0.366
+},
+{
+"word": "itiyorsa",
+"start": 0.366,
+"end": 0.78
+},
+{
+"word": "\"bir",
+"start": 0.78,
+"end": 0.912
+},
+{
+"word": "kaşık",
+"start": 0.912,
+"end": 1.138
+},
+{
+"word": "daha\"",
+"start": 1.138,
+"end": 1.364
+},
+{
+"word": "deme.",
+"start": 1.364,
+"end": 1.59
+},
+{
+"word": "Israr",
+"start": 1.827,
+"end": 2.786
+},
+{
+"word": "etmek,",
+"start": 2.786,
+"end": 3.745
+},
+{
+"word": "o",
+"start": 3.899,
+"end": 4.0
+},
+{
+"word": "yemeği",
+"start": 4.0,
+"end": 4.243
+},
+{
+"word": "çoğu",
+"start": 4.243,
+"end": 4.415
+},
+{
+"word": "zaman",
+"start": 4.415,
+"end": 4.588
+},
+{
+"word": "daha",
+"start": 4.588,
+"end": 4.76
+},
+{
+"word": "da",
+"start": 4.76,
+"end": 4.86
+},
+{
+"word": "sevimsiz",
+"start": 4.86,
+"end": 5.104
+},
+{
+"word": "yapar.",
+"start": 5.104,
+"end": 5.276
+},
+{
+"word": "Bir",
+"start": 5.512,
+"end": 5.719
+},
+{
+"word": "araştırmada",
+"start": 5.719,
+"end": 6.515
+},
+{
+"word": "okul",
+"start": 6.515,
+"end": 6.869
+},
+{
+"word": "öncesi",
+"start": 6.869,
+"end": 7.371
+},
+{
+"word": "çocuklara",
+"start": 7.371,
+"end": 8.02
+},
+{
+"word": "yemekte",
+"start": 8.02,
+"end": 8.522
+},
+{
+"word": "\"Çorbanı",
+"start": 8.522,
+"end": 9.023
+},
+{
+"word": "bitir\"",
+"start": 9.023,
+"end": 9.377
+},
+{
+"word": "dendi.",
+"start": 9.377,
+"end": 9.731
+},
+{
+"word": "Baskı",
+"start": 9.968,
+"end": 10.312
+},
+{
+"word": "yokken",
+"start": 10.312,
+"end": 10.657
+},
+{
+"word": "çocuklar",
+"start": 10.657,
+"end": 11.145
+},
+{
+"word": "daha",
+"start": 11.145,
+"end": 11.489
+},
+{
+"word": "çok",
+"start": 11.489,
+"end": 11.69
+},
+{
+"word": "yedi.",
+"start": 11.69,
+"end": 12.035
+},
+{
+"word": "Baskı",
+"start": 12.271,
+"end": 12.663
+},
+{
+"word": "varken",
+"start": 12.663,
+"end": 13.054
+},
+{
+"word": "ise",
+"start": 13.054,
+"end": 13.446
+},
+{
+"word": "çorbaya",
+"start": 13.446,
+"end": 14.001
+},
+{
+"word": "şikâyetleri",
+"start": 14.001,
+"end": 14.882
+},
+{
+"word": "beş",
+"start": 14.882,
+"end": 15.111
+},
+{
+"word": "katına",
+"start": 15.111,
+"end": 15.666
+},
+{
+"word": "çıktı.",
+"start": 15.666,
+"end": 16.057
+},
+{
+"word": "Üstelik",
+"start": 16.294,
+"end": 16.788
+},
+{
+"word": "yeni",
+"start": 16.788,
+"end": 17.137
+},
+{
+"word": "bir",
+"start": 17.137,
+"end": 17.341
+},
+{
+"word": "tadı",
+"start": 17.341,
+"end": 17.69
+},
+{
+"word": "kabul",
+"start": 17.69,
+"end": 18.039
+},
+{
+"word": "etmek",
+"start": 18.039,
+"end": 18.388
+},
+{
+"word": "için",
+"start": 18.388,
+"end": 18.737
+},
+{
+"word": "bazen",
+"start": 18.737,
+"end": 19.086
+},
+{
+"word": "on",
+"start": 19.086,
+"end": 19.29
+},
+{
+"word": "deneme",
+"start": 19.29,
+"end": 19.784
+},
+{
+"word": "ve",
+"start": 19.784,
+"end": 19.988
+},
+{
+"word": "daha",
+"start": 19.988,
+"end": 20.337
+},
+{
+"word": "fazlası",
+"start": 20.337,
+"end": 20.831
+},
+{
+"word": "gerekir.",
+"start": 20.831,
+"end": 21.326
+},
+{
+"word": "Yani",
+"start": 21.562,
+"end": 21.702
+},
+{
+"word": "bugün",
+"start": 21.702,
+"end": 21.842
+},
+{
+"word": "yememesi,",
+"start": 21.842,
+"end": 22.098
+},
+{
+"word": "o",
+"start": 22.28,
+"end": 22.55
+},
+{
+"word": "yemeği",
+"start": 22.55,
+"end": 23.205
+},
+{
+"word": "hiç",
+"start": 23.205,
+"end": 23.475
+},
+{
+"word": "sevmeyeceği",
+"start": 23.475,
+"end": 24.515
+},
+{
+"word": "anlamına",
+"start": 24.515,
+"end": 25.363
+},
+{
+"word": "gelmez.",
+"start": 25.363,
+"end": 25.826
+},
+{
+"word": "Onun",
+"start": 26.062,
+"end": 26.377
+},
+{
+"word": "yerine",
+"start": 26.377,
+"end": 26.823
+},
+{
+"word": "şunu",
+"start": 26.823,
+"end": 27.138
+},
+{
+"word": "söyle:",
+"start": 27.138,
+"end": 27.453
+},
+{
+"word": "\"Ne",
+"start": 28.053,
+"end": 28.214
+},
+{
+"word": "kadar",
+"start": 28.214,
+"end": 28.491
+},
+{
+"word": "yiyeceğine",
+"start": 28.491,
+"end": 29.115
+},
+{
+"word": "sen",
+"start": 29.115,
+"end": 29.276
+},
+{
+"word": "karar",
+"start": 29.276,
+"end": 29.553
+},
+{
+"word": "ver.\"",
+"start": 29.553,
+"end": 29.715
+},
+{
+"word": "Bir,",
+"start": 29.951,
+"end": 30.169
+},
+{
+"word": "sevdiği",
+"start": 30.515,
+"end": 30.96
+},
+{
+"word": "bir",
+"start": 30.96,
+"end": 31.143
+},
+{
+"word": "yemeğin",
+"start": 31.143,
+"end": 31.588
+},
+{
+"word": "yanına",
+"start": 31.588,
+"end": 32.033
+},
+{
+"word": "yeni",
+"start": 32.033,
+"end": 32.347
+},
+{
+"word": "yemekten",
+"start": 32.347,
+"end": 32.793
+},
+{
+"word": "biraz",
+"start": 32.793,
+"end": 33.107
+},
+{
+"word": "koy.",
+"start": 33.107,
+"end": 33.29
+},
+{
+"word": "İki,",
+"start": 33.526,
+"end": 34.108
+},
+{
+"word": "aynı",
+"start": 34.499,
+"end": 35.036
+},
+{
+"word": "sofrada",
+"start": 35.036,
+"end": 35.798
+},
+{
+"word": "sen",
+"start": 35.798,
+"end": 36.111
+},
+{
+"word": "de",
+"start": 36.111,
+"end": 36.424
+},
+{
+"word": "keyifle",
+"start": 36.424,
+"end": 37.186
+},
+{
+"word": "ye,",
+"start": 37.186,
+"end": 37.499
+},
+{
+"word": "seni",
+"start": 37.726,
+"end": 37.765
+},
+{
+"word": "izleyerek",
+"start": 37.765,
+"end": 37.837
+},
+{
+"word": "öğrenir.",
+"start": 37.837,
+"end": 37.892
+},
+{
+"word": "Üç,",
+"start": 38.128,
+"end": 38.356
+},
+{
+"word": "yemeği",
+"start": 38.683,
+"end": 39.145
+},
+{
+"word": "ödüle",
+"start": 39.145,
+"end": 39.608
+},
+{
+"word": "ya",
+"start": 39.608,
+"end": 39.798
+},
+{
+"word": "da",
+"start": 39.798,
+"end": 39.988
+},
+{
+"word": "tatlı",
+"start": 39.988,
+"end": 40.315
+},
+{
+"word": "pazarlığına",
+"start": 40.315,
+"end": 41.049
+},
+{
+"word": "çevirme.",
+"start": 41.049,
+"end": 41.512
+},
+{
+"word": "Bu",
+"start": 41.748,
+"end": 41.968
+},
+{
+"word": "yaşta",
+"start": 41.968,
+"end": 42.344
+},
+{
+"word": "büyüme",
+"start": 42.344,
+"end": 42.878
+},
+{
+"word": "yavaşlar,",
+"start": 42.878,
+"end": 43.412
+},
+{
+"word": "iştahın",
+"start": 43.566,
+"end": 44.032
+},
+{
+"word": "azalması",
+"start": 44.032,
+"end": 44.635
+},
+{
+"word": "da",
+"start": 44.635,
+"end": 44.827
+},
+{
+"word": "sık",
+"start": 44.827,
+"end": 45.019
+},
+{
+"word": "görülür.",
+"start": 45.019,
+"end": 45.484
+},
+{
+"word": "Endişen",
+"start": 45.721,
+"end": 46.245
+},
+{
+"word": "varsa",
+"start": 46.245,
+"end": 46.615
+},
+{
+"word": "çocuk",
+"start": 46.615,
+"end": 46.986
+},
+{
+"word": "doktoruna",
+"start": 46.986,
+"end": 47.664
+},
+{
+"word": "danış.",
+"start": 47.664,
+"end": 48.034
+},
+{
+"word": "Bunu,",
+"start": 48.271,
+"end": 48.862
+},
+{
+"word": "işine",
+"start": 49.107,
+"end": 49.423
+},
+{
+"word": "yarayacak",
+"start": 49.423,
+"end": 49.831
+},
+{
+"word": "bir",
+"start": 49.831,
+"end": 49.961
+},
+{
+"word": "tanıdığına",
+"start": 49.961,
+"end": 50.462
+},
+{
+"word": "gönder.",
+"start": 50.462,
+"end": 50.684
+}
+],
+"lines": [
+{
+"text": "Tabağı itiyorsa \"bir kaşık daha\" deme.",
+"start": 0.045,
+"end": 1.59
+},
+{
+"text": "Israr etmek, o yemeği çoğu zaman daha da sevimsiz yapar.",
+"start": 1.827,
+"end": 5.276
+},
+{
+"text": "Bir araştırmada okul öncesi çocuklara yemekte \"Çorbanı bitir\" dendi.",
+"start": 5.512,
+"end": 9.731
+},
+{
+"text": "Baskı yokken çocuklar daha çok yedi.",
+"start": 9.968,
+"end": 12.035
+},
+{
+"text": "Baskı varken ise çorbaya şikâyetleri beş katına çıktı.",
+"start": 12.271,
+"end": 16.057
+},
+{
+"text": "Üstelik yeni bir tadı kabul etmek için bazen on deneme ve daha fazlası gerekir.",
+"start": 16.294,
+"end": 21.326
+},
+{
+"text": "Yani bugün yememesi, o yemeği hiç sevmeyeceği anlamına gelmez.",
+"start": 21.562,
+"end": 25.826
+},
+{
+"text": "Onun yerine şunu söyle: \"Ne kadar yiyeceğine sen karar ver.\"",
+"start": 26.062,
+"end": 29.715
+},
+{
+"text": "Bir, sevdiği bir yemeğin yanına yeni yemekten biraz koy.",
+"start": 29.951,
+"end": 33.29
+},
+{
+"text": "İki, aynı sofrada sen de keyifle ye, seni izleyerek öğrenir.",
+"start": 33.526,
+"end": 37.892
+},
+{
+"text": "Üç, yemeği ödüle ya da tatlı pazarlığına çevirme.",
+"start": 38.128,
+"end": 41.512
+},
+{
+"text": "Bu yaşta büyüme yavaşlar, iştahın azalması da sık görülür.",
+"start": 41.748,
+"end": 45.484
+},
+{
+"text": "Endişen varsa çocuk doktoruna danış.",
+"start": 45.721,
+"end": 48.034
+},
+{
+"text": "Bunu, işine yarayacak bir tanıdığına gönder.",
+"start": 48.271,
+"end": 50.684
+}
+],
+"duration": 50.921
+}
