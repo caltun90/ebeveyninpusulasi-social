@@ -1,0 +1,14 @@
+WhisperX hizalama (tr, ses: voice.ogg): 123 kelime, 13/13 satır ölçüldü, tahminle ortalama fark 0.21 sn, en büyük 1.27 sn
+00 tamam  skor 0.91  ort. fark 0.07 sn  en büyük 0.12 sn | Her akşam yatma savaşı mı?
+01 tamam  skor 0.88  ort. fark 0.04 sn  en büyük 0.07 sn | Önce su istiyor, sonra tuvaleti geliyor, sonra bir masal daha.
+02 tamam  skor 0.93  ort. fark 0.52 sn  en büyük 1.12 sn | Yalnız değilsin, bu durum en sık üç ile altı yaş arasında görülür.
+03 tamam  skor 0.93  ort. fark 0.17 sn  en büyük 0.27 sn | Çünkü bu yaşta çocuk kendini frenlemeyi henüz öğreniyor.
+04 tamam  skor 0.90  ort. fark 0.16 sn  en büyük 0.35 sn | Bir, her akşam aynı saatte aynı sırayı izle: banyo, pijama, masal.
+05 tamam  skor 0.92  ort. fark 0.33 sn  en büyük 0.56 sn | İki, yatmadan bir saat önce ekranları kapat.
+06 tamam  skor 0.91  ort. fark 0.04 sn  en büyük 0.10 sn | Üç, ona her gece için bir "yatak bileti" ver.
+07 tamam  skor 0.94  ort. fark 0.13 sn  en büyük 0.22 sn | Bu biletle odasından yalnızca bir kez çıkabilir: su, tuvalet ya da bir sarılma için.
+08 tamam  skor 0.94  ort. fark 0.12 sn  en büyük 0.28 sn | Bileti kullanınca sana verir, yine kalkarsa onu sakince yatağına götürürsün.
+09 tamam  skor 0.90  ort. fark 0.63 sn  en büyük 1.27 sn | Küçük bir araştırmada, bilet alan çocuklar odadan çok daha az çıktı.
+10 tamam  skor 0.91  ort. fark 0.09 sn  en büyük 0.20 sn | Üstelik üç ay sonra, bilet kullanmadan da bu düzen sürüyordu.
+11 tamam  skor 0.89  ort. fark 0.18 sn  en büyük 0.44 sn | Uykusuyla ilgili bir endişen varsa çocuk doktoruna danış.
+12 tamam  skor 0.91  ort. fark 0.05 sn  en büyük 0.13 sn | Bunu, ilgilenecek bir tanıdığına gönder, o da öğrensin.
