@@ -1,0 +1,687 @@
+{
+"words": [
+{
+"word": "Her",
+"start": 0.045,
+"end": 0.222
+},
+{
+"word": "akşam",
+"start": 0.222,
+"end": 0.525
+},
+{
+"word": "yatma",
+"start": 0.525,
+"end": 0.829
+},
+{
+"word": "savaşı",
+"start": 0.829,
+"end": 1.258
+},
+{
+"word": "mı?",
+"start": 1.258,
+"end": 1.435
+},
+{
+"word": "Önce",
+"start": 1.671,
+"end": 2.026
+},
+{
+"word": "su",
+"start": 2.026,
+"end": 2.232
+},
+{
+"word": "istiyor,",
+"start": 2.232,
+"end": 2.735
+},
+{
+"word": "sonra",
+"start": 2.871,
+"end": 3.168
+},
+{
+"word": "tuvaleti",
+"start": 3.168,
+"end": 3.714
+},
+{
+"word": "geliyor,",
+"start": 3.714,
+"end": 4.135
+},
+{
+"word": "sonra",
+"start": 4.289,
+"end": 4.653
+},
+{
+"word": "bir",
+"start": 4.653,
+"end": 4.865
+},
+{
+"word": "masal",
+"start": 4.865,
+"end": 5.228
+},
+{
+"word": "daha.",
+"start": 5.228,
+"end": 5.592
+},
+{
+"word": "Yalnız",
+"start": 5.828,
+"end": 6.675
+},
+{
+"word": "değilsin,",
+"start": 6.675,
+"end": 7.874
+},
+{
+"word": "bu",
+"start": 8.056,
+"end": 8.158
+},
+{
+"word": "durum",
+"start": 8.158,
+"end": 8.334
+},
+{
+"word": "en",
+"start": 8.334,
+"end": 8.437
+},
+{
+"word": "sık",
+"start": 8.437,
+"end": 8.539
+},
+{
+"word": "üç",
+"start": 8.539,
+"end": 8.642
+},
+{
+"word": "ile",
+"start": 8.642,
+"end": 8.818
+},
+{
+"word": "altı",
+"start": 8.818,
+"end": 8.993
+},
+{
+"word": "yaş",
+"start": 8.993,
+"end": 9.096
+},
+{
+"word": "arasında",
+"start": 9.096,
+"end": 9.418
+},
+{
+"word": "görülür.",
+"start": 9.418,
+"end": 9.667
+},
+{
+"word": "Çünkü",
+"start": 9.904,
+"end": 10.246
+},
+{
+"word": "bu",
+"start": 10.246,
+"end": 10.445
+},
+{
+"word": "yaşta",
+"start": 10.445,
+"end": 10.787
+},
+{
+"word": "çocuk",
+"start": 10.787,
+"end": 11.128
+},
+{
+"word": "kendini",
+"start": 11.128,
+"end": 11.613
+},
+{
+"word": "frenlemeyi",
+"start": 11.613,
+"end": 12.239
+},
+{
+"word": "henüz",
+"start": 12.239,
+"end": 12.581
+},
+{
+"word": "öğreniyor.",
+"start": 12.581,
+"end": 13.207
+},
+{
+"word": "Bir,",
+"start": 13.444,
+"end": 13.962
+},
+{
+"word": "her",
+"start": 14.126,
+"end": 14.334
+},
+{
+"word": "akşam",
+"start": 14.334,
+"end": 14.692
+},
+{
+"word": "aynı",
+"start": 14.692,
+"end": 15.05
+},
+{
+"word": "saatte",
+"start": 15.05,
+"end": 15.557
+},
+{
+"word": "aynı",
+"start": 15.557,
+"end": 15.915
+},
+{
+"word": "sırayı",
+"start": 15.915,
+"end": 16.422
+},
+{
+"word": "izle:",
+"start": 16.422,
+"end": 16.78
+},
+{
+"word": "banyo,",
+"start": 17.171,
+"end": 17.662
+},
+{
+"word": "pijama,",
+"start": 17.962,
+"end": 18.389
+},
+{
+"word": "masal.",
+"start": 18.68,
+"end": 19.056
+},
+{
+"word": "İki,",
+"start": 19.292,
+"end": 19.383
+},
+{
+"word": "yatmadan",
+"start": 19.583,
+"end": 20.175
+},
+{
+"word": "bir",
+"start": 20.175,
+"end": 20.419
+},
+{
+"word": "saat",
+"start": 20.419,
+"end": 20.837
+},
+{
+"word": "önce",
+"start": 20.837,
+"end": 21.255
+},
+{
+"word": "ekranları",
+"start": 21.255,
+"end": 22.021
+},
+{
+"word": "kapat.",
+"start": 22.021,
+"end": 22.439
+},
+{
+"word": "Üç,",
+"start": 22.675,
+"end": 22.966
+},
+{
+"word": "ona",
+"start": 23.239,
+"end": 23.56
+},
+{
+"word": "her",
+"start": 23.56,
+"end": 23.747
+},
+{
+"word": "gece",
+"start": 23.747,
+"end": 24.068
+},
+{
+"word": "için",
+"start": 24.068,
+"end": 24.389
+},
+{
+"word": "bir",
+"start": 24.389,
+"end": 24.576
+},
+{
+"word": "\"yatak",
+"start": 24.576,
+"end": 24.897
+},
+{
+"word": "bileti\"",
+"start": 24.897,
+"end": 25.351
+},
+{
+"word": "ver.",
+"start": 25.351,
+"end": 25.538
+},
+{
+"word": "Bu",
+"start": 25.775,
+"end": 25.967
+},
+{
+"word": "biletle",
+"start": 25.967,
+"end": 26.434
+},
+{
+"word": "odasından",
+"start": 26.434,
+"end": 27.038
+},
+{
+"word": "yalnızca",
+"start": 27.038,
+"end": 27.504
+},
+{
+"word": "bir",
+"start": 27.504,
+"end": 27.697
+},
+{
+"word": "kez",
+"start": 27.697,
+"end": 27.889
+},
+{
+"word": "çıkabilir:",
+"start": 27.889,
+"end": 28.493
+},
+{
+"word": "su,",
+"start": 28.838,
+"end": 29.202
+},
+{
+"word": "tuvalet",
+"start": 29.493,
+"end": 29.983
+},
+{
+"word": "ya",
+"start": 29.983,
+"end": 30.185
+},
+{
+"word": "da",
+"start": 30.185,
+"end": 30.386
+},
+{
+"word": "bir",
+"start": 30.386,
+"end": 30.588
+},
+{
+"word": "sarılma",
+"start": 30.588,
+"end": 31.078
+},
+{
+"word": "için.",
+"start": 31.078,
+"end": 31.424
+},
+{
+"word": "Bileti",
+"start": 31.661,
+"end": 32.112
+},
+{
+"word": "kullanınca",
+"start": 32.112,
+"end": 32.696
+},
+{
+"word": "sana",
+"start": 32.696,
+"end": 33.015
+},
+{
+"word": "verir,",
+"start": 33.015,
+"end": 33.333
+},
+{
+"word": "yine",
+"start": 33.597,
+"end": 33.92
+},
+{
+"word": "kalkarsa",
+"start": 33.92,
+"end": 34.377
+},
+{
+"word": "onu",
+"start": 34.377,
+"end": 34.699
+},
+{
+"word": "sakince",
+"start": 34.699,
+"end": 35.157
+},
+{
+"word": "yatağına",
+"start": 35.157,
+"end": 35.748
+},
+{
+"word": "götürürsün.",
+"start": 35.748,
+"end": 36.34
+},
+{
+"word": "Küçük",
+"start": 36.576,
+"end": 36.612
+},
+{
+"word": "bir",
+"start": 36.612,
+"end": 36.632
+},
+{
+"word": "araştırmada,",
+"start": 36.632,
+"end": 36.712
+},
+{
+"word": "bilet",
+"start": 36.931,
+"end": 37.408
+},
+{
+"word": "alan",
+"start": 37.408,
+"end": 37.885
+},
+{
+"word": "çocuklar",
+"start": 37.885,
+"end": 38.562
+},
+{
+"word": "odadan",
+"start": 38.562,
+"end": 39.238
+},
+{
+"word": "çok",
+"start": 39.238,
+"end": 39.517
+},
+{
+"word": "daha",
+"start": 39.517,
+"end": 39.994
+},
+{
+"word": "az",
+"start": 39.994,
+"end": 40.272
+},
+{
+"word": "çıktı.",
+"start": 40.272,
+"end": 40.75
+},
+{
+"word": "Üstelik",
+"start": 40.986,
+"end": 41.536
+},
+{
+"word": "üç",
+"start": 41.536,
+"end": 41.762
+},
+{
+"word": "ay",
+"start": 41.762,
+"end": 41.989
+},
+{
+"word": "sonra,",
+"start": 41.989,
+"end": 42.377
+},
+{
+"word": "bilet",
+"start": 42.495,
+"end": 42.789
+},
+{
+"word": "kullanmadan",
+"start": 42.789,
+"end": 43.327
+},
+{
+"word": "da",
+"start": 43.327,
+"end": 43.498
+},
+{
+"word": "bu",
+"start": 43.498,
+"end": 43.669
+},
+{
+"word": "düzen",
+"start": 43.669,
+"end": 43.963
+},
+{
+"word": "sürüyordu.",
+"start": 43.963,
+"end": 44.501
+},
+{
+"word": "Uykusuyla",
+"start": 44.737,
+"end": 45.346
+},
+{
+"word": "ilgili",
+"start": 45.346,
+"end": 45.816
+},
+{
+"word": "bir",
+"start": 45.816,
+"end": 46.009
+},
+{
+"word": "endişen",
+"start": 46.009,
+"end": 46.479
+},
+{
+"word": "varsa",
+"start": 46.479,
+"end": 46.811
+},
+{
+"word": "çocuk",
+"start": 46.811,
+"end": 47.143
+},
+{
+"word": "doktoruna",
+"start": 47.143,
+"end": 47.751
+},
+{
+"word": "danış.",
+"start": 47.751,
+"end": 48.083
+},
+{
+"word": "Bunu,",
+"start": 48.32,
+"end": 48.61
+},
+{
+"word": "ilgilenecek",
+"start": 48.72,
+"end": 49.321
+},
+{
+"word": "bir",
+"start": 49.321,
+"end": 49.477
+},
+{
+"word": "tanıdığına",
+"start": 49.477,
+"end": 50.079
+},
+{
+"word": "gönder,",
+"start": 50.079,
+"end": 50.347
+},
+{
+"word": "o",
+"start": 50.592,
+"end": 50.733
+},
+{
+"word": "da",
+"start": 50.733,
+"end": 50.874
+},
+{
+"word": "öğrensin.",
+"start": 50.874,
+"end": 51.217
+}
+],
+"lines": [
+{
+"text": "Her akşam yatma savaşı mı?",
+"start": 0.045,
+"end": 1.435
+},
+{
+"text": "Önce su istiyor, sonra tuvaleti geliyor, sonra bir masal daha.",
+"start": 1.671,
+"end": 5.592
+},
+{
+"text": "Yalnız değilsin, bu durum en sık üç ile altı yaş arasında görülür.",
+"start": 5.828,
+"end": 9.667
+},
+{
+"text": "Çünkü bu yaşta çocuk kendini frenlemeyi henüz öğreniyor.",
+"start": 9.904,
+"end": 13.207
+},
+{
+"text": "Bir, her akşam aynı saatte aynı sırayı izle: banyo, pijama, masal.",
+"start": 13.444,
+"end": 19.056
+},
+{
+"text": "İki, yatmadan bir saat önce ekranları kapat.",
+"start": 19.292,
+"end": 22.439
+},
+{
+"text": "Üç, ona her gece için bir \"yatak bileti\" ver.",
+"start": 22.675,
+"end": 25.538
+},
+{
+"text": "Bu biletle odasından yalnızca bir kez çıkabilir: su, tuvalet ya da bir sarılma için.",
+"start": 25.775,
+"end": 31.424
+},
+{
+"text": "Bileti kullanınca sana verir, yine kalkarsa onu sakince yatağına götürürsün.",
+"start": 31.661,
+"end": 36.34
+},
+{
+"text": "Küçük bir araştırmada, bilet alan çocuklar odadan çok daha az çıktı.",
+"start": 36.576,
+"end": 40.75
+},
+{
+"text": "Üstelik üç ay sonra, bilet kullanmadan da bu düzen sürüyordu.",
+"start": 40.986,
+"end": 44.501
+},
+{
+"text": "Uykusuyla ilgili bir endişen varsa çocuk doktoruna danış.",
+"start": 44.737,
+"end": 48.083
+},
+{
+"text": "Bunu, ilgilenecek bir tanıdığına gönder, o da öğrensin.",
+"start": 48.32,
+"end": 51.217
+}
+],
+"duration": 51.453
+}
