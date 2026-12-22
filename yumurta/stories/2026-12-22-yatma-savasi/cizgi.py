@@ -115,13 +115,13 @@ def kur(s):
     P.append(Plan(s2, c[2], GECE, [(s2, CX - 260, 1205, 1.38), (c[2], CX - 280, 1205, 1.45)],
                   karakterler=[k('okuloncesi', 'uzgun', CX - 270)]))
     # 2) Yalnız değilsin: anne düşünceli, kız yanında.
-    P.append(Plan(c[2], c[3], SALON, [(c[2], CX, 1000, 1.06), (c[3], CX, 1000, 1.1)],
+    P.append(Plan(c[2], c[3], SALON, [(c[2], CX, 910, 1.06), (c[3], CX, 910, 1.1)],
                   karakterler=[k('anne', 'dusunceli', CX - 200), k('okuloncesi', 'dur', CX + 200)]))
     # 3) Neden: kendini frenlemeyi öğreniyor.
     P.append(Plan(c[3], c[4], COCUK, [(c[3], CX, 1205, 1.38), (c[4], CX, 1205, 1.46)],
                   karakterler=[k('okuloncesi', 'dur', CX)]))
     # 4) İpucu 1: aynı saat, aynı sıra. Banyoda baba ve kız.
-    P.append(Plan(c[4], c[5], BANYO, [(c[4], 1600, 1000, 1.06), (c[5], 1600, 1000, 1.1)],
+    P.append(Plan(c[4], c[5], BANYO, [(c[4], 1600, 910, 1.06), (c[5], 1600, 910, 1.1)],
                   karakterler=[k('baba', 'dur', 1390), k('okuloncesi', 'dur', 1810)]))
     # 5) İpucu 2: ekranlar kapanır.
     P.append(Plan(c[5], c[6], SALON, [(c[5], CX, 1205, 1.3), (c[6], CX, 1205, 1.36)],
@@ -144,10 +144,10 @@ def kur(s):
                   karakterler=[k('okuloncesi', 'dur', CX - 100)],
                   efektler=[bilet(c[9], c[10], (CX + 220, 1400), w=210)]))
     # 10) Üç ay sonra.
-    P.append(Plan(c[10], c[11], GECE, [(c[10], CX, 1000, 1.06), (c[11], CX, 1000, 1.1)],
+    P.append(Plan(c[10], c[11], GECE, [(c[10], CX, 910, 1.06), (c[11], CX, 910, 1.1)],
                   karakterler=[k('anne', 'dur', CX - 200), k('okuloncesi', 'dur', CX + 200)]))
     # 11) Doktor.
-    P.append(Plan(c[11], c[12], SALON, [(c[11], CX, 1000, 1.06), (c[12], CX, 1000, 1.1)],
+    P.append(Plan(c[11], c[12], SALON, [(c[11], CX, 910, 1.06), (c[12], CX, 910, 1.1)],
                   karakterler=[k('anne', 'konus', CX - 200), k('okuloncesi', 'dur', CX + 200)]))
     # 12) Gönder: kancadaki kadraja dön, kız artık sakin, bileti yanında.
     P.append(Plan(c[12], c[13], GECE, [(c[12], CX, 1215, 1.5), (c[13], CX, 1205, 1.38)],
