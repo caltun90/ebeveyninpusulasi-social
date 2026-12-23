@@ -508,42 +508,42 @@
 {
 "word": "Bunu,",
 "start": 42.525,
-"end": 42.746
+"end": 43.054
 },
 {
 "word": "ilgilenecek",
-"start": 42.919,
-"end": 43.517
+"start": 43.198,
+"end": 43.411
 },
 {
 "word": "bir",
-"start": 43.517,
-"end": 43.672
+"start": 43.411,
+"end": 43.467
 },
 {
 "word": "tanıdığına",
-"start": 43.672,
-"end": 44.269
+"start": 43.467,
+"end": 43.68
 },
 {
 "word": "gönder,",
-"start": 44.269,
-"end": 44.535
+"start": 43.68,
+"end": 43.775
 },
 {
 "word": "o",
-"start": 44.785,
-"end": 44.936
+"start": 43.881,
+"end": 44.364
 },
 {
 "word": "da",
-"start": 44.936,
-"end": 45.088
+"start": 44.364,
+"end": 44.847
 },
 {
 "word": "öğrensin.",
-"start": 45.088,
-"end": 45.456
+"start": 44.847,
+"end": 46.02
 }
 ],
 "lines": [
@@ -605,8 +605,8 @@
 {
 "text": "Bunu, ilgilenecek bir tanıdığına gönder, o da öğrensin.",
 "start": 42.525,
-"end": 45.456
+"end": 46.02
 }
 ],
-"duration": 45.706
+"duration": 46.27
 }
