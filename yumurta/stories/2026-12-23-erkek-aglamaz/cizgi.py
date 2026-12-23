@@ -104,7 +104,7 @@ def kur(s):
                     (W('yirmi') - .1, W('kızlarla') - .1, '166 çalışma', '21 binden fazla katılımcı', .2),
                     (W('kızlarla') - .05, c[4] - .05, 'Kız erkek farkı', 'çok küçük', .2),
                     (c[4] + .05, c[5] - .05, 'Ağlamak doğal', 'erkek çocuk için de', .2),
-                    (W('küçümsenen') - .1, W('kaçmaya') - .1, 'Küçümsenen üzüntü', 'duygudan kaçırabiliyor', .2),
+                    (W('küçümsenen') - .1, W('kaçmaya') - .1, 'Üzüntüsü küçümsenen', 'duygusundan kaçabiliyor', .2),
                     (W('kaçmaya') - .05, c[6] - .05, 'Kaynak', 'Psychol. Bulletin, CDC, Gottman', .2),
                     (c[7] + .05, c[8] - .05, '1. Adını koy', '"Üzüldün, görüyorum."', .2),
                     (c[8] + .05, c[9] - .05, '2. Önce dinle', 'çözüm sonra gelir', .2),
