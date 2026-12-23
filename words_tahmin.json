@@ -1,0 +1,612 @@
+{
+"words": [
+{
+"word": "\"Erkek",
+"start": 0.048,
+"end": 0.298
+},
+{
+"word": "adam",
+"start": 0.298,
+"end": 0.549
+},
+{
+"word": "ağlamaz\"",
+"start": 0.549,
+"end": 0.903
+},
+{
+"word": "doğru",
+"start": 0.903,
+"end": 1.154
+},
+{
+"word": "mu?",
+"start": 1.154,
+"end": 1.3
+},
+{
+"word": "Büyüklerimiz",
+"start": 1.55,
+"end": 2.038
+},
+{
+"word": "bunu",
+"start": 2.038,
+"end": 2.256
+},
+{
+"word": "iyi",
+"start": 2.256,
+"end": 2.473
+},
+{
+"word": "niyetle,",
+"start": 2.473,
+"end": 2.781
+},
+{
+"word": "çocuk",
+"start": 2.915,
+"end": 3.293
+},
+{
+"word": "güçlü",
+"start": 3.293,
+"end": 3.671
+},
+{
+"word": "olsun",
+"start": 3.671,
+"end": 4.048
+},
+{
+"word": "diye",
+"start": 4.048,
+"end": 4.426
+},
+{
+"word": "söyler.",
+"start": 4.426,
+"end": 4.804
+},
+{
+"word": "Araştırmalarda",
+"start": 5.054,
+"end": 5.891
+},
+{
+"word": "da",
+"start": 5.891,
+"end": 6.074
+},
+{
+"word": "anne",
+"start": 6.074,
+"end": 6.388
+},
+{
+"word": "babalar,",
+"start": 6.388,
+"end": 6.833
+},
+{
+"word": "ağlamasını",
+"start": 6.977,
+"end": 7.644
+},
+{
+"word": "tutması",
+"start": 7.644,
+"end": 8.064
+},
+{
+"word": "için",
+"start": 8.064,
+"end": 8.361
+},
+{
+"word": "erkek",
+"start": 8.361,
+"end": 8.657
+},
+{
+"word": "çocuğa",
+"start": 8.657,
+"end": 9.078
+},
+{
+"word": "daha",
+"start": 9.078,
+"end": 9.374
+},
+{
+"word": "çok",
+"start": 9.374,
+"end": 9.547
+},
+{
+"word": "baskı",
+"start": 9.547,
+"end": 9.844
+},
+{
+"word": "yapıyor.",
+"start": 9.844,
+"end": 10.264
+},
+{
+"word": "Oysa",
+"start": 10.514,
+"end": 10.795
+},
+{
+"word": "yirmi",
+"start": 10.795,
+"end": 11.076
+},
+{
+"word": "bin",
+"start": 11.076,
+"end": 11.24
+},
+{
+"word": "çocuğu",
+"start": 11.24,
+"end": 11.638
+},
+{
+"word": "aşan",
+"start": 11.638,
+"end": 11.919
+},
+{
+"word": "bir",
+"start": 11.919,
+"end": 12.083
+},
+{
+"word": "incelemede,",
+"start": 12.083,
+"end": 12.716
+},
+{
+"word": "kızlarla",
+"start": 13.091,
+"end": 13.526
+},
+{
+"word": "erkeklerin",
+"start": 13.526,
+"end": 14.089
+},
+{
+"word": "duygularını",
+"start": 14.089,
+"end": 14.779
+},
+{
+"word": "gösterme",
+"start": 14.779,
+"end": 15.214
+},
+{
+"word": "farkı",
+"start": 15.214,
+"end": 15.521
+},
+{
+"word": "çok",
+"start": 15.521,
+"end": 15.7
+},
+{
+"word": "küçük",
+"start": 15.7,
+"end": 16.007
+},
+{
+"word": "çıktı.",
+"start": 16.007,
+"end": 16.314
+},
+{
+"word": "Yani",
+"start": 16.564,
+"end": 16.942
+},
+{
+"word": "ağlamak,",
+"start": 16.942,
+"end": 17.478
+},
+{
+"word": "erkek",
+"start": 17.67,
+"end": 17.959
+},
+{
+"word": "çocuk",
+"start": 17.959,
+"end": 18.248
+},
+{
+"word": "için",
+"start": 18.248,
+"end": 18.537
+},
+{
+"word": "de",
+"start": 18.537,
+"end": 18.705
+},
+{
+"word": "çok",
+"start": 18.705,
+"end": 18.874
+},
+{
+"word": "doğal.",
+"start": 18.874,
+"end": 19.163
+},
+{
+"word": "Üzüntüsü",
+"start": 19.413,
+"end": 19.984
+},
+{
+"word": "küçümsenen",
+"start": 19.984,
+"end": 20.555
+},
+{
+"word": "çocuklar",
+"start": 20.555,
+"end": 20.996
+},
+{
+"word": "ise,",
+"start": 20.996,
+"end": 21.307
+},
+{
+"word": "duygusuyla",
+"start": 21.499,
+"end": 22.046
+},
+{
+"word": "baş",
+"start": 22.046,
+"end": 22.22
+},
+{
+"word": "etmek",
+"start": 22.22,
+"end": 22.518
+},
+{
+"word": "yerine",
+"start": 22.518,
+"end": 22.94
+},
+{
+"word": "ondan",
+"start": 22.94,
+"end": 23.238
+},
+{
+"word": "kaçmaya",
+"start": 23.238,
+"end": 23.66
+},
+{
+"word": "daha",
+"start": 23.66,
+"end": 23.958
+},
+{
+"word": "yatkın",
+"start": 23.958,
+"end": 24.257
+},
+{
+"word": "olabiliyor.",
+"start": 24.257,
+"end": 24.927
+},
+{
+"word": "Ağladığında",
+"start": 25.177,
+"end": 25.79
+},
+{
+"word": "şu",
+"start": 25.79,
+"end": 25.948
+},
+{
+"word": "üçünü",
+"start": 25.948,
+"end": 26.334
+},
+{
+"word": "dene.",
+"start": 26.334,
+"end": 26.606
+},
+{
+"word": "Bir,",
+"start": 26.856,
+"end": 27.096
+},
+{
+"word": "duygusunun",
+"start": 27.279,
+"end": 27.762
+},
+{
+"word": "adını",
+"start": 27.762,
+"end": 28.135
+},
+{
+"word": "koy:",
+"start": 28.135,
+"end": 28.289
+},
+{
+"word": "\"Üzüldün,",
+"start": 28.568,
+"end": 29.01
+},
+{
+"word": "görüyorum.\"",
+"start": 29.26,
+"end": 29.777
+},
+{
+"word": "İki,",
+"start": 30.027,
+"end": 30.296
+},
+{
+"word": "hemen",
+"start": 30.585,
+"end": 30.893
+},
+{
+"word": "çözmeye",
+"start": 30.893,
+"end": 31.33
+},
+{
+"word": "çalışma,",
+"start": 31.33,
+"end": 31.767
+},
+{
+"word": "önce",
+"start": 32.133,
+"end": 32.432
+},
+{
+"word": "yanında",
+"start": 32.432,
+"end": 32.855
+},
+{
+"word": "kal",
+"start": 32.855,
+"end": 33.03
+},
+{
+"word": "ve",
+"start": 33.03,
+"end": 33.204
+},
+{
+"word": "onu",
+"start": 33.204,
+"end": 33.503
+},
+{
+"word": "dinle.",
+"start": 33.503,
+"end": 33.802
+},
+{
+"word": "Üç,",
+"start": 34.052,
+"end": 34.331
+},
+{
+"word": "kendi",
+"start": 34.562,
+"end": 34.846
+},
+{
+"word": "duygunu",
+"start": 34.846,
+"end": 35.248
+},
+{
+"word": "da",
+"start": 35.248,
+"end": 35.413
+},
+{
+"word": "anlat:",
+"start": 35.413,
+"end": 35.697
+},
+{
+"word": "\"Bugün",
+"start": 36.302,
+"end": 36.597
+},
+{
+"word": "ben",
+"start": 36.597,
+"end": 36.768
+},
+{
+"word": "de",
+"start": 36.768,
+"end": 36.94
+},
+{
+"word": "biraz",
+"start": 36.94,
+"end": 37.234
+},
+{
+"word": "üzüldüm.\"",
+"start": 37.234,
+"end": 37.651
+},
+{
+"word": "Böylece",
+"start": 37.901,
+"end": 38.295
+},
+{
+"word": "senden",
+"start": 38.295,
+"end": 38.574
+},
+{
+"word": "şunu",
+"start": 38.574,
+"end": 38.853
+},
+{
+"word": "öğrenir:",
+"start": 38.853,
+"end": 39.247
+},
+{
+"word": "üzülmek",
+"start": 39.834,
+"end": 40.286
+},
+{
+"word": "zayıflık",
+"start": 40.286,
+"end": 40.737
+},
+{
+"word": "değildir,",
+"start": 40.737,
+"end": 41.189
+},
+{
+"word": "konuşulabilir.",
+"start": 41.526,
+"end": 42.275
+},
+{
+"word": "Bunu,",
+"start": 42.525,
+"end": 43.054
+},
+{
+"word": "ilgilenecek",
+"start": 43.198,
+"end": 43.411
+},
+{
+"word": "bir",
+"start": 43.411,
+"end": 43.467
+},
+{
+"word": "tanıdığına",
+"start": 43.467,
+"end": 43.68
+},
+{
+"word": "gönder,",
+"start": 43.68,
+"end": 43.775
+},
+{
+"word": "o",
+"start": 43.881,
+"end": 44.364
+},
+{
+"word": "da",
+"start": 44.364,
+"end": 44.847
+},
+{
+"word": "öğrensin.",
+"start": 44.847,
+"end": 46.02
+}
+],
+"lines": [
+{
+"text": "\"Erkek adam ağlamaz\" doğru mu?",
+"start": 0.048,
+"end": 1.3
+},
+{
+"text": "Büyüklerimiz bunu iyi niyetle, çocuk güçlü olsun diye söyler.",
+"start": 1.55,
+"end": 4.804
+},
+{
+"text": "Araştırmalarda da anne babalar, ağlamasını tutması için erkek çocuğa daha çok baskı yapıyor.",
+"start": 5.054,
+"end": 10.264
+},
+{
+"text": "Oysa yirmi bin çocuğu aşan bir incelemede, kızlarla erkeklerin duygularını gösterme farkı çok küçük çıktı.",
+"start": 10.514,
+"end": 16.314
+},
+{
+"text": "Yani ağlamak, erkek çocuk için de çok doğal.",
+"start": 16.564,
+"end": 19.163
+},
+{
+"text": "Üzüntüsü küçümsenen çocuklar ise, duygusuyla baş etmek yerine ondan kaçmaya daha yatkın olabiliyor.",
+"start": 19.413,
+"end": 24.927
+},
+{
+"text": "Ağladığında şu üçünü dene.",
+"start": 25.177,
+"end": 26.606
+},
+{
+"text": "Bir, duygusunun adını koy: \"Üzüldün, görüyorum.\"",
+"start": 26.856,
+"end": 29.777
+},
+{
+"text": "İki, hemen çözmeye çalışma, önce yanında kal ve onu dinle.",
+"start": 30.027,
+"end": 33.802
+},
+{
+"text": "Üç, kendi duygunu da anlat: \"Bugün ben de biraz üzüldüm.\"",
+"start": 34.052,
+"end": 37.651
+},
+{
+"text": "Böylece senden şunu öğrenir: üzülmek zayıflık değildir, konuşulabilir.",
+"start": 37.901,
+"end": 42.275
+},
+{
+"text": "Bunu, ilgilenecek bir tanıdığına gönder, o da öğrensin.",
+"start": 42.525,
+"end": 46.02
+}
+],
+"duration": 46.27
+}
