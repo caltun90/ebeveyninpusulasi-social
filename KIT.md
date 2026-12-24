@@ -103,6 +103,10 @@ Cem'e yazılan her şey Türkçe, kısa ve sade; uzun tire (em dash) asla kullan
 - Güneş arkadan (duvarın arkasından) gelirse arka duvar kararır, zemin turuncu olur: güneş yönü kameranın tarafında olsun (`sunDir` z negatif), renk `#fff0d6`, güç 2.4 civarı.
 - Anne için `smile` (yarı kapalı göz) kendini beğenmiş gibi duruyor. Konuşurken `grin`, dinlerken `laugh` kullan.
 - `W('kelime', n)`: aynı kelime metinde birden çok geçiyorsa doğru sırayı ver (ör. ipucu 1 için `bir` 4. geçiş).
+- GÜVENLİ ALAN (Cem, 24 Aralık: "Instagram ekrana sığmıyor"): uzun telefonlarda Instagram 9:16 videoyu büyütüp her yandan 97 piksele
+  kadar kırpar. Okunması gereken hiçbir yazı x 130-950 dışına çıkmaz. Kart, kapak ve altyazıyı `motor.py` (KENAR, ALTYAZI_W) kendisi
+  sığdırır, bu değerleri küçültme. Hikâyeye özel `ef_` yazılarını (balon, etiket, bilet) sen bu aralıkta tut; kare kontrolünde her
+  kareye bir de iki yanından 97 piksel kırpılmış haliyle bak. Kart alt yazısını yine kısa yaz: iki satıra bölünürse kart uzar, yüze binebilir.
 - Kart alt yazıları kart genişliğini aşmasın: uzun kurum adlarında font `h*.1`.
 - İlk still render'ı yavaş olabilir: `timeout 500` kullan.
 - mix.wav .gitignore'da: render için `git add -f audio/mix.wav` gerekir.
@@ -112,7 +116,7 @@ Cem'e yazılan her şey Türkçe, kısa ve sade; uzun tire (em dash) asla kullan
 - Üç ayakta karakter dar kadraja sığmaz (9:16'da zoom 1.05 yaklaşık 1030 px genişlik): en fazla iki karakter; anne dur yaklaşık 690 px geniş. Kart başa denk gelirse o kartı y .2'ye al.
 - Müzik araması (muzik.yml) sorguya uymayan parça getirebilir ("gentle warm piano" ile rap akapella, "calm tender piano" ile cyberpunk geldi): muzik.json başlığına bak, uymuyorsa başka sorgu dene. "lullaby music box" sakin konularda iyi sonuç verdi.
 - ses.py tts tek istekte satırları sessizliklerden böler; "Bir, ... İki, ..." gibi kısa sayı satırlarında bölme kayabilir (check SORUNLU der). Yeniden TTS harcamadan, kayan iki satırın wav'larını birleştirip aradaki sessizlikten elle yeniden bölmek işe yarar (11 Aralık). check'in "2." gibi rakam yazımı da kısa satırda skoru düşürür; metin doğruysa sorun değil.
-- Kapak yazısı ayakta duran annenin yüzüne biner (anne başı karede yüzde 25-40): kancada tek küçük çocuk (okuloncesi, zoom 1.4, cy 1250) ve kapak y .2 temiz çıktı. Kart başlığı yaklaşık 22 karakteri geçerse taşar (12 Aralık).
+- Kapak yazısı ayakta duran annenin yüzüne biner (anne başı karede yüzde 25-40): kancada tek küçük çocuk (okuloncesi, zoom 1.4, cy 1250) ve kapak y .2 temiz çıktı. Uzun kart yazısını motor artık küçültür ve satıra böler (24 Aralık).
 - Ayakta anne + kart y .2 planında kart annenin saçına biner: kamera cy yaklaşık 1000 (zoom 1.08-1.1) temiz çıktı. Müzikte "soft playful piano" EDM, "lullaby music box" korku müziği getirdi; "ukulele" ile sakin piyano geldi (14 Aralık).
 - Buffer'da video `assets[{video:{url}}]` alanı artık "deprecated" ama çalışıyor; uploads.buffer.com bu bulutta proxy 403. TikTok bazen ilk denemede "Video could not be read from its URL" der, aynı istekle bir kez daha denemek yetti (14 Aralık). Bu dosyada kod çizimiyle basit nesne (kitap) `ef_` efekti olarak eklenebilir: örnek `yumurta/stories/2026-12-13-kitap-oku/cizgi.py` `ef_kitap`.
 - Müzik (15 Aralık): "gentle acoustic guitar", "ukulele", "happy piano melody", "calm piano children" uygunsuz ses/efekt getirdi; "piano loop" sakin piyano döngüsü verdi. Ayakta anne + küçük çocuk planında altyazı çocuğun yüzüne biner: kamera cy 1150, zoom 1.06-1.1, anne CX-200, çocuk CX+200, kartlar y .42 temiz çıktı.

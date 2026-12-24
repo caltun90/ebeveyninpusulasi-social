@@ -20,6 +20,11 @@ FONT_KAPAK = os.path.join(FONTS, 'Poppins-Bold.ttf')
 FONT_ALTYAZI = os.path.join(FONTS, 'Montserrat-Black.ttf')
 RHUBARB = os.environ.get('RHUBARB', '/home/claude/araclar/Rhubarb-Lip-Sync-1.14.0-Linux/rhubarb')
 OUTLINE = (40, 24, 16)
+# Guvenli alan: uzun telefonlarda Instagram 9:16 videoyu buyutup yanlardan kirpar (tam ekranda her yandan ~97 px).
+# Kart ve kapak KENAR'in icinde kalir; altyazi, sagdaki begen/yorum dugmelerine de degmesin diye daha dardir.
+KENAR = 130
+GUVENLI_W = W - 2 * KENAR
+ALTYAZI_W = 780
 
 
 def ease(u):
@@ -476,8 +481,13 @@ class Yazi:
         k = ('alt', text, size)
         if k in self.cache: return self.cache[k]
         f = self.font(FONT_ALTYAZI, size, 900)
-        lines = _sar(f, text, W * .86)
         st = int(size * .14)
+        maxw = ALTYAZI_W - 2 * st
+        lines = _sar(f, text, maxw)
+        en = max(f.getlength(l) for l in lines)
+        if en > maxw:  # tek basina sigmayan uzun kelime: yaziyi kucult
+            size = int(size * maxw / en); f = self.font(FONT_ALTYAZI, size, 900)
+            lines = _sar(f, text, maxw); st = int(size * .14)
         lh = int(size * 1.12)
         im = Image.new('RGBA', (W, lh * len(lines) + st * 4), (0, 0, 0, 0))
         d = ImageDraw.Draw(im)
@@ -491,7 +501,7 @@ class Yazi:
         k = ('kapak', ust, dev, alt)
         if k in self.cache: return self.cache[k]
         ust, dev, alt = tr_lower(ust), tr_lower(dev), tr_lower(alt)
-        x0, maxw = W * .075, W * .8
+        x0, maxw = KENAR + 10, GUVENLI_W - 20  # 10 px kontur payi
         ds = 215
         f = self.font(FONT_KAPAK, ds)
         dw = f.getlength(dev)
@@ -519,18 +529,34 @@ class Yazi:
         arr = np.array(sh); self.cache[k] = arr
         return arr
 
+    def _sigdir(self, path, size, text, maxw):
+        """Yaziyi maxw'ye sigdirir: once en cok yuzde 15 kucultur, yetmezse satira boler."""
+        f = self.font(path, size)
+        en = f.getlength(text)
+        if en > maxw:
+            f = self.font(path, max(int(size * .85), int(size * maxw / en)))
+        lines = _sar(f, text, maxw) or ['']
+        en = max(f.getlength(l) for l in lines)
+        if en > maxw:  # bolunemeyen tek uzun kelime
+            f = self.font(path, int(f.size * maxw / en)); lines = _sar(f, text, maxw)
+        return f, lines
+
     def kart(self, baslik, alt, size=80):
         k = ('kart', baslik, alt)
         if k in self.cache: return self.cache[k]
-        fb, fa = self.font(FONT_KAPAK, size), self.font(os.path.join(FONTS, 'Poppins-Medium.ttf'), int(size * .72))
-        tw = max(fb.getlength(baslik), fa.getlength(alt)) + 70
-        hh = int(size * 2.6)
+        maxw = GUVENLI_W - 70
+        fb, bas = self._sigdir(FONT_KAPAK, size, baslik, maxw)
+        fa, alts = self._sigdir(os.path.join(FONTS, 'Poppins-Medium.ttf'), int(size * .72), alt, maxw)
+        tw = max([fb.getlength(l) for l in bas] + [fa.getlength(l) for l in alts]) + 70
+        lb, la = int(fb.size * 1.2), int(fa.size * 1.25)
+        hh = 26 + lb * len(bas) + la * len(alts) + 30
         im = Image.new('RGBA', (int(tw) + 20, hh + 20), (0, 0, 0, 0))
         d = ImageDraw.Draw(im)
         d.rounded_rectangle([8, 12, tw + 8, hh + 12], 26, fill=(0, 0, 0, 90))
         d.rounded_rectangle([4, 4, tw, hh], 26, fill=(255, 250, 238, 255), outline=OUTLINE + (255,), width=6)
-        d.text((35, size * .55), baslik, font=fb, fill=OUTLINE + (255,))
-        d.text((35, size * 1.55), alt, font=fa, fill=(110, 80, 60, 255))
+        y = 26
+        for l in bas: d.text((35, y + lb / 2), l, font=fb, fill=OUTLINE + (255,), anchor='lm'); y += lb
+        for l in alts: d.text((35, y + la / 2), l, font=fa, fill=(110, 80, 60, 255), anchor='lm'); y += la
         arr = np.array(im); self.cache[k] = arr
         return arr
 
@@ -687,7 +713,7 @@ class Video:
             if t0 <= t <= t1:
                 arr = self.yazi.kart(bas, alt)
                 u = ease((t - t0) / .25); v = 1 - ease((t - (t1 - .2)) / .2) if t > t1 - .2 else 1
-                x = int((W - arr.shape[1]) / 2 + (1 - u) * -300)
+                x = int((W - arr.shape[1]) / 2 + (1 - u) * -80)
                 _paste(frame, arr, x, int(H * yy), u * v)
         # kapak yazisi
         kp = st.get('kapak')
