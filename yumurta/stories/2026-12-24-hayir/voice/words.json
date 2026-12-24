@@ -1,0 +1,672 @@
+{
+"words": [
+{
+"word": "Her",
+"start": 0.045,
+"end": 0.19
+},
+{
+"word": "şeye",
+"start": 0.19,
+"end": 0.439
+},
+{
+"word": "\"hayır\"",
+"start": 0.439,
+"end": 0.687
+},
+{
+"word": "diyorsa",
+"start": 0.687,
+"end": 1.039
+},
+{
+"word": "iyi",
+"start": 1.039,
+"end": 1.287
+},
+{
+"word": "haber.",
+"start": 1.287,
+"end": 1.536
+},
+{
+"word": "Mont",
+"start": 1.772,
+"end": 2.44
+},
+{
+"word": "giyelim,",
+"start": 2.44,
+"end": 4.063
+},
+{
+"word": "hayır.",
+"start": 4.417,
+"end": 4.511
+},
+{
+"word": "Banyo",
+"start": 4.511,
+"end": 4.604
+},
+{
+"word": "yapalım,",
+"start": 4.604,
+"end": 4.736
+},
+{
+"word": "hayır.",
+"start": 5.136,
+"end": 5.398
+},
+{
+"word": "En",
+"start": 5.398,
+"end": 5.551
+},
+{
+"word": "sevdiği",
+"start": 5.551,
+"end": 5.923
+},
+{
+"word": "çorbaya",
+"start": 5.923,
+"end": 6.294
+},
+{
+"word": "bile",
+"start": 6.294,
+"end": 6.557
+},
+{
+"word": "hayır.",
+"start": 6.557,
+"end": 6.819
+},
+{
+"word": "Yalnız",
+"start": 7.055,
+"end": 7.36
+},
+{
+"word": "değilsin,",
+"start": 7.36,
+"end": 7.792
+},
+{
+"word": "iki",
+"start": 8.028,
+"end": 8.357
+},
+{
+"word": "yaş",
+"start": 8.357,
+"end": 8.548
+},
+{
+"word": "civarında",
+"start": 8.548,
+"end": 9.151
+},
+{
+"word": "bu",
+"start": 9.151,
+"end": 9.342
+},
+{
+"word": "çok",
+"start": 9.342,
+"end": 9.534
+},
+{
+"word": "yaygın.",
+"start": 9.534,
+"end": 9.863
+},
+{
+"word": "Çocuğun",
+"start": 10.099,
+"end": 10.533
+},
+{
+"word": "aslında",
+"start": 10.533,
+"end": 10.968
+},
+{
+"word": "şunu",
+"start": 10.968,
+"end": 11.274
+},
+{
+"word": "diyor:",
+"start": 11.274,
+"end": 11.581
+},
+{
+"word": "\"Ben",
+"start": 12.045,
+"end": 12.202
+},
+{
+"word": "senden",
+"start": 12.202,
+"end": 12.473
+},
+{
+"word": "ayrı",
+"start": 12.473,
+"end": 12.743
+},
+{
+"word": "biriyim,",
+"start": 12.743,
+"end": 13.126
+},
+{
+"word": "benim",
+"start": 13.354,
+"end": 13.642
+},
+{
+"word": "de",
+"start": 13.642,
+"end": 13.81
+},
+{
+"word": "fikrim",
+"start": 13.81,
+"end": 14.099
+},
+{
+"word": "var.\"",
+"start": 14.099,
+"end": 14.267
+},
+{
+"word": "Yani",
+"start": 14.503,
+"end": 14.871
+},
+{
+"word": "derdi",
+"start": 14.871,
+"end": 15.238
+},
+{
+"word": "seni",
+"start": 15.238,
+"end": 15.606
+},
+{
+"word": "kızdırmak",
+"start": 15.606,
+"end": 16.126
+},
+{
+"word": "değil,",
+"start": 16.126,
+"end": 16.494
+},
+{
+"word": "biraz",
+"start": 16.785,
+"end": 17.165
+},
+{
+"word": "söz",
+"start": 17.165,
+"end": 17.387
+},
+{
+"word": "sahibi",
+"start": 17.387,
+"end": 17.926
+},
+{
+"word": "olmak.",
+"start": 17.926,
+"end": 18.306
+},
+{
+"word": "Bir,",
+"start": 18.543,
+"end": 19.034
+},
+{
+"word": "iki",
+"start": 19.252,
+"end": 19.5
+},
+{
+"word": "seçenek",
+"start": 19.5,
+"end": 19.852
+},
+{
+"word": "sun:",
+"start": 19.852,
+"end": 19.997
+},
+{
+"word": "\"Kırmızı",
+"start": 20.461,
+"end": 20.88
+},
+{
+"word": "mont",
+"start": 20.88,
+"end": 21.052
+},
+{
+"word": "mu,",
+"start": 21.052,
+"end": 21.224
+},
+{
+"word": "mavi",
+"start": 21.415,
+"end": 21.866
+},
+{
+"word": "mont",
+"start": 21.866,
+"end": 22.13
+},
+{
+"word": "mu?\"",
+"start": 22.13,
+"end": 22.393
+},
+{
+"word": "İki,",
+"start": 22.629,
+"end": 23.165
+},
+{
+"word": "soru",
+"start": 23.402,
+"end": 23.734
+},
+{
+"word": "sorma,",
+"start": 23.734,
+"end": 24.065
+},
+{
+"word": "net",
+"start": 24.284,
+"end": 24.481
+},
+{
+"word": "söyle:",
+"start": 24.481,
+"end": 24.82
+},
+{
+"word": "\"Şimdi",
+"start": 25.247,
+"end": 25.658
+},
+{
+"word": "banyo",
+"start": 25.658,
+"end": 26.069
+},
+{
+"word": "zamanı.\"",
+"start": 26.069,
+"end": 26.652
+},
+{
+"word": "Üç,",
+"start": 26.888,
+"end": 27.415
+},
+{
+"word": "önceden",
+"start": 27.661,
+"end": 28.047
+},
+{
+"word": "haber",
+"start": 28.047,
+"end": 28.32
+},
+{
+"word": "ver:",
+"start": 28.32,
+"end": 28.479
+},
+{
+"word": "\"İki",
+"start": 28.906,
+"end": 29.15
+},
+{
+"word": "kere",
+"start": 29.15,
+"end": 29.393
+},
+{
+"word": "daha",
+"start": 29.393,
+"end": 29.637
+},
+{
+"word": "kay,",
+"start": 29.637,
+"end": 29.779
+},
+{
+"word": "sonra",
+"start": 29.943,
+"end": 30.196
+},
+{
+"word": "eve",
+"start": 30.196,
+"end": 30.449
+},
+{
+"word": "gidiyoruz.\"",
+"start": 30.449,
+"end": 30.913
+},
+{
+"word": "Sen",
+"start": 31.15,
+"end": 31.234
+},
+{
+"word": "de",
+"start": 31.234,
+"end": 31.319
+},
+{
+"word": "\"koşma\"",
+"start": 31.319,
+"end": 31.464
+},
+{
+"word": "demek",
+"start": 31.464,
+"end": 31.608
+},
+{
+"word": "yerine,",
+"start": 31.608,
+"end": 31.813
+},
+{
+"word": "ne",
+"start": 32.023,
+"end": 32.345
+},
+{
+"word": "yapacağını",
+"start": 32.345,
+"end": 33.588
+},
+{
+"word": "söyle:",
+"start": 33.588,
+"end": 34.141
+},
+{
+"word": "\"Yavaş",
+"start": 34.568,
+"end": 34.879
+},
+{
+"word": "yürü.\"",
+"start": 34.879,
+"end": 35.189
+},
+{
+"word": "Güvenlik",
+"start": 35.425,
+"end": 35.959
+},
+{
+"word": "söz",
+"start": 35.959,
+"end": 36.179
+},
+{
+"word": "konusuysa",
+"start": 36.179,
+"end": 36.87
+},
+{
+"word": "sınır",
+"start": 36.87,
+"end": 37.246
+},
+{
+"word": "değişmez,",
+"start": 37.246,
+"end": 37.78
+},
+{
+"word": "sakin",
+"start": 37.98,
+"end": 38.327
+},
+{
+"word": "ve",
+"start": 38.327,
+"end": 38.529
+},
+{
+"word": "kararlı",
+"start": 38.529,
+"end": 39.02
+},
+{
+"word": "kal.",
+"start": 39.02,
+"end": 39.222
+},
+{
+"word": "Çünkü",
+"start": 39.458,
+"end": 39.749
+},
+{
+"word": "kendi",
+"start": 39.749,
+"end": 40.039
+},
+{
+"word": "seçimini",
+"start": 40.039,
+"end": 40.571
+},
+{
+"word": "yapabilmek,",
+"start": 40.571,
+"end": 41.104
+},
+{
+"word": "bu",
+"start": 41.267,
+"end": 41.438
+},
+{
+"word": "yaşta",
+"start": 41.438,
+"end": 41.73
+},
+{
+"word": "öğrendiği",
+"start": 41.73,
+"end": 42.265
+},
+{
+"word": "önemli",
+"start": 42.265,
+"end": 42.679
+},
+{
+"word": "bir",
+"start": 42.679,
+"end": 42.849
+},
+{
+"word": "şey.",
+"start": 42.849,
+"end": 43.02
+},
+{
+"word": "Davranışıyla",
+"start": 43.256,
+"end": 43.977
+},
+{
+"word": "ilgili",
+"start": 43.977,
+"end": 44.431
+},
+{
+"word": "bir",
+"start": 44.431,
+"end": 44.618
+},
+{
+"word": "endişen",
+"start": 44.618,
+"end": 45.072
+},
+{
+"word": "varsa",
+"start": 45.072,
+"end": 45.392
+},
+{
+"word": "çocuk",
+"start": 45.392,
+"end": 45.712
+},
+{
+"word": "doktoruna",
+"start": 45.712,
+"end": 46.3
+},
+{
+"word": "danış.",
+"start": 46.3,
+"end": 46.62
+},
+{
+"word": "Bunu,",
+"start": 46.857,
+"end": 47.093
+},
+{
+"word": "ilgilenecek",
+"start": 47.257,
+"end": 47.835
+},
+{
+"word": "bir",
+"start": 47.835,
+"end": 47.985
+},
+{
+"word": "tanıdığına",
+"start": 47.985,
+"end": 48.563
+},
+{
+"word": "gönder,",
+"start": 48.563,
+"end": 48.82
+},
+{
+"word": "o",
+"start": 49.02,
+"end": 49.156
+},
+{
+"word": "da",
+"start": 49.156,
+"end": 49.291
+},
+{
+"word": "öğrensin.",
+"start": 49.291,
+"end": 49.621
+}
+],
+"lines": [
+{
+"text": "Her şeye \"hayır\" diyorsa iyi haber.",
+"start": 0.045,
+"end": 1.536
+},
+{
+"text": "Mont giyelim, hayır. Banyo yapalım, hayır. En sevdiği çorbaya bile hayır.",
+"start": 1.772,
+"end": 6.819
+},
+{
+"text": "Yalnız değilsin, iki yaş civarında bu çok yaygın.",
+"start": 7.055,
+"end": 9.863
+},
+{
+"text": "Çocuğun aslında şunu diyor: \"Ben senden ayrı biriyim, benim de fikrim var.\"",
+"start": 10.099,
+"end": 14.267
+},
+{
+"text": "Yani derdi seni kızdırmak değil, biraz söz sahibi olmak.",
+"start": 14.503,
+"end": 18.306
+},
+{
+"text": "Bir, iki seçenek sun: \"Kırmızı mont mu, mavi mont mu?\"",
+"start": 18.543,
+"end": 22.393
+},
+{
+"text": "İki, soru sorma, net söyle: \"Şimdi banyo zamanı.\"",
+"start": 22.629,
+"end": 26.652
+},
+{
+"text": "Üç, önceden haber ver: \"İki kere daha kay, sonra eve gidiyoruz.\"",
+"start": 26.888,
+"end": 30.913
+},
+{
+"text": "Sen de \"koşma\" demek yerine, ne yapacağını söyle: \"Yavaş yürü.\"",
+"start": 31.15,
+"end": 35.189
+},
+{
+"text": "Güvenlik söz konusuysa sınır değişmez, sakin ve kararlı kal.",
+"start": 35.425,
+"end": 39.222
+},
+{
+"text": "Çünkü kendi seçimini yapabilmek, bu yaşta öğrendiği önemli bir şey.",
+"start": 39.458,
+"end": 43.02
+},
+{
+"text": "Davranışıyla ilgili bir endişen varsa çocuk doktoruna danış.",
+"start": 43.256,
+"end": 46.62
+},
+{
+"text": "Bunu, ilgilenecek bir tanıdığına gönder, o da öğrensin.",
+"start": 46.857,
+"end": 49.621
+}
+],
+"duration": 49.857
+}
