@@ -1,0 +1,14 @@
+WhisperX hizalama (tr, ses: voice.ogg): 120 kelime, 13/13 satır ölçüldü, tahminle ortalama fark 0.20 sn, en büyük 1.66 sn
+00 tamam  skor 0.83  ort. fark 0.03 sn  en büyük 0.11 sn | Her şeye "hayır" diyorsa iyi haber.
+01 tamam  skor 0.91  ort. fark 0.51 sn  en büyük 1.66 sn | Mont giyelim, hayır. Banyo yapalım, hayır. En sevdiği çorbaya bile hayır.
+02 tamam  skor 0.92  ort. fark 0.10 sn  en büyük 0.22 sn | Yalnız değilsin, iki yaş civarında bu çok yaygın.
+03 tamam  skor 0.91  ort. fark 0.16 sn  en büyük 0.42 sn | Çocuğun aslında şunu diyor: "Ben senden ayrı biriyim, benim de fikrim var."
+04 tamam  skor 0.90  ort. fark 0.18 sn  en büyük 0.36 sn | Yani derdi seni kızdırmak değil, biraz söz sahibi olmak.
+05 tamam  skor 0.85  ort. fark 0.12 sn  en büyük 0.43 sn | Bir, iki seçenek sun: "Kırmızı mont mu, mavi mont mu?"
+06 tamam  skor 0.94  ort. fark 0.17 sn  en büyük 0.41 sn | İki, soru sorma, net söyle: "Şimdi banyo zamanı."
+07 tamam  skor 0.92  ort. fark 0.12 sn  en büyük 0.42 sn | Üç, önceden haber ver: "İki kere daha kay, sonra eve gidiyoruz."
+08 tamam  skor 0.88  ort. fark 0.64 sn  en büyük 1.22 sn | Sen de "koşma" demek yerine, ne yapacağını söyle: "Yavaş yürü."
+09 tamam  skor 0.92  ort. fark 0.13 sn  en büyük 0.32 sn | Güvenlik söz konusuysa sınır değişmez, sakin ve kararlı kal.
+10 tamam  skor 0.92  ort. fark 0.06 sn  en büyük 0.15 sn | Çünkü kendi seçimini yapabilmek, bu yaşta öğrendiği önemli bir şey.
+11 tamam  skor 0.89  ort. fark 0.17 sn  en büyük 0.38 sn | Davranışıyla ilgili bir endişen varsa çocuk doktoruna danış.
+12 tamam  skor 0.90  ort. fark 0.04 sn  en büyük 0.13 sn | Bunu, ilgilenecek bir tanıdığına gönder, o da öğrensin.
