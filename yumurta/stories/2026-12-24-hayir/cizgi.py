@@ -13,10 +13,12 @@ KIRMIZI, MAVI = (222, 84, 70), (74, 132, 206)
 
 
 def _bindir(over, lay, a):
+    """lay katmanını over üstüne koyar (çarpılmamış alfa: solarken kararmaz)."""
     m = lay[..., 3:4].astype(np.float32) / 255 * a
-    lay = lay.astype(np.float32)
-    lay[..., 3] *= a
-    over[...] = (over * (1 - m) + np.concatenate([lay[..., :3], np.full_like(m, 255)], 2) * m).astype(np.uint8)
+    ba = over[..., 3:4].astype(np.float32) / 255 * (1 - m)
+    top = m + ba
+    renk = (lay[..., :3] * m + over[..., :3] * ba) / np.maximum(top, 1e-4)
+    over[...] = np.concatenate([renk, top * 255], 2).astype(np.uint8)
 
 
 def _alfa(t, t0, t1):
@@ -31,7 +33,7 @@ def ef_balon(over, t, t0, t1, xy, yazi='hayır!', cam=None, size=74):
     if k > 1.001: im = cv2.resize(im, None, fx=k, fy=k, interpolation=cv2.INTER_LINEAR)
     x, y = cam(np.array([xy], np.float32))[0]
     x += math.sin(t * 22) * 3
-    a, b = _alfa(t, t0, t1), im.shape[0] / 2
+    a, b = 1.0, im.shape[0] / 2   # solmaz, planla birlikte kesilir
     kuyruk = np.array([[x - 50, y + b - 6], [x - 4, y + b - 6], [x - 58, y + b + 44]], np.int32)
     lay = np.zeros_like(over)
     cv2.fillPoly(lay, [kuyruk], (255, 250, 238, 255), cv2.LINE_AA)
@@ -113,11 +115,11 @@ def kur(s):
     P.append(Plan(b1, b2, BANYO, [(b1, 1250, 1300, 1.3), (b2, 1250, 1300, 1.36)],
                   karakterler=[k('yurumeye', [(b1, 'dur'), (h[1], 'ofke')], 1300)],
                   efektler=[balon(h[1], b2, (1330, 1075))]))
-    P.append(Plan(b2, c[2], MUTFAK, [(b2, CX, 1300, 1.3), (c[2], CX, 1300, 1.36)],
-                  karakterler=[k('yurumeye', [(b2, 'dur'), (h[2], 'ofke')], CX + 130)],
-                  efektler=[lambda o, t, cam: ef_kase(o, t, b2, c[2], (CX - 210, 1440), cam=cam), balon(h[2], c[2], (CX + 150, 1075))]))
+    P.append(Plan(b2, c[2], MUTFAK, [(b2, 2600, 1300, 1.24), (c[2], 2600, 1300, 1.3)],
+                  karakterler=[k('yurumeye', [(b2, 'dur'), (h[2], 'ofke')], 2450)],
+                  efektler=[lambda o, t, cam: ef_kase(o, t, b2, c[2], (2770, 1050), w=200, cam=cam), balon(h[2], c[2], (2470, 1075))]))
     # 2) Yalnız değilsin: anne düşünceli, çocuk yanında.
-    P.append(Plan(c[2], c[3], SALON, [(c[2], CX, 1000, 1.08), (c[3], CX, 1000, 1.12)],
+    P.append(Plan(c[2], c[3], SALON, [(c[2], CX, 905, 1.07), (c[3], CX, 905, 1.1)],
                   karakterler=[k('anne', 'dusunceli', CX - 200), k('yurumeye', 'ofke', CX + 230)]))
     # 3) Aslında ne diyor.
     P.append(Plan(c[3], c[4], COCUK, [(c[3], CX, 1330, 1.42), (c[4], CX, 1335, 1.58)],
@@ -128,8 +130,8 @@ def kur(s):
     # 5) İki seçenek: iki mont, çocuk ortada.
     P.append(Plan(c[5], c[6], SALON, [(c[5], CX, 1300, 1.28), (c[6], CX, 1300, 1.34)],
                   karakterler=[k('yurumeye', 'dur', CX)],
-                  efektler=[mont(W('kırmızı') - .1, c[6], (CX - 265, 1440), KIRMIZI, w=215, sec=W('kırmızı')),
-                            mont(W('mavi') - .1, c[6], (CX + 265, 1440), MAVI, w=215, faz=2, sec=W('mavi'))]))
+                  efektler=[mont(W('kırmızı') - .1, c[6], (CX - 250, 1440), KIRMIZI, w=195, sec=W('kırmızı')),
+                            mont(W('mavi') - .1, c[6], (CX + 250, 1440), MAVI, w=195, faz=2, sec=W('mavi'))]))
     # 6) Net söyle: banyo zamanı.
     P.append(Plan(c[6], c[7], BANYO, [(c[6], 1300, 1330, 1.14), (c[7], 1300, 1330, 1.2)],
                   karakterler=[k('anne', 'cokme', 1080), k('yurumeye', 'dur', 1500)]))
@@ -137,17 +139,17 @@ def kur(s):
     P.append(Plan(c[7], c[8], PARK, [(c[7], 1980, 1300, 1.12), (c[8], 2020, 1300, 1.18)],
                   karakterler=[k('baba', 'cokme', 1770), k('yurumeye', 'dur', 2220)]))
     # 8) Ne yapacağını söyle.
-    P.append(Plan(c[8], c[9], OKUL, [(c[8], CX + 40, 1000, 1.08), (c[9], CX - 20, 1000, 1.12)],
+    P.append(Plan(c[8], c[9], OKUL, [(c[8], CX + 40, 905, 1.07), (c[9], CX - 20, 905, 1.1)],
                   karakterler=[k('anne', 'konus', CX - 200), k('yurumeye', 'dur', CX + 230)]))
     # 9) Güvenlik sınırı.
-    P.append(Plan(c[9], c[10], MUTFAK, [(c[9], CX, 1000, 1.08), (c[10], CX, 1000, 1.12)],
+    P.append(Plan(c[9], c[10], MUTFAK, [(c[9], CX, 905, 1.07), (c[10], CX, 905, 1.1)],
                   karakterler=[k('baba', 'dur', CX - 210), k('yurumeye', 'ofke', CX + 230)]))
     # 10) Kendi seçimi: mavi montu seçti.
     P.append(Plan(c[10], c[11], COCUK, [(c[10], CX, 1300, 1.3), (c[11], CX, 1300, 1.38)],
                   karakterler=[k('yurumeye', 'dur', CX - 130)],
                   efektler=[mont(c[10], c[11], (CX + 210, 1440), MAVI, w=270)]))
     # 11) Doktor.
-    P.append(Plan(c[11], c[12], SALON, [(c[11], CX, 1000, 1.08), (c[12], CX, 1000, 1.12)],
+    P.append(Plan(c[11], c[12], SALON, [(c[11], CX, 905, 1.07), (c[12], CX, 905, 1.1)],
                   karakterler=[k('anne', 'konus', CX - 200), k('yurumeye', 'dur', CX + 230)]))
     # 12) Gönder: kancadaki kadraja dön, çocuk artık gülümsüyor.
     P.append(Plan(c[12], c[13], COCUK, [(c[12], CX, 1340, 1.56), (c[13], CX, 1330, 1.45)],
@@ -165,7 +167,7 @@ def kur(s):
                     (c[6] + .05, c[7] - .05, '2. Net söyle', '"Şimdi banyo zamanı."', .2),
                     (c[7] + .05, c[8] - .05, '3. Önceden haber ver', '"İki kere daha, sonra ev."', .2),
                     (c[8] + .05, c[9] - .05, '"Koşma" yerine', '"Yavaş yürü"', .2),
-                    (c[9] + .05, c[10] - .05, 'Güvenlikte sınır net', 'sakin ve kararlı kal', .2),
+                    (c[9] + .05, c[10] - .05, 'Güvenlikte sınır net', 'sakin ve kararlı kal', .17),
                     (c[10] + .05, c[11] - .05, 'Kaynak', 'CDC, Zero to Three', .2),
                     (c[11] + .05, c[12] - .05, 'Endişen varsa', 'çocuk doktoruna danış', .2),
                     (c[12] + .05, son, 'Bir tanıdığına gönder', 'o da öğrensin', .2)],
