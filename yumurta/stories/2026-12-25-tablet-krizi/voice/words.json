@@ -1,0 +1,617 @@
+{
+"words": [
+{
+"word": "Tableti",
+"start": 0.045,
+"end": 0.401
+},
+{
+"word": "alınca",
+"start": 0.401,
+"end": 0.756
+},
+{
+"word": "neden",
+"start": 0.756,
+"end": 1.007
+},
+{
+"word": "kriz",
+"start": 1.007,
+"end": 1.154
+},
+{
+"word": "çıkıyor?",
+"start": 1.154,
+"end": 1.509
+},
+{
+"word": "Bu",
+"start": 1.746,
+"end": 1.918
+},
+{
+"word": "şımarıklık",
+"start": 1.918,
+"end": 2.459
+},
+{
+"word": "değil,",
+"start": 2.459,
+"end": 2.755
+},
+{
+"word": "hayal",
+"start": 3.055,
+"end": 3.358
+},
+{
+"word": "kırıklığıyla",
+"start": 3.358,
+"end": 4.041
+},
+{
+"word": "baş",
+"start": 4.041,
+"end": 4.218
+},
+{
+"word": "etmeyi",
+"start": 4.218,
+"end": 4.649
+},
+{
+"word": "henüz",
+"start": 4.649,
+"end": 4.952
+},
+{
+"word": "öğreniyor.",
+"start": 4.952,
+"end": 5.509
+},
+{
+"word": "Üstelik",
+"start": 5.745,
+"end": 6.374
+},
+{
+"word": "ekran,",
+"start": 6.374,
+"end": 6.818
+},
+{
+"word": "yorgunluğunu",
+"start": 6.99,
+"end": 7.665
+},
+{
+"word": "ya",
+"start": 7.665,
+"end": 7.84
+},
+{
+"word": "da",
+"start": 7.84,
+"end": 8.015
+},
+{
+"word": "sıkıntısını",
+"start": 8.015,
+"end": 8.69
+},
+{
+"word": "bir",
+"start": 8.69,
+"end": 8.865
+},
+{
+"word": "süre",
+"start": 8.865,
+"end": 9.165
+},
+{
+"word": "örtebilir.",
+"start": 9.165,
+"end": 9.714
+},
+{
+"word": "Ekran",
+"start": 9.951,
+"end": 10.324
+},
+{
+"word": "kapanınca",
+"start": 10.324,
+"end": 11.008
+},
+{
+"word": "o",
+"start": 11.008,
+"end": 11.226
+},
+{
+"word": "duygular",
+"start": 11.226,
+"end": 11.754
+},
+{
+"word": "geri",
+"start": 11.754,
+"end": 12.127
+},
+{
+"word": "gelir.",
+"start": 12.127,
+"end": 12.501
+},
+{
+"word": "Washington",
+"start": 12.737,
+"end": 14.371
+},
+{
+"word": "Üniversitesi,",
+"start": 14.371,
+"end": 17.446
+},
+{
+"word": "küçük",
+"start": 17.71,
+"end": 17.725
+},
+{
+"word": "bir",
+"start": 17.725,
+"end": 17.733
+},
+{
+"word": "araştırmada",
+"start": 17.733,
+"end": 17.767
+},
+{
+"word": "ailelerin",
+"start": 17.767,
+"end": 17.8
+},
+{
+"word": "ekran",
+"start": 17.8,
+"end": 17.815
+},
+{
+"word": "günlüklerini",
+"start": 17.815,
+"end": 17.849
+},
+{
+"word": "inceledi.",
+"start": 17.849,
+"end": 17.876
+},
+{
+"word": "\"İki",
+"start": 18.112,
+"end": 18.392
+},
+{
+"word": "dakika",
+"start": 18.392,
+"end": 18.789
+},
+{
+"word": "kaldı\"",
+"start": 18.789,
+"end": 19.069
+},
+{
+"word": "uyarısı",
+"start": 19.069,
+"end": 19.582
+},
+{
+"word": "alan",
+"start": 19.582,
+"end": 19.861
+},
+{
+"word": "çocuklar,",
+"start": 19.861,
+"end": 20.258
+},
+{
+"word": "ekran",
+"start": 20.421,
+"end": 20.722
+},
+{
+"word": "kapanınca",
+"start": 20.722,
+"end": 21.272
+},
+{
+"word": "daha",
+"start": 21.272,
+"end": 21.572
+},
+{
+"word": "çok",
+"start": 21.572,
+"end": 21.748
+},
+{
+"word": "üzüldü.",
+"start": 21.748,
+"end": 22.173
+},
+{
+"word": "Onun",
+"start": 22.409,
+"end": 22.756
+},
+{
+"word": "yerine",
+"start": 22.756,
+"end": 23.247
+},
+{
+"word": "şu",
+"start": 23.247,
+"end": 23.449
+},
+{
+"word": "üçünü",
+"start": 23.449,
+"end": 23.94
+},
+{
+"word": "dene.",
+"start": 23.94,
+"end": 24.287
+},
+{
+"word": "Bir,",
+"start": 24.523,
+"end": 24.778
+},
+{
+"word": "dakikayla",
+"start": 25.196,
+"end": 25.843
+},
+{
+"word": "değil",
+"start": 25.843,
+"end": 26.197
+},
+{
+"word": "bölümle",
+"start": 26.197,
+"end": 26.697
+},
+{
+"word": "bitir:",
+"start": 26.697,
+"end": 27.05
+},
+{
+"word": "\"Bu",
+"start": 27.614,
+"end": 27.776
+},
+{
+"word": "bölüm",
+"start": 27.776,
+"end": 28.053
+},
+{
+"word": "bitince",
+"start": 28.053,
+"end": 28.446
+},
+{
+"word": "kapatıyoruz.\"",
+"start": 28.446,
+"end": 29.07
+},
+{
+"word": "İki,",
+"start": 29.307,
+"end": 29.761
+},
+{
+"word": "ekranı",
+"start": 30.198,
+"end": 30.671
+},
+{
+"word": "her",
+"start": 30.671,
+"end": 30.865
+},
+{
+"word": "gün",
+"start": 30.865,
+"end": 31.06
+},
+{
+"word": "aynı",
+"start": 31.06,
+"end": 31.394
+},
+{
+"word": "saate",
+"start": 31.394,
+"end": 31.867
+},
+{
+"word": "koy,",
+"start": 31.867,
+"end": 32.061
+},
+{
+"word": "düzeni",
+"start": 32.425,
+"end": 32.861
+},
+{
+"word": "bilince",
+"start": 32.861,
+"end": 33.298
+},
+{
+"word": "bırakması",
+"start": 33.298,
+"end": 33.862
+},
+{
+"word": "kolaylaşır.",
+"start": 33.862,
+"end": 34.427
+},
+{
+"word": "Üç,",
+"start": 34.664,
+"end": 35.218
+},
+{
+"word": "otomatik",
+"start": 35.573,
+"end": 36.076
+},
+{
+"word": "oynatmayı",
+"start": 36.076,
+"end": 36.58
+},
+{
+"word": "kapat,",
+"start": 36.58,
+"end": 36.854
+},
+{
+"word": "yeni",
+"start": 37.145,
+"end": 37.485
+},
+{
+"word": "bölüm",
+"start": 37.485,
+"end": 37.825
+},
+{
+"word": "kendiliğinden",
+"start": 37.825,
+"end": 38.59
+},
+{
+"word": "başlamasın.",
+"start": 38.59,
+"end": 39.214
+},
+{
+"word": "Yine",
+"start": 39.45,
+"end": 39.904
+},
+{
+"word": "de",
+"start": 39.904,
+"end": 40.169
+},
+{
+"word": "ağlarsa",
+"start": 40.169,
+"end": 40.813
+},
+{
+"word": "az",
+"start": 40.813,
+"end": 41.078
+},
+{
+"word": "konuş,",
+"start": 41.078,
+"end": 41.532
+},
+{
+"word": "sakin",
+"start": 41.777,
+"end": 42.186
+},
+{
+"word": "kal",
+"start": 42.186,
+"end": 42.424
+},
+{
+"word": "ve",
+"start": 42.424,
+"end": 42.663
+},
+{
+"word": "kararından",
+"start": 42.663,
+"end": 43.412
+},
+{
+"word": "dönme.",
+"start": 43.412,
+"end": 43.82
+},
+{
+"word": "Neredeyse",
+"start": 44.057,
+"end": 44.708
+},
+{
+"word": "her",
+"start": 44.708,
+"end": 44.915
+},
+{
+"word": "seferinde",
+"start": 44.915,
+"end": 45.567
+},
+{
+"word": "büyük",
+"start": 45.567,
+"end": 45.922
+},
+{
+"word": "kriz",
+"start": 45.922,
+"end": 46.129
+},
+{
+"word": "çıkıyorsa",
+"start": 46.129,
+"end": 46.781
+},
+{
+"word": "çocuk",
+"start": 46.781,
+"end": 47.136
+},
+{
+"word": "doktoruna",
+"start": 47.136,
+"end": 47.787
+},
+{
+"word": "danış.",
+"start": 47.787,
+"end": 48.143
+},
+{
+"word": "Bunu,",
+"start": 48.379,
+"end": 48.479
+},
+{
+"word": "ilgilenecek",
+"start": 48.797,
+"end": 49.507
+},
+{
+"word": "bir",
+"start": 49.507,
+"end": 49.691
+},
+{
+"word": "tanıdığına",
+"start": 49.691,
+"end": 50.4
+},
+{
+"word": "gönder,",
+"start": 50.4,
+"end": 50.715
+},
+{
+"word": "o",
+"start": 50.997,
+"end": 51.134
+},
+{
+"word": "da",
+"start": 51.134,
+"end": 51.271
+},
+{
+"word": "öğrensin.",
+"start": 51.271,
+"end": 51.604
+}
+],
+"lines": [
+{
+"text": "Tableti alınca neden kriz çıkıyor?",
+"start": 0.045,
+"end": 1.509
+},
+{
+"text": "Bu şımarıklık değil, hayal kırıklığıyla baş etmeyi henüz öğreniyor.",
+"start": 1.746,
+"end": 5.509
+},
+{
+"text": "Üstelik ekran, yorgunluğunu ya da sıkıntısını bir süre örtebilir.",
+"start": 5.745,
+"end": 9.714
+},
+{
+"text": "Ekran kapanınca o duygular geri gelir.",
+"start": 9.951,
+"end": 12.501
+},
+{
+"text": "Washington Üniversitesi, küçük bir araştırmada ailelerin ekran günlüklerini inceledi.",
+"start": 12.737,
+"end": 17.876
+},
+{
+"text": "\"İki dakika kaldı\" uyarısı alan çocuklar, ekran kapanınca daha çok üzüldü.",
+"start": 18.112,
+"end": 22.173
+},
+{
+"text": "Onun yerine şu üçünü dene.",
+"start": 22.409,
+"end": 24.287
+},
+{
+"text": "Bir, dakikayla değil bölümle bitir: \"Bu bölüm bitince kapatıyoruz.\"",
+"start": 24.523,
+"end": 29.07
+},
+{
+"text": "İki, ekranı her gün aynı saate koy, düzeni bilince bırakması kolaylaşır.",
+"start": 29.307,
+"end": 34.427
+},
+{
+"text": "Üç, otomatik oynatmayı kapat, yeni bölüm kendiliğinden başlamasın.",
+"start": 34.664,
+"end": 39.214
+},
+{
+"text": "Yine de ağlarsa az konuş, sakin kal ve kararından dönme.",
+"start": 39.45,
+"end": 43.82
+},
+{
+"text": "Neredeyse her seferinde büyük kriz çıkıyorsa çocuk doktoruna danış.",
+"start": 44.057,
+"end": 48.143
+},
+{
+"text": "Bunu, ilgilenecek bir tanıdığına gönder, o da öğrensin.",
+"start": 48.379,
+"end": 51.604
+}
+],
+"duration": 51.841
+}
