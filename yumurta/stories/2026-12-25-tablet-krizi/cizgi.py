@@ -122,7 +122,7 @@ def kur(s):
     # 3) Ekran kapanınca duygular geri gelir.
     P.append(Plan(c[3], c[4], GECE, [(c[3], CX, 1265, 1.5), (c[4], CX, 1255, 1.6)],
                   karakterler=[k('okuloncesi', [(c[3], 'dur'), (kap + .35, 'uzgun')], CX - 90)],
-                  efektler=[tab(c[3], c[4], (CX + 190, YER - 130), w=180, aci=5, kapan=kap)]))
+                  efektler=[tab(c[3], c[4], (CX + 200, YER - 230), w=180, aci=5, kapan=kap)]))
     # 4) Araştırma: anne düşünceli, mutfakta.
     P.append(Plan(c[4], c[5], MUTFAK, [(c[4], CX, 905, 1.07), (c[5], CX, 905, 1.1)],
                   karakterler=[k('anne', 'dusunceli', CX - 200), k('okuloncesi', 'dur', CX + 210)],
@@ -131,7 +131,7 @@ def kur(s):
     P.append(Plan(c[5], c[6], COCUK, [(c[5], CX, 1300, 1.28), (c[6], CX, 1310, 1.36)],
                   karakterler=[k('yurumeye', [(c[5], 'dur'), (kap2, 'ofke')], CX - 120)],
                   efektler=[saat(c[5], c[6], (CX + 210, 1290), r=115, hizli=True),
-                            tab(c[5], c[6], (CX + 200, YER - 150), w=170, aci=4, kapan=kap2)]))
+                            tab(c[5], c[6], (CX + 205, YER - 225), w=170, aci=4, kapan=kap2)]))
     # 6) Şu üçünü dene.
     P.append(Plan(c[6], c[7], SALON, [(c[6], CX + 20, 905, 1.07), (c[7], CX - 20, 905, 1.1)],
                   karakterler=[k('anne', 'konus', CX - 200), k('okuloncesi', 'dur', CX + 210)]))
@@ -143,12 +143,12 @@ def kur(s):
     P.append(Plan(c[8], c[9], MUTFAK, [(c[8], CX, 1300, 1.28), (c[9], CX, 1310, 1.36)],
                   karakterler=[k('yurumeye', 'dur', CX - 130)],
                   efektler=[saat(c[8], c[9], (CX + 200, 1330), r=125, saat=17),
-                            tab(W('saate') - .1, c[9], (CX + 200, YER - 130), w=170, aci=-4)]))
+                            tab(W('saate') - .1, c[9], (CX + 200, YER - 205), w=170, aci=-4)]))
     # 9) Otomatik oynatmayı kapat: dev tablet, oynat simgesi durur.
     P.append(Plan(c[9], c[10], SALON, [(c[9], CX, 1290, 1.3), (c[10], CX, 1300, 1.38)],
                   karakterler=[k('okuloncesi', 'dur', CX - 190)],
-                  efektler=[tab(c[9], oto, (CX + 165, YER - 270), w=330, aci=3),
-                            tab(oto, c[10], (CX + 165, YER - 270), w=330, aci=3, simge='dur')]))
+                  efektler=[tab(c[9], oto, (CX + 165, YER - 310), w=330, aci=3),
+                            tab(oto, c[10], (CX + 165, YER - 310), w=330, aci=3, simge='dur')]))
     # 10) Az konuş, sakin kal: anne diz çökmüş, ufaklık öfkeli.
     P.append(Plan(c[10], c[11], YEMEK, [(c[10], CX, 1310, 1.14), (c[11], CX, 1320, 1.2)],
                   karakterler=[k('anne', 'cokme', CX - 220), k('yurumeye', 'ofke', CX + 230)]))
@@ -164,7 +164,7 @@ def kur(s):
         'planlar': P,
         'sure': son,
         'kapak': {'ust': 'tableti alınca', 'dev': 'neden kriz', 'alt': 'çıkıyor?', 'until': c[1] - .05, 'y': .2},
-        'kartlar': [(c[1] + .1, c[2] - .05, 'Şımarıklık değil', 'bu beceriyi henüz öğreniyor', .2),
+        'kartlar': [(c[1] + .35, c[2] - .05, 'Şımarıklık değil', 'bu beceriyi henüz öğreniyor', .2),
                     (c[2] + .1, c[3] - .05, 'Ekran duyguyu örter', 'yorgunluk, sıkıntı...', .2),
                     (kap, c[4] - .05, 'Ekran kapanınca', 'o duygular geri gelir', .2),
                     (c[4] + .1, c[5] - .05, 'Kaynak', 'Washington Üniv., AAP', .2),
