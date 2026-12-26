@@ -1,0 +1,653 @@
+{
+"words": [
+{
+"word": "Babanın",
+"start": 0.101,
+"end": 0.364
+},
+{
+"word": "oyunu",
+"start": 0.425,
+"end": 0.587
+},
+{
+"word": "çocuğa",
+"start": 0.628,
+"end": 0.911
+},
+{
+"word": "ne",
+"start": 0.931,
+"end": 1.012
+},
+{
+"word": "kazandırır?",
+"start": 1.053,
+"end": 1.478
+},
+{
+"word": "İşten",
+"start": 1.776,
+"end": 2.078
+},
+{
+"word": "yorgun",
+"start": 2.098,
+"end": 2.44
+},
+{
+"word": "geldin,",
+"start": 2.48,
+"end": 2.923
+},
+{
+"word": "o",
+"start": 2.943,
+"end": 3.204
+},
+{
+"word": "ise",
+"start": 3.305,
+"end": 3.526
+},
+{
+"word": "kapıda",
+"start": 3.586,
+"end": 3.908
+},
+{
+"word": "oyun",
+"start": 3.948,
+"end": 4.169
+},
+{
+"word": "bekliyor.",
+"start": 4.21,
+"end": 4.632
+},
+{
+"word": "Cambridge",
+"start": 4.99,
+"end": 5.452
+},
+{
+"word": "Üniversitesi,",
+"start": 5.493,
+"end": 6.256
+},
+{
+"word": "sıfırla",
+"start": 6.497,
+"end": 6.939
+},
+{
+"word": "üç",
+"start": 7.08,
+"end": 7.221
+},
+{
+"word": "yaş",
+"start": 7.261,
+"end": 7.401
+},
+{
+"word": "arasına",
+"start": 7.442,
+"end": 7.743
+},
+{
+"word": "bakan",
+"start": 7.783,
+"end": 8.084
+},
+{
+"word": "yetmiş",
+"start": 8.185,
+"end": 8.466
+},
+{
+"word": "sekiz",
+"start": 8.526,
+"end": 8.768
+},
+{
+"word": "araştırmayı",
+"start": 8.808,
+"end": 9.35
+},
+{
+"word": "inceledi.",
+"start": 9.411,
+"end": 9.812
+},
+{
+"word": "Babasıyla",
+"start": 10.169,
+"end": 10.69
+},
+{
+"word": "nitelikli",
+"start": 10.71,
+"end": 11.17
+},
+{
+"word": "oyun",
+"start": 11.251,
+"end": 11.431
+},
+{
+"word": "oynayan",
+"start": 11.471,
+"end": 11.771
+},
+{
+"word": "çocuklar,",
+"start": 11.811,
+"end": 12.292
+},
+{
+"word": "ileride",
+"start": 12.572,
+"end": 12.893
+},
+{
+"word": "kendini",
+"start": 12.933,
+"end": 13.313
+},
+{
+"word": "daha",
+"start": 13.353,
+"end": 13.553
+},
+{
+"word": "iyi",
+"start": 13.593,
+"end": 13.714
+},
+{
+"word": "kontrol",
+"start": 13.734,
+"end": 14.134
+},
+{
+"word": "edebiliyordu.",
+"start": 14.154,
+"end": 14.755
+},
+{
+"word": "Nedeni",
+"start": 15.071,
+"end": 15.373
+},
+{
+"word": "şu",
+"start": 15.393,
+"end": 15.573
+},
+{
+"word": "olabilir:",
+"start": 15.594,
+"end": 15.995
+},
+{
+"word": "hareketli",
+"start": 16.457,
+"end": 16.919
+},
+{
+"word": "oyunda",
+"start": 16.999,
+"end": 17.32
+},
+{
+"word": "çocuk",
+"start": 17.34,
+"end": 17.662
+},
+{
+"word": "hem",
+"start": 17.903,
+"end": 18.043
+},
+{
+"word": "coşmayı",
+"start": 18.103,
+"end": 18.686
+},
+{
+"word": "hem",
+"start": 18.886,
+"end": 19.027
+},
+{
+"word": "de",
+"start": 19.047,
+"end": 19.147
+},
+{
+"word": "durmayı",
+"start": 19.188,
+"end": 19.569
+},
+{
+"word": "dener.",
+"start": 19.609,
+"end": 19.89
+},
+{
+"word": "Üstelik",
+"start": 20.229,
+"end": 20.55
+},
+{
+"word": "bunun",
+"start": 20.59,
+"end": 20.812
+},
+{
+"word": "için",
+"start": 20.852,
+"end": 21.033
+},
+{
+"word": "oyuncak",
+"start": 21.133,
+"end": 21.515
+},
+{
+"word": "bile",
+"start": 21.556,
+"end": 21.696
+},
+{
+"word": "gerekmiyor.",
+"start": 21.737,
+"end": 22.219
+},
+{
+"word": "Bir,",
+"start": 22.577,
+"end": 22.778
+},
+{
+"word": "bebeğini",
+"start": 23.24,
+"end": 23.623
+},
+{
+"word": "dizine",
+"start": 23.663,
+"end": 24.005
+},
+{
+"word": "oturt,",
+"start": 24.045,
+"end": 24.427
+},
+{
+"word": "şarkı",
+"start": 24.669,
+"end": 24.97
+},
+{
+"word": "söyleyerek",
+"start": 24.99,
+"end": 25.554
+},
+{
+"word": "yavaşça",
+"start": 25.634,
+"end": 26.057
+},
+{
+"word": "hareket",
+"start": 26.077,
+"end": 26.398
+},
+{
+"word": "ettir.",
+"start": 26.439,
+"end": 26.68
+},
+{
+"word": "İki,",
+"start": 27.039,
+"end": 27.24
+},
+{
+"word": "yürümeye",
+"start": 27.26,
+"end": 28.045
+},
+{
+"word": "başladıysa",
+"start": 28.085,
+"end": 28.709
+},
+{
+"word": "onunla",
+"start": 28.789,
+"end": 29.252
+},
+{
+"word": "evde",
+"start": 29.292,
+"end": 29.534
+},
+{
+"word": "kovalamaca",
+"start": 29.574,
+"end": 30.137
+},
+{
+"word": "oyna.",
+"start": 30.178,
+"end": 30.459
+},
+{
+"word": "Üç,",
+"start": 30.737,
+"end": 30.979
+},
+{
+"word": "bazen",
+"start": 31.422,
+"end": 31.805
+},
+{
+"word": "oyunu",
+"start": 31.906,
+"end": 32.148
+},
+{
+"word": "o",
+"start": 32.248,
+"end": 32.329
+},
+{
+"word": "yönetsin,",
+"start": 32.349,
+"end": 32.853
+},
+{
+"word": "sen",
+"start": 33.075,
+"end": 33.256
+},
+{
+"word": "ona",
+"start": 33.296,
+"end": 33.437
+},
+{
+"word": "uy.",
+"start": 33.518,
+"end": 33.679
+},
+{
+"word": "Başını",
+"start": 33.957,
+"end": 34.258
+},
+{
+"word": "çevirir",
+"start": 34.279,
+"end": 34.721
+},
+{
+"word": "ya",
+"start": 34.782,
+"end": 34.862
+},
+{
+"word": "da",
+"start": 34.902,
+"end": 34.963
+},
+{
+"word": "gülmeyi",
+"start": 35.003,
+"end": 35.405
+},
+{
+"word": "bırakırsa",
+"start": 35.425,
+"end": 35.949
+},
+{
+"word": "dur,",
+"start": 36.009,
+"end": 36.23
+},
+{
+"word": "mola",
+"start": 36.472,
+"end": 36.713
+},
+{
+"word": "istiyor",
+"start": 36.754,
+"end": 37.116
+},
+{
+"word": "olabilir.",
+"start": 37.156,
+"end": 37.478
+},
+{
+"word": "Bebeği",
+"start": 37.875,
+"end": 38.196
+},
+{
+"word": "asla",
+"start": 38.376,
+"end": 38.736
+},
+{
+"word": "sarsma,",
+"start": 38.776,
+"end": 39.277
+},
+{
+"word": "coşkulu",
+"start": 39.577,
+"end": 39.958
+},
+{
+"word": "oyunu",
+"start": 40.038,
+"end": 40.278
+},
+{
+"word": "da",
+"start": 40.318,
+"end": 40.438
+},
+{
+"word": "uyku",
+"start": 40.579,
+"end": 40.779
+},
+{
+"word": "saatine",
+"start": 40.819,
+"end": 41.219
+},
+{
+"word": "bırakma.",
+"start": 41.239,
+"end": 41.6
+},
+{
+"word": "Baba",
+"start": 41.977,
+"end": 42.177
+},
+{
+"word": "evde",
+"start": 42.258,
+"end": 42.458
+},
+{
+"word": "değilse",
+"start": 42.498,
+"end": 42.96
+},
+{
+"word": "çocuk",
+"start": 43.06,
+"end": 43.301
+},
+{
+"word": "geride",
+"start": 43.341,
+"end": 43.623
+},
+{
+"word": "kalmak",
+"start": 43.663,
+"end": 43.984
+},
+{
+"word": "zorunda",
+"start": 44.024,
+"end": 44.345
+},
+{
+"word": "değil,",
+"start": 44.365,
+"end": 44.626
+},
+{
+"word": "annesi",
+"start": 44.887,
+"end": 45.168
+},
+{
+"word": "de",
+"start": 45.208,
+"end": 45.268
+},
+{
+"word": "böyle",
+"start": 45.309,
+"end": 45.55
+},
+{
+"word": "oynayabilir.",
+"start": 45.59,
+"end": 46.071
+},
+{
+"word": "Bunu,",
+"start": 46.428,
+"end": 46.709
+},
+{
+"word": "ilgilenecek",
+"start": 46.869,
+"end": 47.43
+},
+{
+"word": "bir",
+"start": 47.47,
+"end": 47.55
+},
+{
+"word": "tanıdığına",
+"start": 47.57,
+"end": 48.051
+},
+{
+"word": "gönder,",
+"start": 48.071,
+"end": 48.452
+},
+{
+"word": "o",
+"start": 48.693,
+"end": 48.733
+},
+{
+"word": "da",
+"start": 48.773,
+"end": 48.873
+},
+{
+"word": "öğrensin.",
+"start": 48.913,
+"end": 49.374
+}
+],
+"lines": [
+{
+"text": "Babanın oyunu çocuğa ne kazandırır?",
+"start": 0.045,
+"end": 1.54
+},
+{
+"text": "İşten yorgun geldin, o ise kapıda oyun bekliyor.",
+"start": 1.776,
+"end": 4.753
+},
+{
+"text": "Cambridge Üniversitesi, sıfırla üç yaş arasına bakan yetmiş sekiz araştırmayı inceledi.",
+"start": 4.99,
+"end": 9.873
+},
+{
+"text": "Babasıyla nitelikli oyun oynayan çocuklar, ileride kendini daha iyi kontrol edebiliyordu.",
+"start": 10.109,
+"end": 14.795
+},
+{
+"text": "Nedeni şu olabilir: hareketli oyunda çocuk hem coşmayı hem de durmayı dener.",
+"start": 15.031,
+"end": 19.971
+},
+{
+"text": "Üstelik bunun için oyuncak bile gerekmiyor.",
+"start": 20.208,
+"end": 22.3
+},
+{
+"text": "Bir, bebeğini dizine oturt, şarkı söyleyerek yavaşça hareket ettir.",
+"start": 22.536,
+"end": 26.761
+},
+{
+"text": "İki, yürümeye başladıysa onunla evde kovalamaca oyna.",
+"start": 26.998,
+"end": 30.48
+},
+{
+"text": "Üç, bazen oyunu o yönetsin, sen ona uy.",
+"start": 30.716,
+"end": 33.7
+},
+{
+"text": "Başını çevirir ya da gülmeyi bırakırsa dur, mola istiyor olabilir.",
+"start": 33.936,
+"end": 37.579
+},
+{
+"text": "Bebeği asla sarsma, coşkulu oyunu da uyku saatine bırakma.",
+"start": 37.815,
+"end": 41.68
+},
+{
+"text": "Baba evde değilse çocuk geride kalmak zorunda değil, annesi de böyle oynayabilir.",
+"start": 41.916,
+"end": 46.152
+},
+{
+"text": "Bunu, ilgilenecek bir tanıdığına gönder, o da öğrensin.",
+"start": 46.388,
+"end": 49.354
+}
+],
+"duration": 49.59,
+"hizalama": "whisperx-tr"
+}
