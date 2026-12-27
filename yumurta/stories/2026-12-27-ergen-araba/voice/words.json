@@ -1,0 +1,602 @@
+{
+"words": [
+{
+"word": "Evde",
+"start": 0.045,
+"end": 0.256
+},
+{
+"word": "susan",
+"start": 0.256,
+"end": 0.467
+},
+{
+"word": "ergen",
+"start": 0.467,
+"end": 0.678
+},
+{
+"word": "neden",
+"start": 0.678,
+"end": 0.888
+},
+{
+"word": "arabada",
+"start": 0.888,
+"end": 1.275
+},
+{
+"word": "açılır?",
+"start": 1.275,
+"end": 1.573
+},
+{
+"word": "Eve",
+"start": 1.81,
+"end": 2.362
+},
+{
+"word": "gelince",
+"start": 2.362,
+"end": 3.144
+},
+{
+"word": "\"Neyin",
+"start": 3.144,
+"end": 3.696
+},
+{
+"word": "var?\"",
+"start": 3.696,
+"end": 4.018
+},
+{
+"word": "diyorsun,",
+"start": 4.018,
+"end": 4.8
+},
+{
+"word": "cevap",
+"start": 5.091,
+"end": 5.19
+},
+{
+"word": "hep",
+"start": 5.19,
+"end": 5.247
+},
+{
+"word": "aynı:",
+"start": 5.247,
+"end": 5.346
+},
+{
+"word": "\"Hiç.\"",
+"start": 5.7,
+"end": 5.872
+},
+{
+"word": "Arabada",
+"start": 6.108,
+"end": 6.608
+},
+{
+"word": "ise",
+"start": 6.608,
+"end": 6.881
+},
+{
+"word": "yan",
+"start": 6.881,
+"end": 7.04
+},
+{
+"word": "yana",
+"start": 7.04,
+"end": 7.313
+},
+{
+"word": "oturursunuz,",
+"start": 7.313,
+"end": 7.927
+},
+{
+"word": "göz",
+"start": 8.108,
+"end": 8.29
+},
+{
+"word": "göze",
+"start": 8.29,
+"end": 8.602
+},
+{
+"word": "gelmek",
+"start": 8.602,
+"end": 8.914
+},
+{
+"word": "zorunda",
+"start": 8.914,
+"end": 9.356
+},
+{
+"word": "kalmaz.",
+"start": 9.356,
+"end": 9.668
+},
+{
+"word": "Uzmanlara",
+"start": 9.904,
+"end": 10.582
+},
+{
+"word": "göre",
+"start": 10.582,
+"end": 10.952
+},
+{
+"word": "bu,",
+"start": 10.952,
+"end": 11.168
+},
+{
+"word": "zor",
+"start": 11.386,
+"end": 11.55
+},
+{
+"word": "konuları",
+"start": 11.55,
+"end": 12.065
+},
+{
+"word": "konuşmayı",
+"start": 12.065,
+"end": 12.579
+},
+{
+"word": "kolaylaştırabilir.",
+"start": 12.579,
+"end": 13.445
+},
+{
+"word": "Yüzündeki",
+"start": 13.681,
+"end": 14.269
+},
+{
+"word": "tepkiyi",
+"start": 14.269,
+"end": 14.723
+},
+{
+"word": "görmeyince",
+"start": 14.723,
+"end": 15.31
+},
+{
+"word": "anlatmaya",
+"start": 15.31,
+"end": 15.898
+},
+{
+"word": "devam",
+"start": 15.898,
+"end": 16.218
+},
+{
+"word": "etmesi",
+"start": 16.218,
+"end": 16.672
+},
+{
+"word": "de",
+"start": 16.672,
+"end": 16.859
+},
+{
+"word": "kolaylaşır.",
+"start": 16.859,
+"end": 17.446
+},
+{
+"word": "Bir,",
+"start": 17.683,
+"end": 18.173
+},
+{
+"word": "sorguya",
+"start": 18.519,
+"end": 18.993
+},
+{
+"word": "çekme,",
+"start": 18.993,
+"end": 19.328
+},
+{
+"word": "\"En",
+"start": 19.737,
+"end": 19.917
+},
+{
+"word": "zor",
+"start": 19.917,
+"end": 20.097
+},
+{
+"word": "kısmı",
+"start": 20.097,
+"end": 20.406
+},
+{
+"word": "neydi?\"",
+"start": 20.406,
+"end": 20.715
+},
+{
+"word": "gibi",
+"start": 20.715,
+"end": 21.024
+},
+{
+"word": "açık",
+"start": 21.024,
+"end": 21.333
+},
+{
+"word": "bir",
+"start": 21.333,
+"end": 21.513
+},
+{
+"word": "soru",
+"start": 21.513,
+"end": 21.822
+},
+{
+"word": "sor.",
+"start": 21.822,
+"end": 22.002
+},
+{
+"word": "İki,",
+"start": 22.238,
+"end": 22.793
+},
+{
+"word": "o",
+"start": 23.147,
+"end": 23.322
+},
+{
+"word": "anlatırken",
+"start": 23.322,
+"end": 23.87
+},
+{
+"word": "sözünü",
+"start": 23.87,
+"end": 24.294
+},
+{
+"word": "kesme,",
+"start": 24.294,
+"end": 24.593
+},
+{
+"word": "öğüt",
+"start": 24.884,
+"end": 25.301
+},
+{
+"word": "vermeden",
+"start": 25.301,
+"end": 25.893
+},
+{
+"word": "dinle.",
+"start": 25.893,
+"end": 26.311
+},
+{
+"word": "Üç,",
+"start": 26.547,
+"end": 27.056
+},
+{
+"word": "konuşmak",
+"start": 27.293,
+"end": 27.711
+},
+{
+"word": "istemiyorsa",
+"start": 27.711,
+"end": 28.375
+},
+{
+"word": "zorlama,",
+"start": 28.375,
+"end": 28.793
+},
+{
+"word": "birlikte",
+"start": 29.147,
+"end": 29.541
+},
+{
+"word": "müzik",
+"start": 29.541,
+"end": 29.819
+},
+{
+"word": "dinleyin.",
+"start": 29.819,
+"end": 30.213
+},
+{
+"word": "Bin",
+"start": 30.45,
+"end": 30.641
+},
+{
+"word": "ergenle",
+"start": 30.641,
+"end": 31.107
+},
+{
+"word": "yapılan",
+"start": 31.107,
+"end": 31.573
+},
+{
+"word": "bir",
+"start": 31.573,
+"end": 31.764
+},
+{
+"word": "araştırmada,",
+"start": 31.764,
+"end": 32.504
+},
+{
+"word": "dikkatle",
+"start": 32.768,
+"end": 33.213
+},
+{
+"word": "dinlenen",
+"start": 33.213,
+"end": 33.659
+},
+{
+"word": "genç",
+"start": 33.659,
+"end": 33.842
+},
+{
+"word": "yeniden",
+"start": 33.842,
+"end": 34.287
+},
+{
+"word": "anlatmaya",
+"start": 34.287,
+"end": 34.864
+},
+{
+"word": "daha",
+"start": 34.864,
+"end": 35.178
+},
+{
+"word": "istekliydi.",
+"start": 35.178,
+"end": 35.755
+},
+{
+"word": "Araban",
+"start": 35.991,
+"end": 36.429
+},
+{
+"word": "yoksa",
+"start": 36.429,
+"end": 36.738
+},
+{
+"word": "da",
+"start": 36.738,
+"end": 36.918
+},
+{
+"word": "olur,",
+"start": 36.918,
+"end": 37.227
+},
+{
+"word": "birlikte",
+"start": 37.546,
+"end": 37.928
+},
+{
+"word": "yürümek",
+"start": 37.928,
+"end": 38.311
+},
+{
+"word": "ya",
+"start": 38.311,
+"end": 38.469
+},
+{
+"word": "da",
+"start": 38.469,
+"end": 38.626
+},
+{
+"word": "yemek",
+"start": 38.626,
+"end": 38.897
+},
+{
+"word": "yapmak",
+"start": 38.897,
+"end": 39.167
+},
+{
+"word": "da",
+"start": 39.167,
+"end": 39.324
+},
+{
+"word": "işe",
+"start": 39.324,
+"end": 39.595
+},
+{
+"word": "yarar.",
+"start": 39.595,
+"end": 39.865
+},
+{
+"word": "İçine",
+"start": 40.101,
+"end": 40.519
+},
+{
+"word": "kapanması",
+"start": 40.519,
+"end": 41.059
+},
+{
+"word": "seni",
+"start": 41.059,
+"end": 41.354
+},
+{
+"word": "endişelendiriyorsa",
+"start": 41.354,
+"end": 42.386
+},
+{
+"word": "çocuk",
+"start": 42.386,
+"end": 42.68
+},
+{
+"word": "doktoruna",
+"start": 42.68,
+"end": 43.221
+},
+{
+"word": "danış.",
+"start": 43.221,
+"end": 43.516
+},
+{
+"word": "Bunu,",
+"start": 43.752,
+"end": 43.843
+},
+{
+"word": "ilgilenecek",
+"start": 44.034,
+"end": 44.74
+},
+{
+"word": "bir",
+"start": 44.74,
+"end": 44.923
+},
+{
+"word": "tanıdığına",
+"start": 44.923,
+"end": 45.629
+},
+{
+"word": "gönder,",
+"start": 45.629,
+"end": 45.943
+},
+{
+"word": "o",
+"start": 46.17,
+"end": 46.305
+},
+{
+"word": "da",
+"start": 46.305,
+"end": 46.44
+},
+{
+"word": "öğrensin.",
+"start": 46.44,
+"end": 46.768
+}
+],
+"lines": [
+{
+"text": "Evde susan ergen neden arabada açılır?",
+"start": 0.045,
+"end": 1.573
+},
+{
+"text": "Eve gelince \"Neyin var?\" diyorsun, cevap hep aynı: \"Hiç.\"",
+"start": 1.81,
+"end": 5.872
+},
+{
+"text": "Arabada ise yan yana oturursunuz, göz göze gelmek zorunda kalmaz.",
+"start": 6.108,
+"end": 9.668
+},
+{
+"text": "Uzmanlara göre bu, zor konuları konuşmayı kolaylaştırabilir.",
+"start": 9.904,
+"end": 13.445
+},
+{
+"text": "Yüzündeki tepkiyi görmeyince anlatmaya devam etmesi de kolaylaşır.",
+"start": 13.681,
+"end": 17.446
+},
+{
+"text": "Bir, sorguya çekme, \"En zor kısmı neydi?\" gibi açık bir soru sor.",
+"start": 17.683,
+"end": 22.002
+},
+{
+"text": "İki, o anlatırken sözünü kesme, öğüt vermeden dinle.",
+"start": 22.238,
+"end": 26.311
+},
+{
+"text": "Üç, konuşmak istemiyorsa zorlama, birlikte müzik dinleyin.",
+"start": 26.547,
+"end": 30.213
+},
+{
+"text": "Bin ergenle yapılan bir araştırmada, dikkatle dinlenen genç yeniden anlatmaya daha istekliydi.",
+"start": 30.45,
+"end": 35.755
+},
+{
+"text": "Araban yoksa da olur, birlikte yürümek ya da yemek yapmak da işe yarar.",
+"start": 35.991,
+"end": 39.865
+},
+{
+"text": "İçine kapanması seni endişelendiriyorsa çocuk doktoruna danış.",
+"start": 40.101,
+"end": 43.516
+},
+{
+"text": "Bunu, ilgilenecek bir tanıdığına gönder, o da öğrensin.",
+"start": 43.752,
+"end": 46.768
+}
+],
+"duration": 47.004
+}
