@@ -1,0 +1,13 @@
+WhisperX hizalama (tr, ses: voice.ogg): 107 kelime, 12/12 satır ölçüldü, tahminle ortalama fark 0.15 sn, en büyük 0.95 sn
+00 tamam  skor 0.89  ort. fark 0.06 sn  en büyük 0.14 sn | Evde susan ergen neden arabada açılır?
+01 tamam  skor 0.83  ort. fark 0.50 sn  en büyük 0.95 sn | Eve gelince "Neyin var?" diyorsun, cevap hep aynı: "Hiç."
+02 tamam  skor 0.89  ort. fark 0.05 sn  en büyük 0.17 sn | Arabada ise yan yana oturursunuz, göz göze gelmek zorunda kalmaz.
+03 tamam  skor 0.93  ort. fark 0.11 sn  en büyük 0.34 sn | Uzmanlara göre bu, zor konuları konuşmayı kolaylaştırabilir.
+04 tamam  skor 0.94  ort. fark 0.18 sn  en büyük 0.35 sn | Yüzündeki tepkiyi görmeyince anlatmaya devam etmesi de kolaylaşır.
+05 tamam  skor 0.89  ort. fark 0.12 sn  en büyük 0.37 sn | Bir, sorguya çekme, "En zor kısmı neydi?" gibi açık bir soru sor.
+06 tamam  skor 0.94  ort. fark 0.20 sn  en büyük 0.35 sn | İki, o anlatırken sözünü kesme, öğüt vermeden dinle.
+07 tamam  skor 0.89  ort. fark 0.12 sn  en büyük 0.30 sn | Üç, konuşmak istemiyorsa zorlama, birlikte müzik dinleyin.
+08 tamam  skor 0.91  ort. fark 0.15 sn  en büyük 0.35 sn | Bin ergenle yapılan bir araştırmada, dikkatle dinlenen genç yeniden anlatmaya daha istekliydi.
+09 tamam  skor 0.93  ort. fark 0.10 sn  en büyük 0.32 sn | Araban yoksa da olur, birlikte yürümek ya da yemek yapmak da işe yarar.
+10 tamam  skor 0.89  ort. fark 0.11 sn  en büyük 0.30 sn | İçine kapanması seni endişelendiriyorsa çocuk doktoruna danış.
+11 tamam  skor 0.92  ort. fark 0.16 sn  en büyük 0.40 sn | Bunu, ilgilenecek bir tanıdığına gönder, o da öğrensin.
