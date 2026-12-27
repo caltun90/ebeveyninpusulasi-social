@@ -389,5 +389,25 @@
   "video": "videos/2026-12-26-baba-oyunu-dikey.mp4",
   "muzik": "MusicBox (Bigvegie, CC0)",
   "dueAt": "2026-12-26T20:30:00+03:00"
+ },
+ {
+  "date": "2026-12-27",
+  "slug": "ergen-araba",
+  "format": "Bunu bilmiyordum",
+  "yas_grubu": "ergen",
+  "konu": "Evde susan ergen neden arabada daha kolay konuşur, nasıl konuşulur? (açık soru, öğütsüz dinleme, zorlamama)",
+  "baslik": "Evde susan ergen neden arabada açılır?",
+  "kaynaklar": [
+   "HHS Office of Population Affairs: Conversation Tools",
+   "Cleveland Clinic: How to talk to your teen",
+   "Children's Mercy: Getting teens to talk",
+   "Reading Üniversitesi (2021): Weinstein, Huo ve Itzchakov"
+  ],
+  "sure_sn": 47.4,
+  "instagram_post": "6b30f21e7ef1858d850e7e49",
+  "tiktok_post": "6b30f21ecd21efd2628496d2",
+  "video": "videos/2026-12-27-ergen-araba-dikey.mp4",
+  "muzik": "the sun rises and sets (selfdestructbutton, CC0)",
+  "dueAt": "2026-12-27T20:30:00+03:00"
  }
 ]
