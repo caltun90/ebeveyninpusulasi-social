@@ -1,0 +1,648 @@
+{
+"words": [
+{
+"word": "\"Oyuncağını",
+"start": 0.04,
+"end": 0.424
+},
+{
+"word": "paylaş\"",
+"start": 0.444,
+"end": 0.848
+},
+{
+"word": "deme,",
+"start": 1.01,
+"end": 1.212
+},
+{
+"word": "bunu",
+"start": 1.515,
+"end": 1.657
+},
+{
+"word": "söyle.",
+"start": 1.677,
+"end": 1.899
+},
+{
+"word": "Arkadaşı",
+"start": 2.236,
+"end": 2.697
+},
+{
+"word": "ağlıyor,",
+"start": 2.817,
+"end": 3.258
+},
+{
+"word": "sen",
+"start": 3.478,
+"end": 3.679
+},
+{
+"word": "mahcupsun,",
+"start": 3.739,
+"end": 4.34
+},
+{
+"word": "o",
+"start": 4.68,
+"end": 4.761
+},
+{
+"word": "ise",
+"start": 4.781,
+"end": 5.001
+},
+{
+"word": "tavşanına",
+"start": 5.041,
+"end": 5.582
+},
+{
+"word": "sımsıkı",
+"start": 5.642,
+"end": 6.123
+},
+{
+"word": "sarılmış.",
+"start": 6.143,
+"end": 6.684
+},
+{
+"word": "Bu",
+"start": 6.92,
+"end": 7.001
+},
+{
+"word": "bencillik",
+"start": 7.041,
+"end": 7.522
+},
+{
+"word": "değil,",
+"start": 7.563,
+"end": 7.823
+},
+{
+"word": "paylaşmayı",
+"start": 8.145,
+"end": 8.686
+},
+{
+"word": "henüz",
+"start": 8.707,
+"end": 9.008
+},
+{
+"word": "öğreniyor.",
+"start": 9.068,
+"end": 9.509
+},
+{
+"word": "Uzmanlara",
+"start": 9.866,
+"end": 10.327
+},
+{
+"word": "göre",
+"start": 10.367,
+"end": 10.568
+},
+{
+"word": "bu",
+"start": 10.628,
+"end": 10.688
+},
+{
+"word": "beceri,",
+"start": 10.728,
+"end": 11.169
+},
+{
+"word": "üç",
+"start": 11.47,
+"end": 11.59
+},
+{
+"word": "buçuk",
+"start": 11.63,
+"end": 11.871
+},
+{
+"word": "ile",
+"start": 11.891,
+"end": 12.031
+},
+{
+"word": "dört",
+"start": 12.071,
+"end": 12.292
+},
+{
+"word": "yaş",
+"start": 12.332,
+"end": 12.472
+},
+{
+"word": "arasında",
+"start": 12.512,
+"end": 12.873
+},
+{
+"word": "gelişir.",
+"start": 12.913,
+"end": 13.274
+},
+{
+"word": "Cornell",
+"start": 13.59,
+"end": 13.911
+},
+{
+"word": "Üniversitesi,",
+"start": 13.952,
+"end": 14.654
+},
+{
+"word": "üç",
+"start": 14.955,
+"end": 15.055
+},
+{
+"word": "ile",
+"start": 15.096,
+"end": 15.236
+},
+{
+"word": "beş",
+"start": 15.276,
+"end": 15.437
+},
+{
+"word": "yaş",
+"start": 15.457,
+"end": 15.597
+},
+{
+"word": "arası",
+"start": 15.637,
+"end": 15.878
+},
+{
+"word": "çocuklarla",
+"start": 15.898,
+"end": 16.38
+},
+{
+"word": "bir",
+"start": 16.42,
+"end": 16.48
+},
+{
+"word": "deney",
+"start": 16.52,
+"end": 16.781
+},
+{
+"word": "yaptı.",
+"start": 16.801,
+"end": 17.143
+},
+{
+"word": "Çıkartmasını",
+"start": 17.42,
+"end": 18.043
+},
+{
+"word": "kendi",
+"start": 18.063,
+"end": 18.364
+},
+{
+"word": "isteğiyle",
+"start": 18.424,
+"end": 18.866
+},
+{
+"word": "veren",
+"start": 18.906,
+"end": 19.167
+},
+{
+"word": "çocuklar,",
+"start": 19.207,
+"end": 19.689
+},
+{
+"word": "sonra",
+"start": 19.95,
+"end": 20.211
+},
+{
+"word": "da",
+"start": 20.251,
+"end": 20.331
+},
+{
+"word": "daha",
+"start": 20.371,
+"end": 20.552
+},
+{
+"word": "çok",
+"start": 20.592,
+"end": 20.753
+},
+{
+"word": "paylaştı.",
+"start": 20.773,
+"end": 21.234
+},
+{
+"word": "Paylaşmak",
+"start": 21.531,
+"end": 22.012
+},
+{
+"word": "zorunda",
+"start": 22.052,
+"end": 22.373
+},
+{
+"word": "bırakılanlarsa",
+"start": 22.413,
+"end": 23.254
+},
+{
+"word": "daha",
+"start": 23.434,
+"end": 23.615
+},
+{
+"word": "az",
+"start": 23.675,
+"end": 23.795
+},
+{
+"word": "paylaştı.",
+"start": 23.835,
+"end": 24.276
+},
+{
+"word": "Onun",
+"start": 24.613,
+"end": 24.794
+},
+{
+"word": "yerine",
+"start": 24.834,
+"end": 25.116
+},
+{
+"word": "şunu",
+"start": 25.156,
+"end": 25.377
+},
+{
+"word": "söyle:",
+"start": 25.397,
+"end": 25.698
+},
+{
+"word": "\"İşin",
+"start": 25.718,
+"end": 26.502
+},
+{
+"word": "bitince",
+"start": 26.542,
+"end": 26.904
+},
+{
+"word": "sıra",
+"start": 26.984,
+"end": 27.245
+},
+{
+"word": "arkadaşında.\"",
+"start": 27.285,
+"end": 27.928
+},
+{
+"word": "Bir,",
+"start": 28.285,
+"end": 28.465
+},
+{
+"word": "acele",
+"start": 28.906,
+"end": 29.147
+},
+{
+"word": "ettirme,",
+"start": 29.207,
+"end": 29.607
+},
+{
+"word": "oyununa",
+"start": 30.068,
+"end": 30.428
+},
+{
+"word": "doysun,",
+"start": 30.469,
+"end": 30.909
+},
+{
+"word": "sonra",
+"start": 31.27,
+"end": 31.55
+},
+{
+"word": "versin.",
+"start": 31.57,
+"end": 31.931
+},
+{
+"word": "İki,",
+"start": 32.269,
+"end": 32.53
+},
+{
+"word": "bekleyen",
+"start": 32.55,
+"end": 33.294
+},
+{
+"word": "çocuğu",
+"start": 33.334,
+"end": 33.635
+},
+{
+"word": "da",
+"start": 33.656,
+"end": 33.736
+},
+{
+"word": "gör:",
+"start": 33.776,
+"end": 33.977
+},
+{
+"word": "\"Beklemek",
+"start": 34.017,
+"end": 34.842
+},
+{
+"word": "zor,",
+"start": 34.882,
+"end": 35.163
+},
+{
+"word": "biliyorum.\"",
+"start": 35.183,
+"end": 35.726
+},
+{
+"word": "Üç,",
+"start": 36.104,
+"end": 36.325
+},
+{
+"word": "süre",
+"start": 36.767,
+"end": 36.967
+},
+{
+"word": "gerekiyorsa",
+"start": 37.008,
+"end": 37.57
+},
+{
+"word": "zamanlayıcı",
+"start": 37.59,
+"end": 38.173
+},
+{
+"word": "kur,",
+"start": 38.193,
+"end": 38.374
+},
+{
+"word": "sıranın",
+"start": 38.796,
+"end": 39.137
+},
+{
+"word": "değiştiğini",
+"start": 39.178,
+"end": 39.72
+},
+{
+"word": "zil",
+"start": 39.76,
+"end": 39.961
+},
+{
+"word": "söylesin.",
+"start": 39.981,
+"end": 40.423
+},
+{
+"word": "Misafir",
+"start": 40.76,
+"end": 41.162
+},
+{
+"word": "gelmeden",
+"start": 41.203,
+"end": 41.625
+},
+{
+"word": "önce,",
+"start": 41.665,
+"end": 41.926
+},
+{
+"word": "en",
+"start": 42.107,
+"end": 42.207
+},
+{
+"word": "sevdiği",
+"start": 42.268,
+"end": 42.609
+},
+{
+"word": "oyuncağı",
+"start": 42.67,
+"end": 43.051
+},
+{
+"word": "birlikte",
+"start": 43.092,
+"end": 43.453
+},
+{
+"word": "kaldırın.",
+"start": 43.494,
+"end": 43.875
+},
+{
+"word": "Kendiliğinden",
+"start": 44.152,
+"end": 44.736
+},
+{
+"word": "paylaşınca",
+"start": 44.756,
+"end": 45.299
+},
+{
+"word": "da",
+"start": 45.339,
+"end": 45.44
+},
+{
+"word": "bunu",
+"start": 45.5,
+"end": 45.681
+},
+{
+"word": "fark",
+"start": 45.701,
+"end": 46.003
+},
+{
+"word": "et",
+"start": 46.043,
+"end": 46.184
+},
+{
+"word": "ve",
+"start": 46.244,
+"end": 46.324
+},
+{
+"word": "söyle.",
+"start": 46.365,
+"end": 46.646
+},
+{
+"word": "Bunu,",
+"start": 46.963,
+"end": 47.184
+},
+{
+"word": "ilgilenecek",
+"start": 47.345,
+"end": 47.867
+},
+{
+"word": "bir",
+"start": 47.887,
+"end": 47.967
+},
+{
+"word": "tanıdığına",
+"start": 47.988,
+"end": 48.429
+},
+{
+"word": "gönder,",
+"start": 48.469,
+"end": 48.831
+},
+{
+"word": "o",
+"start": 49.132,
+"end": 49.172
+},
+{
+"word": "da",
+"start": 49.212,
+"end": 49.293
+},
+{
+"word": "öğrensin.",
+"start": 49.333,
+"end": 49.795
+}
+],
+"lines": [
+{
+"text": "\"Oyuncağını paylaş\" deme, bunu söyle.",
+"start": 0.045,
+"end": 1.92
+},
+{
+"text": "Arkadaşı ağlıyor, sen mahcupsun, o ise tavşanına sımsıkı sarılmış.",
+"start": 2.156,
+"end": 6.684
+},
+{
+"text": "Bu bencillik değil, paylaşmayı henüz öğreniyor.",
+"start": 6.92,
+"end": 9.61
+},
+{
+"text": "Uzmanlara göre bu beceri, üç buçuk ile dört yaş arasında gelişir.",
+"start": 9.846,
+"end": 13.354
+},
+{
+"text": "Cornell Üniversitesi, üç ile beş yaş arası çocuklarla bir deney yaptı.",
+"start": 13.59,
+"end": 17.163
+},
+{
+"text": "Çıkartmasını kendi isteğiyle veren çocuklar, sonra da daha çok paylaştı.",
+"start": 17.4,
+"end": 21.315
+},
+{
+"text": "Paylaşmak zorunda bırakılanlarsa daha az paylaştı.",
+"start": 21.551,
+"end": 24.356
+},
+{
+"text": "Onun yerine şunu söyle: \"İşin bitince sıra arkadaşında.\"",
+"start": 24.593,
+"end": 28.009
+},
+{
+"text": "Bir, acele ettirme, oyununa doysun, sonra versin.",
+"start": 28.245,
+"end": 32.011
+},
+{
+"text": "İki, bekleyen çocuğu da gör: \"Beklemek zor, biliyorum.\"",
+"start": 32.248,
+"end": 35.827
+},
+{
+"text": "Üç, süre gerekiyorsa zamanlayıcı kur, sıranın değiştiğini zil söylesin.",
+"start": 36.063,
+"end": 40.504
+},
+{
+"text": "Misafir gelmeden önce, en sevdiği oyuncağı birlikte kaldırın.",
+"start": 40.74,
+"end": 43.916
+},
+{
+"text": "Kendiliğinden paylaşınca da bunu fark et ve söyle.",
+"start": 44.152,
+"end": 46.707
+},
+{
+"text": "Bunu, ilgilenecek bir tanıdığına gönder, o da öğrensin.",
+"start": 46.943,
+"end": 49.755
+}
+],
+"duration": 49.991,
+"hizalama": "whisperx-tr"
+}

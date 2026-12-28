@@ -1,0 +1,15 @@
+WhisperX hizalama (tr, ses: voice.ogg): 114 kelime, 14/14 satır ölçüldü, tahminle ortalama fark 0.06 sn, en büyük 0.60 sn
+00 tamam  skor 0.90  ort. fark 0.07 sn  en büyük 0.20 sn | "Oyuncağını paylaş" deme, bunu söyle.
+01 tamam  skor 0.93  ort. fark 0.07 sn  en büyük 0.13 sn | Arkadaşı ağlıyor, sen mahcupsun, o ise tavşanına sımsıkı sarılmış.
+02 tamam  skor 0.92  ort. fark 0.03 sn  en büyük 0.07 sn | Bu bencillik değil, paylaşmayı henüz öğreniyor.
+03 tamam  skor 0.92  ort. fark 0.03 sn  en büyük 0.09 sn | Uzmanlara göre bu beceri, üç buçuk ile dört yaş arasında gelişir.
+04 tamam  skor 0.88  ort. fark 0.06 sn  en büyük 0.12 sn | Cornell Üniversitesi, üç ile beş yaş arası çocuklarla bir deney yaptı.
+05 tamam  skor 0.89  ort. fark 0.04 sn  en büyük 0.12 sn | Çıkartmasını kendi isteğiyle veren çocuklar, sonra da daha çok paylaştı.
+06 tamam  skor 0.92  ort. fark 0.04 sn  en büyük 0.07 sn | Paylaşmak zorunda bırakılanlarsa daha az paylaştı.
+07 tamam  skor 0.96  ort. fark 0.11 sn  en büyük 0.60 sn | Onun yerine şunu söyle: "İşin bitince sıra arkadaşında."
+08 tamam  skor 0.89  ort. fark 0.05 sn  en büyük 0.12 sn | Bir, acele ettirme, oyununa doysun, sonra versin.
+09 tamam  skor 0.85  ort. fark 0.15 sn  en büyük 0.47 sn | İki, bekleyen çocuğu da gör: "Beklemek zor, biliyorum."
+10 tamam  skor 0.90  ort. fark 0.04 sn  en büyük 0.13 sn | Üç, süre gerekiyorsa zamanlayıcı kur, sıranın değiştiğini zil söylesin.
+11 tamam  skor 0.86  ort. fark 0.03 sn  en büyük 0.05 sn | Misafir gelmeden önce, en sevdiği oyuncağı birlikte kaldırın.
+12 tamam  skor 0.93  ort. fark 0.05 sn  en büyük 0.17 sn | Kendiliğinden paylaşınca da bunu fark et ve söyle.
+13 tamam  skor 0.93  ort. fark 0.04 sn  en büyük 0.11 sn | Bunu, ilgilenecek bir tanıdığına gönder, o da öğrensin.
