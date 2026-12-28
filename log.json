@@ -409,5 +409,26 @@
   "video": "videos/2026-12-27-ergen-araba-dikey.mp4",
   "muzik": "the sun rises and sets (selfdestructbutton, CC0)",
   "dueAt": "2026-12-27T20:30:00+03:00"
+ },
+ {
+  "date": "2026-12-28",
+  "slug": "paylas",
+  "format": "Bunu söyleme, bunu söyle",
+  "yas_grubu": "3-6",
+  "konu": "Oyuncağını vermek istemeyen çocuğa \"paylaş\" demek yerine ne denir? (sıra, bekleyeni görme, zamanlayıcı)",
+  "baslik": "\"Oyuncağını paylaş\" deme, bunu söyle.",
+  "kaynaklar": [
+   "Zero to Three: Helping Young Children With Sharing",
+   "Cornell Üniversitesi (2013): Chernyak ve Kushnir, Psychological Science",
+   "Cleveland Clinic: How to teach sharing",
+   "AAP healthychildren.org: Social Development in Preschoolers",
+   "Raising Children Network: Sharing"
+  ],
+  "sure_sn": 50.4,
+  "instagram_post": "6b3243e0292e10551fd4d9e7",
+  "tiktok_post": "6b3243e1292e10551fd4d9ef",
+  "video": "videos/2026-12-28-paylas-dikey.mp4",
+  "muzik": "Piano loops 136 octave long loop 120 bpm (josefpres, CC0)",
+  "dueAt": "2026-12-28T20:30:00+03:00"
  }
 ]
