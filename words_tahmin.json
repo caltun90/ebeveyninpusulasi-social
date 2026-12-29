@@ -1,0 +1,632 @@
+{
+"words": [
+{
+"word": "İlk",
+"start": 0.045,
+"end": 0.166
+},
+{
+"word": "yalanı",
+"start": 0.166,
+"end": 0.459
+},
+{
+"word": "söyledi",
+"start": 0.459,
+"end": 0.752
+},
+{
+"word": "diye",
+"start": 0.752,
+"end": 0.959
+},
+{
+"word": "panik",
+"start": 0.959,
+"end": 1.166
+},
+{
+"word": "yapma.",
+"start": 1.166,
+"end": 1.373
+},
+{
+"word": "Süt",
+"start": 1.609,
+"end": 2.044
+},
+{
+"word": "yere",
+"start": 2.044,
+"end": 2.79
+},
+{
+"word": "dökülmüş,",
+"start": 2.79,
+"end": 3.846
+},
+{
+"word": "bardak",
+"start": 4.291,
+"end": 4.453
+},
+{
+"word": "devrilmiş,",
+"start": 4.453,
+"end": 4.682
+},
+{
+"word": "o",
+"start": 4.982,
+"end": 5.09
+},
+{
+"word": "ise",
+"start": 5.09,
+"end": 5.276
+},
+{
+"word": "\"Ben",
+"start": 5.276,
+"end": 5.384
+},
+{
+"word": "yapmadım.\"",
+"start": 5.384,
+"end": 5.647
+},
+{
+"word": "diyor.",
+"start": 5.647,
+"end": 5.833
+},
+{
+"word": "Kızmadan",
+"start": 6.069,
+"end": 6.433
+},
+{
+"word": "önce",
+"start": 6.433,
+"end": 6.69
+},
+{
+"word": "şunu",
+"start": 6.69,
+"end": 6.947
+},
+{
+"word": "bil:",
+"start": 6.947,
+"end": 7.097
+},
+{
+"word": "bu",
+"start": 7.606,
+"end": 7.822
+},
+{
+"word": "yaşlarda",
+"start": 7.822,
+"end": 8.347
+},
+{
+"word": "yalan",
+"start": 8.347,
+"end": 8.718
+},
+{
+"word": "çok",
+"start": 8.718,
+"end": 8.934
+},
+{
+"word": "yaygın.",
+"start": 8.934,
+"end": 9.305
+},
+{
+"word": "Bir",
+"start": 9.541,
+"end": 10.228
+},
+{
+"word": "deneyde,",
+"start": 10.228,
+"end": 11.896
+},
+{
+"word": "üç",
+"start": 12.432,
+"end": 12.531
+},
+{
+"word": "ile",
+"start": 12.531,
+"end": 12.7
+},
+{
+"word": "beş",
+"start": 12.7,
+"end": 12.799
+},
+{
+"word": "yaş",
+"start": 12.799,
+"end": 12.898
+},
+{
+"word": "arası",
+"start": 12.898,
+"end": 13.137
+},
+{
+"word": "çocuklara",
+"start": 13.137,
+"end": 13.448
+},
+{
+"word": "\"Bu",
+"start": 13.448,
+"end": 13.546
+},
+{
+"word": "bardağı",
+"start": 13.546,
+"end": 13.786
+},
+{
+"word": "kaldırma.\"",
+"start": 13.786,
+"end": 14.026
+},
+{
+"word": "dediler.",
+"start": 14.026,
+"end": 14.266
+},
+{
+"word": "Gizlice",
+"start": 14.502,
+"end": 14.922
+},
+{
+"word": "kaldıran",
+"start": 14.922,
+"end": 15.342
+},
+{
+"word": "beş",
+"start": 15.342,
+"end": 15.515
+},
+{
+"word": "yaşındakilerin",
+"start": 15.515,
+"end": 16.305
+},
+{
+"word": "çoğu,",
+"start": 16.305,
+"end": 16.602
+},
+{
+"word": "\"Ben",
+"start": 17.02,
+"end": 17.25
+},
+{
+"word": "kaldırmadım.\"",
+"start": 17.25,
+"end": 17.974
+},
+{
+"word": "dedi.",
+"start": 17.974,
+"end": 18.369
+},
+{
+"word": "Çünkü",
+"start": 18.605,
+"end": 18.903
+},
+{
+"word": "yalan",
+"start": 18.903,
+"end": 19.201
+},
+{
+"word": "söylemek,",
+"start": 19.201,
+"end": 19.623
+},
+{
+"word": "karşındakinin",
+"start": 19.914,
+"end": 20.535
+},
+{
+"word": "ne",
+"start": 20.535,
+"end": 20.696
+},
+{
+"word": "bildiğini",
+"start": 20.696,
+"end": 21.201
+},
+{
+"word": "düşünebilmeyi",
+"start": 21.201,
+"end": 21.937
+},
+{
+"word": "gerektirir.",
+"start": 21.937,
+"end": 22.442
+},
+{
+"word": "Yani",
+"start": 22.679,
+"end": 22.975
+},
+{
+"word": "zihni",
+"start": 22.975,
+"end": 23.272
+},
+{
+"word": "gelişiyor,",
+"start": 23.272,
+"end": 23.815
+},
+{
+"word": "dürüstlüğü",
+"start": 24.306,
+"end": 24.846
+},
+{
+"word": "ise",
+"start": 24.846,
+"end": 25.141
+},
+{
+"word": "seninle",
+"start": 25.141,
+"end": 25.559
+},
+{
+"word": "öğrenecek.",
+"start": 25.559,
+"end": 26.099
+},
+{
+"word": "Bir,",
+"start": 26.336,
+"end": 26.554
+},
+{
+"word": "cevabını",
+"start": 27.19,
+"end": 27.735
+},
+{
+"word": "bildiğin",
+"start": 27.735,
+"end": 28.156
+},
+{
+"word": "soruyla",
+"start": 28.156,
+"end": 28.577
+},
+{
+"word": "onu",
+"start": 28.577,
+"end": 28.874
+},
+{
+"word": "köşeye",
+"start": 28.874,
+"end": 29.295
+},
+{
+"word": "sıkıştırma.",
+"start": 29.295,
+"end": 29.84
+},
+{
+"word": "\"Sen",
+"start": 30.076,
+"end": 30.307
+},
+{
+"word": "mi",
+"start": 30.307,
+"end": 30.538
+},
+{
+"word": "döktün?\"",
+"start": 30.538,
+"end": 30.934
+},
+{
+"word": "yerine,",
+"start": 30.934,
+"end": 31.494
+},
+{
+"word": "\"Süt",
+"start": 32.085,
+"end": 32.642
+},
+{
+"word": "dökülmüş,",
+"start": 32.642,
+"end": 33.994
+},
+{
+"word": "gel",
+"start": 34.312,
+"end": 34.331
+},
+{
+"word": "birlikte",
+"start": 34.331,
+"end": 34.377
+},
+{
+"word": "silelim.\"",
+"start": 34.377,
+"end": 34.422
+},
+{
+"word": "de.",
+"start": 34.422,
+"end": 34.441
+},
+{
+"word": "İki,",
+"start": 34.678,
+"end": 34.896
+},
+{
+"word": "doğruyu",
+"start": 35.623,
+"end": 36.062
+},
+{
+"word": "söylediğinde,",
+"start": 36.062,
+"end": 36.759
+},
+{
+"word": "önce",
+"start": 36.987,
+"end": 37.255
+},
+{
+"word": "bunun",
+"start": 37.255,
+"end": 37.523
+},
+{
+"word": "için",
+"start": 37.523,
+"end": 37.791
+},
+{
+"word": "teşekkür",
+"start": 37.791,
+"end": 38.171
+},
+{
+"word": "et.",
+"start": 38.171,
+"end": 38.327
+},
+{
+"word": "Üç,",
+"start": 38.563,
+"end": 38.772
+},
+{
+"word": "ona",
+"start": 39.391,
+"end": 39.662
+},
+{
+"word": "yalancı",
+"start": 39.662,
+"end": 40.046
+},
+{
+"word": "deme,",
+"start": 40.046,
+"end": 40.318
+},
+{
+"word": "çünkü",
+"start": 40.681,
+"end": 40.928
+},
+{
+"word": "buna",
+"start": 40.928,
+"end": 41.174
+},
+{
+"word": "kendisi",
+"start": 41.174,
+"end": 41.524
+},
+{
+"word": "de",
+"start": 41.524,
+"end": 41.667
+},
+{
+"word": "inanabilir.",
+"start": 41.667,
+"end": 42.222
+},
+{
+"word": "Yalanlar",
+"start": 42.458,
+"end": 42.93
+},
+{
+"word": "sürekli",
+"start": 42.93,
+"end": 43.401
+},
+{
+"word": "hâle",
+"start": 43.401,
+"end": 43.734
+},
+{
+"word": "geldiyse",
+"start": 43.734,
+"end": 44.206
+},
+{
+"word": "ve",
+"start": 44.206,
+"end": 44.4
+},
+{
+"word": "endişen",
+"start": 44.4,
+"end": 44.871
+},
+{
+"word": "varsa,",
+"start": 44.871,
+"end": 45.204
+},
+{
+"word": "çocuk",
+"start": 45.477,
+"end": 45.741
+},
+{
+"word": "doktoruna",
+"start": 45.741,
+"end": 46.227
+},
+{
+"word": "danış.",
+"start": 46.227,
+"end": 46.492
+},
+{
+"word": "Bunu,",
+"start": 46.728,
+"end": 47.019
+},
+{
+"word": "ilgilenecek",
+"start": 47.301,
+"end": 47.89
+},
+{
+"word": "bir",
+"start": 47.89,
+"end": 48.042
+},
+{
+"word": "tanıdığına",
+"start": 48.042,
+"end": 48.63
+},
+{
+"word": "gönder,",
+"start": 48.63,
+"end": 48.892
+},
+{
+"word": "o",
+"start": 49.201,
+"end": 49.343
+},
+{
+"word": "da",
+"start": 49.343,
+"end": 49.485
+},
+{
+"word": "öğrensin.",
+"start": 49.485,
+"end": 49.829
+}
+],
+"lines": [
+{
+"text": "İlk yalanı söyledi diye panik yapma.",
+"start": 0.045,
+"end": 1.373
+},
+{
+"text": "Süt yere dökülmüş, bardak devrilmiş, o ise \"Ben yapmadım.\" diyor.",
+"start": 1.609,
+"end": 5.833
+},
+{
+"text": "Kızmadan önce şunu bil: bu yaşlarda yalan çok yaygın.",
+"start": 6.069,
+"end": 9.305
+},
+{
+"text": "Bir deneyde, üç ile beş yaş arası çocuklara \"Bu bardağı kaldırma.\" dediler.",
+"start": 9.541,
+"end": 14.266
+},
+{
+"text": "Gizlice kaldıran beş yaşındakilerin çoğu, \"Ben kaldırmadım.\" dedi.",
+"start": 14.502,
+"end": 18.369
+},
+{
+"text": "Çünkü yalan söylemek, karşındakinin ne bildiğini düşünebilmeyi gerektirir.",
+"start": 18.605,
+"end": 22.442
+},
+{
+"text": "Yani zihni gelişiyor, dürüstlüğü ise seninle öğrenecek.",
+"start": 22.679,
+"end": 26.099
+},
+{
+"text": "Bir, cevabını bildiğin soruyla onu köşeye sıkıştırma.",
+"start": 26.336,
+"end": 29.84
+},
+{
+"text": "\"Sen mi döktün?\" yerine, \"Süt dökülmüş, gel birlikte silelim.\" de.",
+"start": 30.076,
+"end": 34.441
+},
+{
+"text": "İki, doğruyu söylediğinde, önce bunun için teşekkür et.",
+"start": 34.678,
+"end": 38.327
+},
+{
+"text": "Üç, ona yalancı deme, çünkü buna kendisi de inanabilir.",
+"start": 38.563,
+"end": 42.222
+},
+{
+"text": "Yalanlar sürekli hâle geldiyse ve endişen varsa, çocuk doktoruna danış.",
+"start": 42.458,
+"end": 46.492
+},
+{
+"text": "Bunu, ilgilenecek bir tanıdığına gönder, o da öğrensin.",
+"start": 46.728,
+"end": 49.829
+}
+],
+"duration": 50.066
+}

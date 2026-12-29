@@ -1,0 +1,14 @@
+WhisperX hizalama (tr, ses: voice.ogg): 112 kelime, 13/13 satır ölçüldü, tahminle ortalama fark 0.26 sn, en büyük 1.95 sn
+00 tamam  skor 0.70  ort. fark 0.04 sn  en büyük 0.09 sn | İlk yalanı söyledi diye panik yapma.
+01 tamam  skor 0.91  ort. fark 0.53 sn  en büyük 1.42 sn | Süt yere dökülmüş, bardak devrilmiş, o ise "Ben yapmadım." diyor.
+02 tamam  skor 0.91  ort. fark 0.06 sn  en büyük 0.12 sn | Kızmadan önce şunu bil: bu yaşlarda yalan çok yaygın.
+03 tamam  skor 0.91  ort. fark 1.25 sn  en büyük 1.95 sn | Bir deneyde, üç ile beş yaş arası çocuklara "Bu bardağı kaldırma." dediler.
+04 tamam  skor 0.90  ort. fark 0.11 sn  en büyük 0.45 sn | Gizlice kaldıran beş yaşındakilerin çoğu, "Ben kaldırmadım." dedi.
+05 tamam  skor 0.90  ort. fark 0.03 sn  en büyük 0.08 sn | Çünkü yalan söylemek, karşındakinin ne bildiğini düşünebilmeyi gerektirir.
+06 tamam  skor 0.87  ort. fark 0.04 sn  en büyük 0.11 sn | Yani zihni gelişiyor, dürüstlüğü ise seninle öğrenecek.
+07 tamam  skor 0.89  ort. fark 0.04 sn  en büyük 0.09 sn | Bir, cevabını bildiğin soruyla onu köşeye sıkıştırma.
+08 tamam  skor 0.86  ort. fark 0.37 sn  en büyük 1.17 sn | "Sen mi döktün?" yerine, "Süt dökülmüş, gel birlikte silelim." de.
+09 tamam  skor 0.89  ort. fark 0.16 sn  en büyük 0.70 sn | İki, doğruyu söylediğinde, önce bunun için teşekkür et.
+10 tamam  skor 0.92  ort. fark 0.03 sn  en büyük 0.05 sn | Üç, ona yalancı deme, çünkü buna kendisi de inanabilir.
+11 tamam  skor 0.90  ort. fark 0.03 sn  en büyük 0.07 sn | Yalanlar sürekli hâle geldiyse ve endişen varsa, çocuk doktoruna danış.
+12 tamam  skor 0.93  ort. fark 0.04 sn  en büyük 0.09 sn | Bunu, ilgilenecek bir tanıdığına gönder, o da öğrensin.
