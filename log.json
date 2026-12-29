@@ -430,5 +430,27 @@
   "video": "videos/2026-12-28-paylas-dikey.mp4",
   "muzik": "Piano loops 136 octave long loop 120 bpm (josefpres, CC0)",
   "dueAt": "2026-12-28T20:30:00+03:00"
+ },
+ {
+  "date": "2026-12-29",
+  "slug": "ilk-yalan",
+  "format": "Bu normal mi?",
+  "yas_grubu": "3-6",
+  "konu": "Okul öncesi çocuğun yalan söylemesi normal mi, ne yapmalı?",
+  "baslik": "İlk yalanı söyledi diye panik yapma.",
+  "kaynaklar": [
+   "AAP healthychildren.org: When Children Lie",
+   "Raising Children Network: Lies",
+   "Evans, Xu ve Lee (2011), Developmental Psychology",
+   "Talwar ve Lee (2008), Child Development",
+   "APA Monitor (2008)",
+   "APS (2014): Lee ve ark., Psychological Science"
+  ],
+  "sure_sn": 50.5,
+  "instagram_post": "6b3393696683054c81e4b9da",
+  "tiktok_post": "6b339369ac03a6e03cec7da2",
+  "video": "videos/2026-12-29-ilk-yalan-dikey.mp4",
+  "muzik": "Piano loops 091 octave down long loop 120 bpm (josefpres, CC0)",
+  "dueAt": "2026-12-29T20:30:00+03:00"
  }
 ]
