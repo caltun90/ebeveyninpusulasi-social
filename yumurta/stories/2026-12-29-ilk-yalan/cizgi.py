@@ -217,7 +217,7 @@ def kur(s):
         'kartlar': [(W('bu', 1) - .1, c[3] - .05, 'Bu yaşlarda', 'yalan çok yaygın', .2),
                     (c[3] + .05, c[4] - .05, 'Kaynak', 'Evans, Xu ve Lee, 2011', .2),
                     (W('beş', 2) - .1, c[5] - .05, "%87'si gizledi", 'kaldıran 5 yaşındakiler', .2),
-                    (c[5] + .05, c[6] - .05, 'Yalan söylemek', 'karşındakini düşünmeyi gerektirir', .2),
+                    (c[5] + .05, c[6] - .05, 'Yalan söylemek', 'zihinsel bir beceri ister', .2),
                     (c[6] + .05, c[7] - .05, 'Zihni gelişiyor', 'dürüstlüğü seninle öğrenir', .2),
                     (c[7] + .05, c[8] - .05, '1. Köşeye sıkıştırma', 'cevabını bildiğin soruyla', .2),
                     (W('süt', 2) - .1, c[9] - .05, '"Süt dökülmüş,', 'gel birlikte silelim."', .2),
