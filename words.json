@@ -1,0 +1,668 @@
+{
+"words": [
+{
+"word": "\"Biz",
+"start": 0.02,
+"end": 0.181
+},
+{
+"word": "bir",
+"start": 0.221,
+"end": 0.341
+},
+{
+"word": "yaşında",
+"start": 0.361,
+"end": 0.622
+},
+{
+"word": "bezi",
+"start": 0.642,
+"end": 0.783
+},
+{
+"word": "bıraktırdık.\"",
+"start": 0.803,
+"end": 1.205
+},
+{
+"word": "Bunu",
+"start": 1.482,
+"end": 1.682
+},
+{
+"word": "duyunca,",
+"start": 1.703,
+"end": 2.143
+},
+{
+"word": "\"Acaba",
+"start": 2.163,
+"end": 2.824
+},
+{
+"word": "geç",
+"start": 2.905,
+"end": 3.125
+},
+{
+"word": "mi",
+"start": 3.165,
+"end": 3.225
+},
+{
+"word": "kaldım?\"",
+"start": 3.265,
+"end": 3.606
+},
+{
+"word": "diye",
+"start": 3.626,
+"end": 3.766
+},
+{
+"word": "düşünmüş",
+"start": 3.786,
+"end": 4.167
+},
+{
+"word": "olabilirsin.",
+"start": 4.207,
+"end": 4.708
+},
+{
+"word": "İçin",
+"start": 5.025,
+"end": 5.246
+},
+{
+"word": "rahat",
+"start": 5.286,
+"end": 5.606
+},
+{
+"word": "olsun,",
+"start": 5.667,
+"end": 5.987
+},
+{
+"word": "çünkü",
+"start": 6.007,
+"end": 6.428
+},
+{
+"word": "bir",
+"start": 6.468,
+"end": 6.649
+},
+{
+"word": "yaş",
+"start": 6.689,
+"end": 6.869
+},
+{
+"word": "çoğu",
+"start": 6.969,
+"end": 7.25
+},
+{
+"word": "çocuk",
+"start": 7.29,
+"end": 7.55
+},
+{
+"word": "için",
+"start": 7.591,
+"end": 7.751
+},
+{
+"word": "erken.",
+"start": 7.791,
+"end": 8.132
+},
+{
+"word": "Çişini",
+"start": 8.428,
+"end": 8.729
+},
+{
+"word": "tutmayı",
+"start": 8.789,
+"end": 9.15
+},
+{
+"word": "öğrendiğinin",
+"start": 9.231,
+"end": 9.772
+},
+{
+"word": "işaretleri,",
+"start": 9.833,
+"end": 10.515
+},
+{
+"word": "genellikle",
+"start": 10.755,
+"end": 11.277
+},
+{
+"word": "on",
+"start": 11.438,
+"end": 11.558
+},
+{
+"word": "sekiz",
+"start": 11.578,
+"end": 11.879
+},
+{
+"word": "ile",
+"start": 11.899,
+"end": 12.019
+},
+{
+"word": "yirmi",
+"start": 12.059,
+"end": 12.3
+},
+{
+"word": "dört",
+"start": 12.32,
+"end": 12.521
+},
+{
+"word": "ay",
+"start": 12.581,
+"end": 12.661
+},
+{
+"word": "arasında",
+"start": 12.701,
+"end": 13.042
+},
+{
+"word": "görülür.",
+"start": 13.083,
+"end": 13.384
+},
+{
+"word": "Bir",
+"start": 13.7,
+"end": 13.82
+},
+{
+"word": "araştırmada,",
+"start": 13.86,
+"end": 14.501
+},
+{
+"word": "sıkı",
+"start": 14.721,
+"end": 15.002
+},
+{
+"word": "eğitime",
+"start": 15.082,
+"end": 15.482
+},
+{
+"word": "yirmi",
+"start": 15.542,
+"end": 15.822
+},
+{
+"word": "yedi",
+"start": 15.863,
+"end": 16.043
+},
+{
+"word": "aydan",
+"start": 16.123,
+"end": 16.383
+},
+{
+"word": "önce",
+"start": 16.423,
+"end": 16.603
+},
+{
+"word": "başlayanlar,",
+"start": 16.643,
+"end": 17.284
+},
+{
+"word": "bezi",
+"start": 17.544,
+"end": 17.765
+},
+{
+"word": "daha",
+"start": 17.805,
+"end": 18.005
+},
+{
+"word": "erken",
+"start": 18.065,
+"end": 18.325
+},
+{
+"word": "bırakmadı.",
+"start": 18.365,
+"end": 18.826
+},
+{
+"word": "Yalnızca",
+"start": 19.084,
+"end": 19.548
+},
+{
+"word": "eğitim",
+"start": 19.628,
+"end": 19.951
+},
+{
+"word": "daha",
+"start": 19.991,
+"end": 20.193
+},
+{
+"word": "uzun",
+"start": 20.254,
+"end": 20.455
+},
+{
+"word": "sürdü.",
+"start": 20.496,
+"end": 20.758
+},
+{
+"word": "Ama",
+"start": 21.075,
+"end": 21.236
+},
+{
+"word": "çok",
+"start": 21.317,
+"end": 21.477
+},
+{
+"word": "beklemen",
+"start": 21.517,
+"end": 21.939
+},
+{
+"word": "de",
+"start": 21.959,
+"end": 22.02
+},
+{
+"word": "gerekmez,",
+"start": 22.06,
+"end": 22.522
+},
+{
+"word": "iki",
+"start": 22.783,
+"end": 22.924
+},
+{
+"word": "buçuk",
+"start": 22.964,
+"end": 23.185
+},
+{
+"word": "yaşa",
+"start": 23.225,
+"end": 23.406
+},
+{
+"word": "kadar",
+"start": 23.446,
+"end": 23.687
+},
+{
+"word": "başlamak",
+"start": 23.728,
+"end": 24.19
+},
+{
+"word": "iyi",
+"start": 24.29,
+"end": 24.411
+},
+{
+"word": "bir",
+"start": 24.451,
+"end": 24.531
+},
+{
+"word": "hedef.",
+"start": 24.551,
+"end": 24.853
+},
+{
+"word": "Bir,",
+"start": 25.09,
+"end": 25.311
+},
+{
+"word": "işaretlere",
+"start": 25.512,
+"end": 26.075
+},
+{
+"word": "bak:",
+"start": 26.095,
+"end": 26.296
+},
+{
+"word": "iki",
+"start": 26.617,
+"end": 26.758
+},
+{
+"word": "saat",
+"start": 26.778,
+"end": 27.039
+},
+{
+"word": "kuru",
+"start": 27.1,
+"end": 27.26
+},
+{
+"word": "kalıyor",
+"start": 27.281,
+"end": 27.602
+},
+{
+"word": "mu,",
+"start": 27.622,
+"end": 27.763
+},
+{
+"word": "söylediğini",
+"start": 27.944,
+"end": 28.446
+},
+{
+"word": "anlıyor",
+"start": 28.526,
+"end": 28.828
+},
+{
+"word": "mu?",
+"start": 28.868,
+"end": 28.968
+},
+{
+"word": "İki,",
+"start": 29.587,
+"end": 29.828
+},
+{
+"word": "lazımlığı",
+"start": 29.848,
+"end": 30.551
+},
+{
+"word": "ortaya",
+"start": 30.591,
+"end": 30.993
+},
+{
+"word": "koy,",
+"start": 31.013,
+"end": 31.294
+},
+{
+"word": "önce",
+"start": 31.314,
+"end": 31.776
+},
+{
+"word": "kıyafetiyle",
+"start": 31.816,
+"end": 32.459
+},
+{
+"word": "otursun,",
+"start": 32.479,
+"end": 32.961
+},
+{
+"word": "alışsın.",
+"start": 32.981,
+"end": 33.484
+},
+{
+"word": "Üç,",
+"start": 33.761,
+"end": 34.002
+},
+{
+"word": "altına",
+"start": 34.303,
+"end": 34.584
+},
+{
+"word": "kaçırırsa",
+"start": 34.624,
+"end": 35.086
+},
+{
+"word": "kızma,",
+"start": 35.146,
+"end": 35.467
+},
+{
+"word": "\"Olur",
+"start": 35.828,
+"end": 36.069
+},
+{
+"word": "böyle,",
+"start": 36.089,
+"end": 36.39
+},
+{
+"word": "birlikte",
+"start": 36.551,
+"end": 36.892
+},
+{
+"word": "temizleyelim.\"",
+"start": 36.932,
+"end": 37.494
+},
+{
+"word": "de.",
+"start": 37.514,
+"end": 37.615
+},
+{
+"word": "Bu",
+"start": 37.892,
+"end": 37.952
+},
+{
+"word": "bir",
+"start": 37.992,
+"end": 38.113
+},
+{
+"word": "yarış",
+"start": 38.133,
+"end": 38.415
+},
+{
+"word": "değil,",
+"start": 38.456,
+"end": 38.738
+},
+{
+"word": "her",
+"start": 38.979,
+"end": 39.14
+},
+{
+"word": "çocuk",
+"start": 39.181,
+"end": 39.442
+},
+{
+"word": "kendi",
+"start": 39.483,
+"end": 39.745
+},
+{
+"word": "zamanında",
+"start": 39.765,
+"end": 40.268
+},
+{
+"word": "öğrenir.",
+"start": 40.329,
+"end": 40.631
+},
+{
+"word": "Endişen",
+"start": 40.989,
+"end": 41.373
+},
+{
+"word": "varsa,",
+"start": 41.394,
+"end": 41.778
+},
+{
+"word": "çocuk",
+"start": 41.858,
+"end": 42.101
+},
+{
+"word": "doktoruna",
+"start": 42.121,
+"end": 42.505
+},
+{
+"word": "danış.",
+"start": 42.546,
+"end": 42.829
+},
+{
+"word": "Bunu,",
+"start": 43.107,
+"end": 43.349
+},
+{
+"word": "işine",
+"start": 43.47,
+"end": 43.752
+},
+{
+"word": "yarayacak",
+"start": 43.772,
+"end": 44.175
+},
+{
+"word": "bir",
+"start": 44.215,
+"end": 44.276
+},
+{
+"word": "tanıdığına",
+"start": 44.316,
+"end": 44.76
+},
+{
+"word": "gönder,",
+"start": 44.8,
+"end": 45.163
+},
+{
+"word": "o",
+"start": 45.365,
+"end": 45.405
+},
+{
+"word": "da",
+"start": 45.445,
+"end": 45.506
+},
+{
+"word": "bilsin.",
+"start": 45.546,
+"end": 45.909
+}
+],
+"lines": [
+{
+"text": "\"Biz bir yaşında bezi bıraktırdık.\"",
+"start": 0.045,
+"end": 1.245
+},
+{
+"text": "Bunu duyunca, \"Acaba geç mi kaldım?\" diye düşünmüş olabilirsin.",
+"start": 1.482,
+"end": 4.748
+},
+{
+"text": "İçin rahat olsun, çünkü bir yaş çoğu çocuk için erken.",
+"start": 4.985,
+"end": 8.192
+},
+{
+"text": "Çişini tutmayı öğrendiğinin işaretleri, genellikle on sekiz ile yirmi dört ay arasında görülür.",
+"start": 8.428,
+"end": 13.464
+},
+{
+"text": "Bir araştırmada, sıkı eğitime yirmi yedi aydan önce başlayanlar, bezi daha erken bırakmadı.",
+"start": 13.7,
+"end": 18.846
+},
+{
+"text": "Yalnızca eğitim daha uzun sürdü.",
+"start": 19.083,
+"end": 20.819
+},
+{
+"text": "Ama çok beklemen de gerekmez, iki buçuk yaşa kadar başlamak iyi bir hedef.",
+"start": 21.055,
+"end": 24.853
+},
+{
+"text": "Bir, işaretlere bak: iki saat kuru kalıyor mu, söylediğini anlıyor mu?",
+"start": 25.09,
+"end": 29.009
+},
+{
+"text": "İki, lazımlığı ortaya koy, önce kıyafetiyle otursun, alışsın.",
+"start": 29.245,
+"end": 33.504
+},
+{
+"text": "Üç, altına kaçırırsa kızma, \"Olur böyle, birlikte temizleyelim.\" de.",
+"start": 33.741,
+"end": 37.655
+},
+{
+"text": "Bu bir yarış değil, her çocuk kendi zamanında öğrenir.",
+"start": 37.891,
+"end": 40.712
+},
+{
+"text": "Endişen varsa, çocuk doktoruna danış.",
+"start": 40.948,
+"end": 42.87
+},
+{
+"text": "Bunu, işine yarayacak bir tanıdığına gönder, o da bilsin.",
+"start": 43.106,
+"end": 45.829
+}
+],
+"duration": 46.065,
+"hizalama": "whisperx-tr"
+}

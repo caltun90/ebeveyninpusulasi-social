@@ -1,0 +1,14 @@
+WhisperX hizalama (tr, ses: voice.ogg): 119 kelime, 13/13 satır ölçüldü, tahminle ortalama fark 0.21 sn, en büyük 1.49 sn
+00 tamam  skor 0.89  ort. fark 0.04 sn  en büyük 0.06 sn | "Biz bir yaşında bezi bıraktırdık."
+01 tamam  skor 0.92  ort. fark 0.14 sn  en büyük 0.23 sn | Bunu duyunca, "Acaba geç mi kaldım?" diye düşünmüş olabilirsin.
+02 tamam  skor 0.96  ort. fark 0.07 sn  en büyük 0.16 sn | İçin rahat olsun, çünkü bir yaş çoğu çocuk için erken.
+03 tamam  skor 0.88  ort. fark 0.26 sn  en büyük 0.65 sn | Çişini tutmayı öğrendiğinin işaretleri, genellikle on sekiz ile yirmi dört ay arasında görülür.
+04 tamam  skor 0.93  ort. fark 0.03 sn  en büyük 0.09 sn | Bir araştırmada, sıkı eğitime yirmi yedi aydan önce başlayanlar, bezi daha erken bırakmadı.
+05 tamam  skor 0.90  ort. fark 0.05 sn  en büyük 0.12 sn | Yalnızca eğitim daha uzun sürdü.
+06 tamam  skor 0.90  ort. fark 0.55 sn  en büyük 1.24 sn | Ama çok beklemen de gerekmez, iki buçuk yaşa kadar başlamak iyi bir hedef.
+07 tamam  skor 0.89  ort. fark 0.02 sn  en büyük 0.06 sn | Bir, işaretlere bak: iki saat kuru kalıyor mu, söylediğini anlıyor mu?
+08 tamam  skor 0.92  ort. fark 1.03 sn  en büyük 1.49 sn | İki, lazımlığı ortaya koy, önce kıyafetiyle otursun, alışsın.
+09 tamam  skor 0.84  ort. fark 0.02 sn  en büyük 0.03 sn | Üç, altına kaçırırsa kızma, "Olur böyle, birlikte temizleyelim." de.
+10 tamam  skor 0.88  ort. fark 0.28 sn  en büyük 0.51 sn | Bu bir yarış değil, her çocuk kendi zamanında öğrenir.
+11 tamam  skor 0.86  ort. fark 0.03 sn  en büyük 0.06 sn | Endişen varsa, çocuk doktoruna danış.
+12 tamam  skor 0.95  ort. fark 0.03 sn  en büyük 0.10 sn | Bunu, işine yarayacak bir tanıdığına gönder, o da bilsin.
