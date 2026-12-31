@@ -244,7 +244,7 @@ def kur(s):
                     (c[3] + .05, c[4] - .05, 'Kaynak', 'Eastwood ve ark., 2012', .17),
                     (c[4] + .05, c[5] - .05, 'Hep sen doldurursan', 'oyun kurmaya fırsat kalmaz', .2),
                     (c[5] + .05, m5 - .05, 'Colorado Üniv.', '6-7 yaş, 70 çocuk', .2),
-                    (m5 + .05, c[6] - .05, 'Serbest zamanı çoksa', 'kendi işini daha iyi yönetti', .17),
+                    (m5 + .05, c[6] - .05, 'Çok serbest zaman', 'kendi işini daha iyi yönetti', .17),
                     (c[6] + .05, c[7] - .05, '1. Duyguyu kabul et', '"Zor, anlıyorum."', .2),
                     (c[7] + .05, c[8] - .05, '2. Fikir verme, sor', '"Sence ne yapabilirsin?"', .2),
                     (c[8] + .05, c[9] - .05, '3. Fikir kavanozu', 'sıkılınca oradan çeksin', .18),
