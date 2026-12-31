@@ -1,0 +1,14 @@
+WhisperX hizalama (tr, ses: voice.ogg): 129 kelime, 13/13 satır ölçüldü, tahminle ortalama fark 0.29 sn, en büyük 2.50 sn
+00 tamam  skor 0.81  ort. fark 0.02 sn  en büyük 0.04 sn | "Sıkıldım" diyorsa, hemen eğlendirme.
+01 tamam  skor 0.90  ort. fark 0.52 sn  en büyük 1.10 sn | Oda oyuncak dolu, ama o yine peşinde: "Anne, çok sıkıldım."
+02 tamam  skor 0.87  ort. fark 0.04 sn  en büyük 0.09 sn | Aslında şunu demek istiyor: "Bir şey yapmak istiyorum, ama ne olduğunu bulamadım."
+03 tamam  skor 0.92  ort. fark 0.11 sn  en büyük 0.30 sn | Psikologlar da sıkıntıyı böyle tanımlıyor: istemek, ama kendini bir işe verememek.
+04 tamam  skor 0.94  ort. fark 0.10 sn  en büyük 0.20 sn | Bu boşluğu hep sen doldurursan, kendi oyununu kurmaya fırsatı kalmaz.
+05 tamam  skor 0.90  ort. fark 1.34 sn  en büyük 2.50 sn | Altı, yedi yaşındaki çocuklarla yapılan bir araştırmada, serbest zamanı çok olanlar kendi işini yönetmede daha iyiydi.
+06 tamam  skor 0.90  ort. fark 0.27 sn  en büyük 0.81 sn | Bir, önce duygusunu kabul et: "Boş kalmak bazen zor, anlıyorum."
+07 tamam  skor 0.91  ort. fark 0.14 sn  en büyük 0.51 sn | İki, hemen fikir verme, "Sence ne yapabilirsin?" diye sor.
+08 tamam  skor 0.92  ort. fark 0.12 sn  en büyük 0.26 sn | Üç, sakin bir günde birlikte fikir kavanozu hazırlayın, sıkılınca oradan çeksin.
+09 tamam  skor 0.96  ort. fark 0.10 sn  en büyük 0.22 sn | Tableti hemen uzatma, yoksa her sıkıldığında onu bekleyebilir.
+10 tamam  skor 0.88  ort. fark 0.08 sn  en büyük 0.20 sn | Bazen de tek istediği sensin, beş dakika yanına otur.
+11 tamam  skor 0.92  ort. fark 0.10 sn  en büyük 0.18 sn | Sonra geri çekil ve izle, boş bir kutu uzay gemisine dönüşebilir.
+12 tamam  skor 0.87  ort. fark 0.06 sn  en büyük 0.20 sn | Bunu, ilgilenecek bir tanıdığına gönder, o da öğrensin.

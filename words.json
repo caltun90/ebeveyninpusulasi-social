@@ -1,0 +1,718 @@
+{
+"words": [
+{
+"word": "\"Sıkıldım\"",
+"start": 0.061,
+"end": 0.465
+},
+{
+"word": "diyorsa,",
+"start": 0.505,
+"end": 0.91
+},
+{
+"word": "hemen",
+"start": 1.051,
+"end": 1.294
+},
+{
+"word": "eğlendirme.",
+"start": 1.314,
+"end": 1.738
+},
+{
+"word": "Oda",
+"start": 2.216,
+"end": 2.397
+},
+{
+"word": "oyuncak",
+"start": 2.517,
+"end": 2.937
+},
+{
+"word": "dolu,",
+"start": 3.018,
+"end": 3.278
+},
+{
+"word": "ama",
+"start": 3.418,
+"end": 3.578
+},
+{
+"word": "o",
+"start": 3.658,
+"end": 3.739
+},
+{
+"word": "yine",
+"start": 3.779,
+"end": 3.979
+},
+{
+"word": "peşinde:",
+"start": 4.019,
+"end": 4.48
+},
+{
+"word": "\"Anne,",
+"start": 4.5,
+"end": 5.241
+},
+{
+"word": "çok",
+"start": 5.281,
+"end": 5.481
+},
+{
+"word": "sıkıldım.\"",
+"start": 5.521,
+"end": 6.102
+},
+{
+"word": "Aslında",
+"start": 6.398,
+"end": 6.699
+},
+{
+"word": "şunu",
+"start": 6.739,
+"end": 6.94
+},
+{
+"word": "demek",
+"start": 6.96,
+"end": 7.221
+},
+{
+"word": "istiyor:",
+"start": 7.261,
+"end": 7.582
+},
+{
+"word": "\"Bir",
+"start": 7.983,
+"end": 8.083
+},
+{
+"word": "şey",
+"start": 8.103,
+"end": 8.264
+},
+{
+"word": "yapmak",
+"start": 8.304,
+"end": 8.625
+},
+{
+"word": "istiyorum,",
+"start": 8.665,
+"end": 9.146
+},
+{
+"word": "ama",
+"start": 9.307,
+"end": 9.467
+},
+{
+"word": "ne",
+"start": 9.487,
+"end": 9.608
+},
+{
+"word": "olduğunu",
+"start": 9.688,
+"end": 10.009
+},
+{
+"word": "bulamadım.\"",
+"start": 10.049,
+"end": 10.49
+},
+{
+"word": "Psikologlar",
+"start": 11.029,
+"end": 11.631
+},
+{
+"word": "da",
+"start": 11.692,
+"end": 11.752
+},
+{
+"word": "sıkıntıyı",
+"start": 11.792,
+"end": 12.214
+},
+{
+"word": "böyle",
+"start": 12.254,
+"end": 12.495
+},
+{
+"word": "tanımlıyor:",
+"start": 12.535,
+"end": 13.017
+},
+{
+"word": "istemek,",
+"start": 13.418,
+"end": 13.96
+},
+{
+"word": "ama",
+"start": 14.161,
+"end": 14.301
+},
+{
+"word": "kendini",
+"start": 14.342,
+"end": 14.723
+},
+{
+"word": "bir",
+"start": 14.763,
+"end": 14.844
+},
+{
+"word": "işe",
+"start": 14.904,
+"end": 15.104
+},
+{
+"word": "verememek.",
+"start": 15.125,
+"end": 15.667
+},
+{
+"word": "Bu",
+"start": 16.124,
+"end": 16.204
+},
+{
+"word": "boşluğu",
+"start": 16.245,
+"end": 16.646
+},
+{
+"word": "hep",
+"start": 16.707,
+"end": 16.867
+},
+{
+"word": "sen",
+"start": 16.907,
+"end": 17.108
+},
+{
+"word": "doldurursan,",
+"start": 17.148,
+"end": 17.811
+},
+{
+"word": "kendi",
+"start": 17.992,
+"end": 18.273
+},
+{
+"word": "oyununu",
+"start": 18.313,
+"end": 18.574
+},
+{
+"word": "kurmaya",
+"start": 18.635,
+"end": 18.956
+},
+{
+"word": "fırsatı",
+"start": 18.996,
+"end": 19.378
+},
+{
+"word": "kalmaz.",
+"start": 19.418,
+"end": 19.779
+},
+{
+"word": "Altı,",
+"start": 20.396,
+"end": 20.616
+},
+{
+"word": "yedi",
+"start": 20.656,
+"end": 20.817
+},
+{
+"word": "yaşındaki",
+"start": 20.837,
+"end": 21.217
+},
+{
+"word": "çocuklarla",
+"start": 21.257,
+"end": 21.737
+},
+{
+"word": "yapılan",
+"start": 21.757,
+"end": 22.078
+},
+{
+"word": "bir",
+"start": 22.098,
+"end": 22.178
+},
+{
+"word": "araştırmada,",
+"start": 22.258,
+"end": 22.898
+},
+{
+"word": "serbest",
+"start": 23.178,
+"end": 23.599
+},
+{
+"word": "zamanı",
+"start": 23.639,
+"end": 23.979
+},
+{
+"word": "çok",
+"start": 24.019,
+"end": 24.239
+},
+{
+"word": "olanlar",
+"start": 24.279,
+"end": 24.7
+},
+{
+"word": "kendi",
+"start": 24.84,
+"end": 25.14
+},
+{
+"word": "işini",
+"start": 25.18,
+"end": 25.4
+},
+{
+"word": "yönetmede",
+"start": 25.42,
+"end": 25.88
+},
+{
+"word": "daha",
+"start": 25.92,
+"end": 26.121
+},
+{
+"word": "iyiydi.",
+"start": 26.161,
+"end": 26.341
+},
+{
+"word": "Bir,",
+"start": 27.037,
+"end": 27.238
+},
+{
+"word": "önce",
+"start": 27.638,
+"end": 27.838
+},
+{
+"word": "duygusunu",
+"start": 27.858,
+"end": 28.299
+},
+{
+"word": "kabul",
+"start": 28.339,
+"end": 28.619
+},
+{
+"word": "et:",
+"start": 28.659,
+"end": 28.779
+},
+{
+"word": "\"Boş",
+"start": 28.799,
+"end": 29.42
+},
+{
+"word": "kalmak",
+"start": 29.48,
+"end": 29.78
+},
+{
+"word": "bazen",
+"start": 29.84,
+"end": 30.181
+},
+{
+"word": "zor,",
+"start": 30.221,
+"end": 30.501
+},
+{
+"word": "anlıyorum.\"",
+"start": 30.661,
+"end": 31.122
+},
+{
+"word": "İki,",
+"start": 31.479,
+"end": 31.7
+},
+{
+"word": "hemen",
+"start": 31.76,
+"end": 32.343
+},
+{
+"word": "fikir",
+"start": 32.363,
+"end": 32.664
+},
+{
+"word": "verme,",
+"start": 32.704,
+"end": 33.005
+},
+{
+"word": "\"Sence",
+"start": 33.046,
+"end": 33.869
+},
+{
+"word": "ne",
+"start": 33.909,
+"end": 33.989
+},
+{
+"word": "yapabilirsin?\"",
+"start": 34.029,
+"end": 34.712
+},
+{
+"word": "diye",
+"start": 34.732,
+"end": 35.033
+},
+{
+"word": "sor.",
+"start": 35.074,
+"end": 35.274
+},
+{
+"word": "Üç,",
+"start": 35.873,
+"end": 36.054
+},
+{
+"word": "sakin",
+"start": 36.415,
+"end": 36.776
+},
+{
+"word": "bir",
+"start": 36.796,
+"end": 36.896
+},
+{
+"word": "günde",
+"start": 36.917,
+"end": 37.218
+},
+{
+"word": "birlikte",
+"start": 37.298,
+"end": 37.639
+},
+{
+"word": "fikir",
+"start": 37.679,
+"end": 37.94
+},
+{
+"word": "kavanozu",
+"start": 37.98,
+"end": 38.421
+},
+{
+"word": "hazırlayın,",
+"start": 38.462,
+"end": 38.923
+},
+{
+"word": "sıkılınca",
+"start": 39.144,
+"end": 39.585
+},
+{
+"word": "oradan",
+"start": 39.666,
+"end": 39.906
+},
+{
+"word": "çeksin.",
+"start": 39.926,
+"end": 40.267
+},
+{
+"word": "Tableti",
+"start": 40.806,
+"end": 41.187
+},
+{
+"word": "hemen",
+"start": 41.247,
+"end": 41.528
+},
+{
+"word": "uzatma,",
+"start": 41.568,
+"end": 41.969
+},
+{
+"word": "yoksa",
+"start": 42.25,
+"end": 42.51
+},
+{
+"word": "her",
+"start": 42.571,
+"end": 42.751
+},
+{
+"word": "sıkıldığında",
+"start": 42.791,
+"end": 43.353
+},
+{
+"word": "onu",
+"start": 43.413,
+"end": 43.513
+},
+{
+"word": "bekleyebilir.",
+"start": 43.553,
+"end": 44.095
+},
+{
+"word": "Bazen",
+"start": 44.613,
+"end": 44.914
+},
+{
+"word": "de",
+"start": 44.934,
+"end": 44.994
+},
+{
+"word": "tek",
+"start": 45.034,
+"end": 45.195
+},
+{
+"word": "istediği",
+"start": 45.235,
+"end": 45.616
+},
+{
+"word": "sensin,",
+"start": 45.656,
+"end": 46.077
+},
+{
+"word": "beş",
+"start": 46.358,
+"end": 46.519
+},
+{
+"word": "dakika",
+"start": 46.539,
+"end": 46.88
+},
+{
+"word": "yanına",
+"start": 46.92,
+"end": 47.201
+},
+{
+"word": "otur.",
+"start": 47.241,
+"end": 47.421
+},
+{
+"word": "Sonra",
+"start": 47.94,
+"end": 48.201
+},
+{
+"word": "geri",
+"start": 48.221,
+"end": 48.422
+},
+{
+"word": "çekil",
+"start": 48.463,
+"end": 48.784
+},
+{
+"word": "ve",
+"start": 48.824,
+"end": 48.905
+},
+{
+"word": "izle,",
+"start": 49.005,
+"end": 49.286
+},
+{
+"word": "boş",
+"start": 49.789,
+"end": 49.989
+},
+{
+"word": "bir",
+"start": 50.03,
+"end": 50.11
+},
+{
+"word": "kutu",
+"start": 50.17,
+"end": 50.411
+},
+{
+"word": "uzay",
+"start": 50.552,
+"end": 50.773
+},
+{
+"word": "gemisine",
+"start": 50.813,
+"end": 51.195
+},
+{
+"word": "dönüşebilir.",
+"start": 51.215,
+"end": 51.717
+},
+{
+"word": "Bunu,",
+"start": 52.236,
+"end": 52.437
+},
+{
+"word": "ilgilenecek",
+"start": 52.597,
+"end": 53.119
+},
+{
+"word": "bir",
+"start": 53.139,
+"end": 53.219
+},
+{
+"word": "tanıdığına",
+"start": 53.259,
+"end": 53.701
+},
+{
+"word": "gönder,",
+"start": 53.741,
+"end": 54.122
+},
+{
+"word": "o",
+"start": 54.343,
+"end": 54.383
+},
+{
+"word": "da",
+"start": 54.423,
+"end": 54.523
+},
+{
+"word": "öğrensin.",
+"start": 54.563,
+"end": 55.005
+}
+],
+"lines": [
+{
+"text": "\"Sıkıldım\" diyorsa, hemen eğlendirme.",
+"start": 0.045,
+"end": 1.739
+},
+{
+"text": "Oda oyuncak dolu, ama o yine peşinde: \"Anne, çok sıkıldım.\"",
+"start": 1.976,
+"end": 6.122
+},
+{
+"text": "Aslında şunu demek istiyor: \"Bir şey yapmak istiyorum, ama ne olduğunu bulamadım.\"",
+"start": 6.358,
+"end": 10.591
+},
+{
+"text": "Psikologlar da sıkıntıyı böyle tanımlıyor: istemek, ama kendini bir işe verememek.",
+"start": 10.828,
+"end": 15.687
+},
+{
+"text": "Bu boşluğu hep sen doldurursan, kendi oyununu kurmaya fırsatı kalmaz.",
+"start": 15.923,
+"end": 19.88
+},
+{
+"text": "Altı, yedi yaşındaki çocuklarla yapılan bir araştırmada, serbest zamanı çok olanlar kendi işini yönetmede daha iyiydi.",
+"start": 20.116,
+"end": 26.561
+},
+{
+"text": "Bir, önce duygusunu kabul et: \"Boş kalmak bazen zor, anlıyorum.\"",
+"start": 26.797,
+"end": 31.222
+},
+{
+"text": "İki, hemen fikir verme, \"Sence ne yapabilirsin?\" diye sor.",
+"start": 31.459,
+"end": 35.375
+},
+{
+"text": "Üç, sakin bir günde birlikte fikir kavanozu hazırlayın, sıkılınca oradan çeksin.",
+"start": 35.612,
+"end": 40.348
+},
+{
+"text": "Tableti hemen uzatma, yoksa her sıkıldığında onu bekleyebilir.",
+"start": 40.585,
+"end": 44.175
+},
+{
+"text": "Bazen de tek istediği sensin, beş dakika yanına otur.",
+"start": 44.412,
+"end": 47.522
+},
+{
+"text": "Sonra geri çekil ve izle, boş bir kutu uzay gemisine dönüşebilir.",
+"start": 47.759,
+"end": 51.798
+},
+{
+"text": "Bunu, ilgilenecek bir tanıdığına gönder, o da öğrensin.",
+"start": 52.035,
+"end": 54.965
+}
+],
+"duration": 55.202,
+"hizalama": "whisperx-tr"
+}
