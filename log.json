@@ -474,5 +474,25 @@
   "video": "videos/2026-12-30-bez-dikey.mp4",
   "muzik": "Piano loops 073 efect 3 octave long loop 120 bpm (josefpres, CC0)",
   "dueAt": "2026-12-30T20:30:00+03:00"
+ },
+ {
+  "date": "2026-12-31",
+  "slug": "sikildim",
+  "format": "Çocuğun aslında şunu demek istiyor",
+  "yas_grubu": "6-12",
+  "konu": "Çocuk \"sıkıldım\" deyince aslında ne demek istiyor, ne yapmalı? (duyguyu kabul et, fikir verme sor, fikir kavanozu)",
+  "baslik": "\"Sıkıldım\" diyorsa hemen eğlendirme.",
+  "kaynaklar": [
+   "Eastwood ve ark. (2012), Perspectives on Psychological Science",
+   "Barker ve ark. (2014), Frontiers in Psychology (Colorado Üniversitesi)",
+   "Child Mind Institute: The Benefits of Boredom",
+   "The Conversation (T. Ma, Queensland Üniversitesi)"
+  ],
+  "sure_sn": 55.6,
+  "instagram_post": "6b36360d5871fb99d5cf983b",
+  "tiktok_post": "6b36360e897ea29066047350",
+  "video": "videos/2026-12-31-sikildim-dikey.mp4",
+  "muzik": "Piano loops 185 octave down long loop 120 bpm (josefpres, CC0)",
+  "dueAt": "2026-12-31T20:30:00+03:00"
  }
 ]
