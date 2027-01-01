@@ -1,0 +1,632 @@
+{
+"words": [
+{
+"word": "Okula",
+"start": 0.046,
+"end": 0.373
+},
+{
+"word": "gitmek",
+"start": 0.373,
+"end": 0.603
+},
+{
+"word": "istemiyorsa,",
+"start": 0.603,
+"end": 1.121
+},
+{
+"word": "şunlara",
+"start": 1.121,
+"end": 1.447
+},
+{
+"word": "bak.",
+"start": 1.447,
+"end": 1.582
+},
+{
+"word": "Sabah",
+"start": 1.822,
+"end": 2.251
+},
+{
+"word": "karnı",
+"start": 2.251,
+"end": 2.679
+},
+{
+"word": "ağrıyor,",
+"start": 2.679,
+"end": 3.285
+},
+{
+"word": "sonra",
+"start": 3.424,
+"end": 3.699
+},
+{
+"word": "da",
+"start": 3.699,
+"end": 3.859
+},
+{
+"word": "soruyor:",
+"start": 3.859,
+"end": 4.248
+},
+{
+"word": "\"Bugün",
+"start": 4.683,
+"end": 5.053
+},
+{
+"word": "gitmesem",
+"start": 5.053,
+"end": 5.576
+},
+{
+"word": "olmaz",
+"start": 5.576,
+"end": 5.946
+},
+{
+"word": "mı?\"",
+"start": 5.946,
+"end": 6.161
+},
+{
+"word": "Belki",
+"start": 6.402,
+"end": 6.833
+},
+{
+"word": "sadece",
+"start": 6.833,
+"end": 7.443
+},
+{
+"word": "yorgun,",
+"start": 7.443,
+"end": 7.874
+},
+{
+"word": "ama",
+"start": 8.198,
+"end": 8.518
+},
+{
+"word": "bazen",
+"start": 8.518,
+"end": 8.838
+},
+{
+"word": "bunun",
+"start": 8.838,
+"end": 9.157
+},
+{
+"word": "arkasında",
+"start": 9.157,
+"end": 9.743
+},
+{
+"word": "zorbalık",
+"start": 9.743,
+"end": 10.196
+},
+{
+"word": "olabilir.",
+"start": 10.196,
+"end": 10.782
+},
+{
+"word": "Eşyaları",
+"start": 11.023,
+"end": 11.666
+},
+{
+"word": "sık",
+"start": 11.666,
+"end": 11.87
+},
+{
+"word": "sık",
+"start": 11.87,
+"end": 12.075
+},
+{
+"word": "kayboluyor",
+"start": 12.075,
+"end": 12.717
+},
+{
+"word": "ya",
+"start": 12.717,
+"end": 12.922
+},
+{
+"word": "da",
+"start": 12.922,
+"end": 13.126
+},
+{
+"word": "bozuluyor",
+"start": 13.126,
+"end": 13.769
+},
+{
+"word": "mu?",
+"start": 13.769,
+"end": 13.974
+},
+{
+"word": "Başı,",
+"start": 14.215,
+"end": 14.659
+},
+{
+"word": "karnı",
+"start": 14.779,
+"end": 15.199
+},
+{
+"word": "sık",
+"start": 15.199,
+"end": 15.444
+},
+{
+"word": "ağrıyor,",
+"start": 15.444,
+"end": 16.039
+},
+{
+"word": "geceleri",
+"start": 16.15,
+"end": 16.612
+},
+{
+"word": "kötü",
+"start": 16.612,
+"end": 16.864
+},
+{
+"word": "mü",
+"start": 16.864,
+"end": 17.012
+},
+{
+"word": "uyuyor?",
+"start": 17.012,
+"end": 17.369
+},
+{
+"word": "Arkadaşları",
+"start": 17.61,
+"end": 18.344
+},
+{
+"word": "birden",
+"start": 18.344,
+"end": 18.67
+},
+{
+"word": "azaldı",
+"start": 18.67,
+"end": 19.133
+},
+{
+"word": "mı?",
+"start": 19.133,
+"end": 19.323
+},
+{
+"word": "Bunlar",
+"start": 19.564,
+"end": 19.843
+},
+{
+"word": "tek",
+"start": 19.843,
+"end": 20.006
+},
+{
+"word": "başına",
+"start": 20.006,
+"end": 20.403
+},
+{
+"word": "kanıt",
+"start": 20.403,
+"end": 20.682
+},
+{
+"word": "değil,",
+"start": 20.682,
+"end": 20.962
+},
+{
+"word": "ama",
+"start": 21.332,
+"end": 21.62
+},
+{
+"word": "sakince",
+"start": 21.62,
+"end": 22.029
+},
+{
+"word": "konuşmak",
+"start": 22.029,
+"end": 22.437
+},
+{
+"word": "için",
+"start": 22.437,
+"end": 22.726
+},
+{
+"word": "iyi",
+"start": 22.726,
+"end": 23.014
+},
+{
+"word": "bir",
+"start": 23.014,
+"end": 23.182
+},
+{
+"word": "neden.",
+"start": 23.182,
+"end": 23.471
+},
+{
+"word": "Bir,",
+"start": 23.711,
+"end": 23.961
+},
+{
+"word": "onu",
+"start": 24.313,
+"end": 24.603
+},
+{
+"word": "sorguya",
+"start": 24.603,
+"end": 25.014
+},
+{
+"word": "çekme,",
+"start": 25.014,
+"end": 25.304
+},
+{
+"word": "\"Bugün",
+"start": 25.832,
+"end": 26.162
+},
+{
+"word": "teneffüste",
+"start": 26.162,
+"end": 26.766
+},
+{
+"word": "ne",
+"start": 26.766,
+"end": 26.958
+},
+{
+"word": "yaptın?\"",
+"start": 26.958,
+"end": 27.288
+},
+{
+"word": "diye",
+"start": 27.288,
+"end": 27.618
+},
+{
+"word": "sor.",
+"start": 27.618,
+"end": 27.81
+},
+{
+"word": "İki,",
+"start": 28.051,
+"end": 28.31
+},
+{
+"word": "anlatırsa",
+"start": 28.708,
+"end": 29.301
+},
+{
+"word": "sözünü",
+"start": 29.301,
+"end": 29.759
+},
+{
+"word": "kesmeden",
+"start": 29.759,
+"end": 30.217
+},
+{
+"word": "dinle",
+"start": 30.217,
+"end": 30.54
+},
+{
+"word": "ve",
+"start": 30.54,
+"end": 30.729
+},
+{
+"word": "şunu",
+"start": 30.729,
+"end": 31.052
+},
+{
+"word": "söyle:",
+"start": 31.052,
+"end": 31.375
+},
+{
+"word": "\"Bu",
+"start": 31.958,
+"end": 32.141
+},
+{
+"word": "senin",
+"start": 32.141,
+"end": 32.453
+},
+{
+"word": "suçun",
+"start": 32.453,
+"end": 32.765
+},
+{
+"word": "değil.\"",
+"start": 32.765,
+"end": 33.077
+},
+{
+"word": "Üç,",
+"start": 33.318,
+"end": 33.549
+},
+{
+"word": "olanları",
+"start": 33.892,
+"end": 34.497
+},
+{
+"word": "tarihiyle",
+"start": 34.497,
+"end": 35.103
+},
+{
+"word": "not",
+"start": 35.103,
+"end": 35.295
+},
+{
+"word": "al",
+"start": 35.295,
+"end": 35.488
+},
+{
+"word": "ve",
+"start": 35.488,
+"end": 35.681
+},
+{
+"word": "öğretmeniyle",
+"start": 35.681,
+"end": 36.424
+},
+{
+"word": "görüş.",
+"start": 36.424,
+"end": 36.754
+},
+{
+"word": "Diğer",
+"start": 36.994,
+"end": 37.29
+},
+{
+"word": "çocuğun",
+"start": 37.29,
+"end": 37.708
+},
+{
+"word": "ailesini",
+"start": 37.708,
+"end": 38.373
+},
+{
+"word": "kendin",
+"start": 38.373,
+"end": 38.669
+},
+{
+"word": "arama,",
+"start": 38.669,
+"end": 39.087
+},
+{
+"word": "bu",
+"start": 39.374,
+"end": 39.524
+},
+{
+"word": "işi",
+"start": 39.524,
+"end": 39.782
+},
+{
+"word": "büyütebilir.",
+"start": 39.782,
+"end": 40.362
+},
+{
+"word": "Ağrıları",
+"start": 40.603,
+"end": 41.226
+},
+{
+"word": "sürüyorsa",
+"start": 41.226,
+"end": 41.848
+},
+{
+"word": "ya",
+"start": 41.848,
+"end": 42.047
+},
+{
+"word": "da",
+"start": 42.047,
+"end": 42.245
+},
+{
+"word": "endişen",
+"start": 42.245,
+"end": 42.726
+},
+{
+"word": "varsa,",
+"start": 42.726,
+"end": 43.066
+},
+{
+"word": "çocuk",
+"start": 43.297,
+"end": 43.588
+},
+{
+"word": "doktoruna",
+"start": 43.588,
+"end": 44.122
+},
+{
+"word": "danış.",
+"start": 44.122,
+"end": 44.414
+},
+{
+"word": "Bunu,",
+"start": 44.654,
+"end": 44.886
+},
+{
+"word": "işine",
+"start": 45.006,
+"end": 45.365
+},
+{
+"word": "yarayacak",
+"start": 45.365,
+"end": 45.83
+},
+{
+"word": "bir",
+"start": 45.83,
+"end": 45.978
+},
+{
+"word": "tanıdığına",
+"start": 45.978,
+"end": 46.549
+},
+{
+"word": "gönder,",
+"start": 46.549,
+"end": 46.802
+},
+{
+"word": "o",
+"start": 46.988,
+"end": 47.131
+},
+{
+"word": "da",
+"start": 47.131,
+"end": 47.274
+},
+{
+"word": "bilsin.",
+"start": 47.274,
+"end": 47.52
+}
+],
+"lines": [
+{
+"text": "Okula gitmek istemiyorsa, şunlara bak.",
+"start": 0.046,
+"end": 1.582
+},
+{
+"text": "Sabah karnı ağrıyor, sonra da soruyor: \"Bugün gitmesem olmaz mı?\"",
+"start": 1.822,
+"end": 6.161
+},
+{
+"text": "Belki sadece yorgun, ama bazen bunun arkasında zorbalık olabilir.",
+"start": 6.402,
+"end": 10.782
+},
+{
+"text": "Eşyaları sık sık kayboluyor ya da bozuluyor mu?",
+"start": 11.023,
+"end": 13.974
+},
+{
+"text": "Başı, karnı sık ağrıyor, geceleri kötü mü uyuyor?",
+"start": 14.215,
+"end": 17.369
+},
+{
+"text": "Arkadaşları birden azaldı mı?",
+"start": 17.61,
+"end": 19.323
+},
+{
+"text": "Bunlar tek başına kanıt değil, ama sakince konuşmak için iyi bir neden.",
+"start": 19.564,
+"end": 23.471
+},
+{
+"text": "Bir, onu sorguya çekme, \"Bugün teneffüste ne yaptın?\" diye sor.",
+"start": 23.711,
+"end": 27.81
+},
+{
+"text": "İki, anlatırsa sözünü kesmeden dinle ve şunu söyle: \"Bu senin suçun değil.\"",
+"start": 28.051,
+"end": 33.077
+},
+{
+"text": "Üç, olanları tarihiyle not al ve öğretmeniyle görüş.",
+"start": 33.318,
+"end": 36.754
+},
+{
+"text": "Diğer çocuğun ailesini kendin arama, bu işi büyütebilir.",
+"start": 36.994,
+"end": 40.362
+},
+{
+"text": "Ağrıları sürüyorsa ya da endişen varsa, çocuk doktoruna danış.",
+"start": 40.603,
+"end": 44.414
+},
+{
+"text": "Bunu, işine yarayacak bir tanıdığına gönder, o da bilsin.",
+"start": 44.654,
+"end": 47.52
+}
+],
+"duration": 47.761
+}
