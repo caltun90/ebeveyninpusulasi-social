@@ -1,0 +1,14 @@
+WhisperX hizalama (tr, ses: voice.ogg): 112 kelime, 13/13 satır ölçüldü, tahminle ortalama fark 0.09 sn, en büyük 0.58 sn
+00 tamam  skor 0.89  ort. fark 0.05 sn  en büyük 0.11 sn | Okula gitmek istemiyorsa, şunlara bak.
+01 tamam  skor 0.86  ort. fark 0.08 sn  en büyük 0.43 sn | Sabah karnı ağrıyor, sonra da soruyor: "Bugün gitmesem olmaz mı?"
+02 tamam  skor 0.93  ort. fark 0.11 sn  en büyük 0.28 sn | Belki sadece yorgun, ama bazen bunun arkasında zorbalık olabilir.
+03 tamam  skor 0.91  ort. fark 0.20 sn  en büyük 0.32 sn | Eşyaları sık sık kayboluyor ya da bozuluyor mu?
+04 tamam  skor 0.89  ort. fark 0.03 sn  en büyük 0.05 sn | Başı, karnı sık ağrıyor, geceleri kötü mü uyuyor?
+05 tamam  skor 0.92  ort. fark 0.03 sn  en büyük 0.05 sn | Arkadaşları birden azaldı mı?
+06 tamam  skor 0.90  ort. fark 0.06 sn  en büyük 0.16 sn | Bunlar tek başına kanıt değil, ama sakince konuşmak için iyi bir neden.
+07 tamam  skor 0.89  ort. fark 0.08 sn  en büyük 0.23 sn | Bir, onu sorguya çekme, "Bugün teneffüste ne yaptın?" diye sor.
+08 tamam  skor 0.92  ort. fark 0.13 sn  en büyük 0.58 sn | İki, anlatırsa sözünü kesmeden dinle ve şunu söyle: "Bu senin suçun değil."
+09 tamam  skor 0.92  ort. fark 0.06 sn  en büyük 0.13 sn | Üç, olanları tarihiyle not al ve öğretmeniyle görüş.
+10 tamam  skor 0.90  ort. fark 0.14 sn  en büyük 0.27 sn | Diğer çocuğun ailesini kendin arama, bu işi büyütebilir.
+11 tamam  skor 0.93  ort. fark 0.05 sn  en büyük 0.10 sn | Ağrıları sürüyorsa ya da endişen varsa, çocuk doktoruna danış.
+12 tamam  skor 0.95  ort. fark 0.07 sn  en büyük 0.19 sn | Bunu, işine yarayacak bir tanıdığına gönder, o da bilsin.
