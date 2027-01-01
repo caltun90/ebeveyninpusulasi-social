@@ -160,7 +160,7 @@ def kur(s):
     c = [0.0] + [l - .05 for l in L[1:]] + [son]
     m1, m2 = W('sonra') - .05, W('ama', 1) - .05
     GECE, OKUL = 'gece-odasi.jpg', 'okul-onu.jpg'
-    SOKAK = 1640
+    SOKAK, OX = 1600, 2130   # bayrak yazının altında kalmasın diye okul kapısı tarafı
     H = {'anne': {'cokme': 760, 'konus': 1120, 'dur': 1120, 'dusunceli': 1120}, 'baba': {'cokme': 780, 'dur': 1150},
          'okul': {'dur': 880, 'uzgun': 860}, 'okuloncesi': {'dur': 700}}
 
@@ -172,7 +172,7 @@ def kur(s):
 
     P = []
     # 0) Kanca: okulun önünde oğlan, elleri başında.
-    P.append(Plan(c[0], c[1], OKUL, [(0, CX, 920, 1.3), (c[1], CX, 925, 1.42)], karakterler=[k('okul', 'uzgun', CX, y=SOKAK)]))
+    P.append(Plan(c[0], c[1], OKUL, [(0, OX, 920, 1.3), (c[1], OX, 925, 1.42)], karakterler=[k('okul', 'uzgun', OX, y=SOKAK)]))
     # 1) Sabah karnı ağrıyor / "Bugün gitmesem olmaz mı?"
     P.append(Plan(c[1], m1, COCUK, [(c[1], CX, 1100, 1.25), (m1, CX, 1110, 1.32)], karakterler=[k('okul', 'uzgun', CX)],
                   efektler=[ef(ef_sanci, W('karnı', 1) - .05, m1, (CX + 15, 1335), r=165)]))
@@ -184,7 +184,7 @@ def kur(s):
     P.append(Plan(m2, c[3], SINIF, [(m2, CX - 60, 1150, 1.2), (c[3], CX + 40, 1150, 1.28)], karakterler=[k('okul', 'uzgun', CX, y=1780)]))
     # 3) Eşyaları kayboluyor, bozuluyor: yırtık defter.
     P.append(Plan(c[3], c[4], COCUK, [(c[3], CX, 1130, 1.16), (c[4], CX, 1130, 1.22)],
-                  karakterler=[k('okul', 'uzgun', CX - 180)], efektler=[ef(ef_defter, c[3], c[4], (CX + 205, 1330), w=330, yirt=W('bozuluyor') - .1)]))
+                  karakterler=[k('okul', 'uzgun', CX - 180)], efektler=[ef(ef_defter, c[3], c[4], (CX + 180, 1330), w=300, yirt=W('bozuluyor') - .1)]))
     # 4) Geceleri kötü uyuyor.
     P.append(Plan(c[4], c[5], GECE, [(c[4], CX - 40, 1100, 1.22), (c[5], CX + 30, 1110, 1.3)], karakterler=[k('okul', 'uzgun', CX)]))
     # 5) Arkadaşları azaldı: arkadaşı uzaklaşır.
@@ -206,12 +206,12 @@ def kur(s):
                   karakterler=[k('anne', 'dur', MX - 210)], efektler=[ef(ef_not, c[9], c[10], (MX + 215, 1110), w=340, yaz=W('tarihiyle') - .1)]))
     # 10) Diğer aileyi kendin arama.
     P.append(Plan(c[10], c[11], YEMEK, [(c[10], CX, 905, 1.06), (c[11], CX, 905, 1.1)],
-                  karakterler=[k('baba', 'dur', CX - 210)], efektler=[ef(ef_telefon, c[10], c[11], (CX + 230, 1090), w=240, cizik=W('arama') - .05)]))
+                  karakterler=[k('baba', 'dur', CX - 210)], efektler=[ef(ef_telefon, c[10], c[11], (CX + 215, 1090), w=225, cizik=W('arama') - .05)]))
     # 11) Doktor.
     P.append(Plan(c[11], c[12], COCUK, [(c[11], CX, 1250, 1.12), (c[12], CX, 1260, 1.18)],
                   karakterler=[k('anne', 'cokme', CX - 220), k('okul', 'dur', CX + 210)]))
     # 12) Gönder: kancadaki kadraj, oğlan gülümsüyor.
-    P.append(Plan(c[12], c[13], OKUL, [(c[12], CX, 925, 1.42), (c[13], CX, 920, 1.3)], karakterler=[k('okul', 'dur', CX, y=SOKAK)]))
+    P.append(Plan(c[12], c[13], OKUL, [(c[12], OX, 925, 1.42), (c[13], OX, 920, 1.3)], karakterler=[k('okul', 'dur', OX, y=SOKAK)]))
 
     cues = [{'t': round(t, 3), 'type': 'whoosh'} for t in sorted(c[1:-1] + [m1, m2])]
     return {
