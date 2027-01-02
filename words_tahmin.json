@@ -1,0 +1,632 @@
+{
+"words": [
+{
+"word": "Sen",
+"start": 0.045,
+"end": 0.165
+},
+{
+"word": "telefona",
+"start": 0.165,
+"end": 0.539
+},
+{
+"word": "bakınca",
+"start": 0.539,
+"end": 0.828
+},
+{
+"word": "çocuğun",
+"start": 0.828,
+"end": 1.117
+},
+{
+"word": "huysuzlaşıyor",
+"start": 1.117,
+"end": 1.576
+},
+{
+"word": "mu?",
+"start": 1.576,
+"end": 1.695
+},
+{
+"word": "Tek",
+"start": 1.932,
+"end": 2.132
+},
+{
+"word": "bir",
+"start": 2.132,
+"end": 2.332
+},
+{
+"word": "mesaj",
+"start": 2.332,
+"end": 2.675
+},
+{
+"word": "yazacaktın,",
+"start": 2.675,
+"end": 3.304
+},
+{
+"word": "çocuğun",
+"start": 3.541,
+"end": 3.973
+},
+{
+"word": "hemen",
+"start": 3.973,
+"end": 4.278
+},
+{
+"word": "bacağına",
+"start": 4.278,
+"end": 4.837
+},
+{
+"word": "yapıştı.",
+"start": 4.837,
+"end": 5.268
+},
+{
+"word": "Yalnız",
+"start": 5.505,
+"end": 5.855
+},
+{
+"word": "değilsin:",
+"start": 5.855,
+"end": 6.35
+},
+{
+"word": "bir",
+"start": 6.914,
+"end": 7.109
+},
+{
+"word": "araştırmada",
+"start": 7.109,
+"end": 7.862
+},
+{
+"word": "anne",
+"start": 7.862,
+"end": 8.197
+},
+{
+"word": "babaların",
+"start": 8.197,
+"end": 8.811
+},
+{
+"word": "yaklaşık",
+"start": 8.811,
+"end": 9.285
+},
+{
+"word": "yarısı,",
+"start": 9.285,
+"end": 9.759
+},
+{
+"word": "cihazların",
+"start": 10.096,
+"end": 10.678
+},
+{
+"word": "günde",
+"start": 10.678,
+"end": 10.995
+},
+{
+"word": "en",
+"start": 10.995,
+"end": 11.18
+},
+{
+"word": "az",
+"start": 11.18,
+"end": 11.365
+},
+{
+"word": "üç",
+"start": 11.365,
+"end": 11.55
+},
+{
+"word": "kez",
+"start": 11.55,
+"end": 11.736
+},
+{
+"word": "araya",
+"start": 11.736,
+"end": 12.185
+},
+{
+"word": "girdiğini",
+"start": 12.185,
+"end": 12.767
+},
+{
+"word": "söyledi.",
+"start": 12.767,
+"end": 13.217
+},
+{
+"word": "Telefon",
+"start": 13.453,
+"end": 13.914
+},
+{
+"word": "araya",
+"start": 13.914,
+"end": 14.375
+},
+{
+"word": "sık",
+"start": 14.375,
+"end": 14.565
+},
+{
+"word": "girdikçe,",
+"start": 14.565,
+"end": 15.026
+},
+{
+"word": "çocuklarda",
+"start": 15.208,
+"end": 15.731
+},
+{
+"word": "huysuzluk",
+"start": 15.731,
+"end": 16.135
+},
+{
+"word": "da",
+"start": 16.135,
+"end": 16.301
+},
+{
+"word": "biraz",
+"start": 16.301,
+"end": 16.586
+},
+{
+"word": "daha",
+"start": 16.586,
+"end": 16.872
+},
+{
+"word": "sık",
+"start": 16.872,
+"end": 17.038
+},
+{
+"word": "görülüyor.",
+"start": 17.038,
+"end": 17.561
+},
+{
+"word": "Çocuk",
+"start": 17.797,
+"end": 18.147
+},
+{
+"word": "huysuzlandıkça,",
+"start": 18.147,
+"end": 18.934
+},
+{
+"word": "bunalan",
+"start": 19.07,
+"end": 19.433
+},
+{
+"word": "anne",
+"start": 19.433,
+"end": 19.689
+},
+{
+"word": "baba",
+"start": 19.689,
+"end": 19.945
+},
+{
+"word": "da",
+"start": 19.945,
+"end": 20.094
+},
+{
+"word": "telefona",
+"start": 20.094,
+"end": 20.563
+},
+{
+"word": "daha",
+"start": 20.563,
+"end": 20.819
+},
+{
+"word": "çok",
+"start": 20.819,
+"end": 20.968
+},
+{
+"word": "sığınabiliyor.",
+"start": 20.968,
+"end": 21.651
+},
+{
+"word": "Yani",
+"start": 21.887,
+"end": 22.225
+},
+{
+"word": "bu",
+"start": 22.225,
+"end": 22.421
+},
+{
+"word": "bir",
+"start": 22.421,
+"end": 22.618
+},
+{
+"word": "döngü",
+"start": 22.618,
+"end": 22.956
+},
+{
+"word": "ve",
+"start": 22.956,
+"end": 23.153
+},
+{
+"word": "üç",
+"start": 23.153,
+"end": 23.349
+},
+{
+"word": "küçük",
+"start": 23.349,
+"end": 23.687
+},
+{
+"word": "alışkanlıkla",
+"start": 23.687,
+"end": 24.446
+},
+{
+"word": "gevşetmeyi",
+"start": 24.446,
+"end": 25.064
+},
+{
+"word": "deneyebilirsin.",
+"start": 25.064,
+"end": 25.964
+},
+{
+"word": "Bir,",
+"start": 26.201,
+"end": 26.546
+},
+{
+"word": "yemekte",
+"start": 26.746,
+"end": 27.214
+},
+{
+"word": "ve",
+"start": 27.214,
+"end": 27.406
+},
+{
+"word": "oyunda",
+"start": 27.406,
+"end": 27.874
+},
+{
+"word": "telefonun",
+"start": 27.874,
+"end": 28.479
+},
+{
+"word": "sessizde,",
+"start": 28.479,
+"end": 28.946
+},
+{
+"word": "hep",
+"start": 29.155,
+"end": 29.328
+},
+{
+"word": "aynı",
+"start": 29.328,
+"end": 29.624
+},
+{
+"word": "yerde",
+"start": 29.624,
+"end": 29.921
+},
+{
+"word": "beklesin.",
+"start": 29.921,
+"end": 30.341
+},
+{
+"word": "İki,",
+"start": 30.577,
+"end": 31.104
+},
+{
+"word": "bakman",
+"start": 31.277,
+"end": 31.575
+},
+{
+"word": "gerekiyorsa",
+"start": 31.575,
+"end": 32.244
+},
+{
+"word": "ne",
+"start": 32.244,
+"end": 32.418
+},
+{
+"word": "yaptığını",
+"start": 32.418,
+"end": 32.963
+},
+{
+"word": "sesli",
+"start": 32.963,
+"end": 33.261
+},
+{
+"word": "söyle:",
+"start": 33.261,
+"end": 33.559
+},
+{
+"word": "\"Babana",
+"start": 34.141,
+"end": 34.462
+},
+{
+"word": "mesaj",
+"start": 34.462,
+"end": 34.688
+},
+{
+"word": "yazıyorum,",
+"start": 34.688,
+"end": 35.104
+},
+{
+"word": "sonra",
+"start": 35.268,
+"end": 35.565
+},
+{
+"word": "sendeyim.\"",
+"start": 35.565,
+"end": 35.985
+},
+{
+"word": "Üç,",
+"start": 36.222,
+"end": 36.64
+},
+{
+"word": "işin",
+"start": 36.822,
+"end": 37.102
+},
+{
+"word": "bitince",
+"start": 37.102,
+"end": 37.5
+},
+{
+"word": "telefonu",
+"start": 37.5,
+"end": 38.014
+},
+{
+"word": "bırak,",
+"start": 38.014,
+"end": 38.294
+},
+{
+"word": "göz",
+"start": 38.585,
+"end": 38.791
+},
+{
+"word": "hizasına",
+"start": 38.791,
+"end": 39.439
+},
+{
+"word": "in",
+"start": 39.439,
+"end": 39.646
+},
+{
+"word": "ve",
+"start": 39.646,
+"end": 39.852
+},
+{
+"word": "sor:",
+"start": 39.852,
+"end": 40.058
+},
+{
+"word": "\"Bana",
+"start": 40.503,
+"end": 40.774
+},
+{
+"word": "ne",
+"start": 40.774,
+"end": 40.932
+},
+{
+"word": "gösterecektin?\"",
+"start": 40.932,
+"end": 41.541
+},
+{
+"word": "Amaç",
+"start": 41.778,
+"end": 42.121
+},
+{
+"word": "telefona",
+"start": 42.121,
+"end": 42.749
+},
+{
+"word": "hiç",
+"start": 42.749,
+"end": 42.949
+},
+{
+"word": "bakmamak",
+"start": 42.949,
+"end": 43.435
+},
+{
+"word": "değil,",
+"start": 43.435,
+"end": 43.778
+},
+{
+"word": "birlikteyken",
+"start": 44.123,
+"end": 44.813
+},
+{
+"word": "gerçekten",
+"start": 44.813,
+"end": 45.346
+},
+{
+"word": "yanında",
+"start": 45.346,
+"end": 45.878
+},
+{
+"word": "olmak.",
+"start": 45.878,
+"end": 46.255
+},
+{
+"word": "Bunu,",
+"start": 46.491,
+"end": 46.7
+},
+{
+"word": "ilgilenecek",
+"start": 46.8,
+"end": 47.341
+},
+{
+"word": "bir",
+"start": 47.341,
+"end": 47.482
+},
+{
+"word": "tanıdığına",
+"start": 47.482,
+"end": 48.023
+},
+{
+"word": "gönder,",
+"start": 48.023,
+"end": 48.264
+},
+{
+"word": "o",
+"start": 48.482,
+"end": 48.622
+},
+{
+"word": "da",
+"start": 48.622,
+"end": 48.762
+},
+{
+"word": "öğrensin.",
+"start": 48.762,
+"end": 49.102
+}
+],
+"lines": [
+{
+"text": "Sen telefona bakınca çocuğun huysuzlaşıyor mu?",
+"start": 0.045,
+"end": 1.695
+},
+{
+"text": "Tek bir mesaj yazacaktın, çocuğun hemen bacağına yapıştı.",
+"start": 1.932,
+"end": 5.268
+},
+{
+"text": "Yalnız değilsin: bir araştırmada anne babaların yaklaşık yarısı, cihazların günde en az üç kez araya girdiğini söyledi.",
+"start": 5.505,
+"end": 13.217
+},
+{
+"text": "Telefon araya sık girdikçe, çocuklarda huysuzluk da biraz daha sık görülüyor.",
+"start": 13.453,
+"end": 17.561
+},
+{
+"text": "Çocuk huysuzlandıkça, bunalan anne baba da telefona daha çok sığınabiliyor.",
+"start": 17.797,
+"end": 21.651
+},
+{
+"text": "Yani bu bir döngü ve üç küçük alışkanlıkla gevşetmeyi deneyebilirsin.",
+"start": 21.887,
+"end": 25.964
+},
+{
+"text": "Bir, yemekte ve oyunda telefonun sessizde, hep aynı yerde beklesin.",
+"start": 26.201,
+"end": 30.341
+},
+{
+"text": "İki, bakman gerekiyorsa ne yaptığını sesli söyle: \"Babana mesaj yazıyorum, sonra sendeyim.\"",
+"start": 30.577,
+"end": 35.985
+},
+{
+"text": "Üç, işin bitince telefonu bırak, göz hizasına in ve sor: \"Bana ne gösterecektin?\"",
+"start": 36.222,
+"end": 41.541
+},
+{
+"text": "Amaç telefona hiç bakmamak değil, birlikteyken gerçekten yanında olmak.",
+"start": 41.778,
+"end": 46.255
+},
+{
+"text": "Bunu, ilgilenecek bir tanıdığına gönder, o da öğrensin.",
+"start": 46.491,
+"end": 49.102
+}
+],
+"duration": 49.339
+}
