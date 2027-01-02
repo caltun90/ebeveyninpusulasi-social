@@ -59,6 +59,7 @@ Yaş çeşitliliği korunur: aynı yaş grubu haftada en fazla 2 kez.
 | 28 | Çocuk "senden nefret ediyorum" derse | "Senden nefret ediyorum" dediğinde ne yapmalı? | eş |
 | 29 | Ödev savaşı: yanında oturmak mı, yapmak mı | Ödevi sen mi yapıyorsun yoksa o mu? | okul çocuğu olan tanıdık |
 | 30 | Ekran yerine 5 dakikalık oyunlar | Telefonsuz 5 dakika: bu oyunu dene. | herkes, tanıdık |
+| 31 | Ebeveynin telefonu ve çocuğun huysuzluğu (2 Ocak 2027'de yapıldı) | Sen telefona bakınca çocuğun huysuzlaşıyor mu? | küçük çocuğu olan tanıdık |
 
 Not: Teşhis, ilaç, kriz konuları yine seçilmez. Konuşma gecikmesi, uyku, beslenme konularında doktor kartı kalır.
 

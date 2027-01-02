@@ -516,5 +516,27 @@
   "video": "videos/2027-01-01-okula-gitmek-dikey.mp4",
   "muzik": "Piano loops 055 octave long loop 120 bpm (josefpres, CC0)",
   "dueAt": "2027-01-01T20:30:00+03:00"
+ },
+ {
+  "date": "2027-01-02",
+  "slug": "telefona-bakinca",
+  "format": "Ebeveynin kendisi",
+  "yas_grubu": "1-3 (0-5 yaş)",
+  "konu": "Anne baba telefona bakınca küçük çocuk neden huysuzlaşabiliyor, ne yapılır? (telefona sabit yer, ne yaptığını sesli söyleme, işi bitince göz hizasına inme)",
+  "baslik": "Sen telefona bakınca çocuğun huysuzlaşıyor mu?",
+  "kaynaklar": [
+   "Zero to Three: Managing Technoference",
+   "McDaniel ve Radesky 2018, Pediatric Research",
+   "McDaniel ve Radesky 2018, Child Development",
+   "AAP healthychildren.org",
+   "Raising Children Network",
+   "KQED/NPR"
+  ],
+  "sure_sn": 49.8,
+  "instagram_post": "6b38d8cf7dc5efb273c156b8",
+  "tiktok_post": "6b38d8d95871fb99d5f140f6",
+  "video": "videos/2027-01-02-telefona-bakinca-dikey.mp4",
+  "muzik": "Piano loops 018 octave up long loop 120 bpm (josefpres, CC0)",
+  "dueAt": "2027-01-02T20:30:00+03:00"
  }
 ]
